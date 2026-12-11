@@ -1,0 +1,154 @@
+{
+ "items": [
+  {
+   "id": "p1-ex01-001",
+   "part": 1,
+   "level": 600,
+   "pool": "exam-01",
+   "accent": "US",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "travel"
+   ],
+   "image": "img/p1-ex01-001.jpg",
+   "credit": "Angelo DeSantis from Berkeley, US · CC BY 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Rows of seats face a window.",
+    "Passengers are boarding an airplane.",
+    "Luggage is being loaded onto a plane.",
+    "A plane is taking off."
+   ],
+   "answer": 0,
+   "explanation": "Salle d'embarquement vide : des rangées de sièges font face à la baie vitrée, « rows of seats face a window ».",
+   "trap": "L'avion est visible derrière la vitre, mais il est à l'arrêt et personne n'embarque."
+  },
+  {
+   "id": "p1-ex01-002",
+   "part": 1,
+   "level": 600,
+   "pool": "exam-01",
+   "accent": "UK",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "community"
+   ],
+   "image": "img/p1-ex01-002.jpg",
+   "credit": "Adam Jones, Ph.D. · CC BY-SA 3.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A car is being parked near a fence.",
+    "A man is reading a newspaper on a bench.",
+    "A man is folding a newspaper.",
+    "Some bushes are being trimmed."
+   ],
+   "answer": 1,
+   "explanation": "Un homme assis sur un banc lit un journal : « reading a newspaper on a bench ».",
+   "trap": "« folding a newspaper » reprend l'objet avec une action fausse ; la voiture à l'arrière-plan est déjà garée."
+  },
+  {
+   "id": "p1-ex01-003",
+   "part": 1,
+   "level": 600,
+   "pool": "exam-01",
+   "accent": "AU",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "retail"
+   ],
+   "image": "img/p1-ex01-003.jpg",
+   "credit": "RG72 · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A cashier is scanning some items.",
+    "Shelves are being restocked.",
+    "A woman is choosing some peppers.",
+    "A customer is pushing a shopping cart."
+   ],
+   "answer": 2,
+   "explanation": "La femme en manteau rouge prend des poivrons dans un bac : « choosing some peppers ».",
+   "trap": "Le chariot et les rayons sont dans le décor, mais aucune des actions A, B, D n'a lieu."
+  },
+  {
+   "id": "p1-ex01-004",
+   "part": 1,
+   "level": 800,
+   "pool": "exam-01",
+   "accent": "US",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "community"
+   ],
+   "image": "img/p1-ex01-004.jpg",
+   "credit": "Artaxerxes · CC BY-SA 3.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A man is riding a bicycle on the grass.",
+    "A car is being parked in a driveway.",
+    "A man is pumping up a tire.",
+    "A bicycle has been mounted on a repair stand."
+   ],
+   "answer": 3,
+   "explanation": "Le vélo est fixé sur un pied d'atelier et l'homme travaille dessus : « mounted on a repair stand ».",
+   "trap": "« pumping up a tire » est une action de réparation plausible, mais aucune pompe n'est visible : ne choisis pas une réponse parce qu'elle « pourrait » être vraie."
+  },
+  {
+   "id": "p1-ex01-005",
+   "part": 1,
+   "level": 800,
+   "pool": "exam-01",
+   "accent": "CA",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "restaurant"
+   ],
+   "image": "img/p1-ex01-005.jpg",
+   "credit": "Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Tables have been set for a meal.",
+    "Diners are being served their food.",
+    "Chairs are stacked in a corner.",
+    "A waiter is pouring some water."
+   ],
+   "answer": 0,
+   "explanation": "Salle de restaurant vide avec verres et sets disposés : « tables have been set ».",
+   "trap": "Sans personne sur la photo, « diners » et « waiter » sont impossibles ; les chaises sont en place, pas empilées."
+  },
+  {
+   "id": "p1-ex01-006",
+   "part": 1,
+   "level": 900,
+   "pool": "exam-01",
+   "accent": "UK",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "retail"
+   ],
+   "image": "img/p1-ex01-006.jpg",
+   "credit": "PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Fruit is being loaded into crates.",
+    "A vendor is handing a bag to a customer.",
+    "A woman is paying at a cash register.",
+    "A man is weighing some bananas."
+   ],
+   "answer": 1,
+   "explanation": "La vendeuse tend un sachet au client en rouge : « handing a bag to a customer ».",
+   "trap": "Les bananes sont partout sur la photo, mais personne ne les pèse ; aucune caisse enregistreuse n'est visible."
+  }
+ ]
+}

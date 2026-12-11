@@ -1,0 +1,378 @@
+{
+  "items": [
+    {
+      "id": "p7-prac-017",
+      "part": 7,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["retail", "office"],
+      "passages": [
+        {
+          "type": "advertisement",
+          "heading": "Deskline Office Furniture — Spring Clearance Sale, April 1–15",
+          "text": "Make room for new stock and save! For two weeks only, Deskline is offering the following discounts at our Riverton showroom and online at www.deskline.example:\n\n- 30% off all office chairs, including the popular Altum ergonomic series\n- 20% off standing desks and desk accessories\n- 15% off filing cabinets and bookcases\n\nFree delivery within 30 miles of Riverton on orders over $400. Orders below $400 are subject to a $45 delivery fee. Assembly service is available for $25 per item.\n\nBusiness customers who present a company tax ID receive an additional 5% off the total order. All sale items are final sale and cannot be returned, except in the case of a manufacturing defect.\n\nQuestions? E-mail sales@deskline.example or call 555-0170, Monday–Saturday, 9:00 A.M.–6:00 P.M."
+        },
+        {
+          "type": "e-mail",
+          "heading": "To: sales@deskline.example\nFrom: Nadia Benavidez <n.benavidez@tamsin-arch.example>\nDate: April 9\nSubject: Order #DL-55821",
+          "text": "Hello,\n\nI placed an order on your website on April 7 for four Altum ergonomic chairs and one standing desk for our architecture firm in Riverton. The order total before discounts came to $1,860, and I selected the assembly service for all five items.\n\nI have two concerns. First, the confirmation e-mail shows the chair discount but no additional reduction, even though I entered our company tax ID during checkout. Second, I was charged for delivery, although our office is only six miles from your showroom.\n\nCould you please review the invoice and send a corrected version? We would also like to add two filing cabinets to the same order, if that is still possible before the delivery on April 14.\n\nThank you,\nNadia Benavidez\nOffice Manager, Tamsin Architects"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-017-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the advertisement?",
+          "choices": [
+            "To announce the relocation of a store",
+            "To promote reduced prices for a limited time",
+            "To introduce a new line of office chairs",
+            "To recruit staff for a showroom"
+          ],
+          "answer": 1,
+          "explanation": "Le titre « Spring Clearance Sale, April 1–15 » et « For two weeks only » montrent qu'il s'agit de promotions limitées dans le temps.",
+          "trap": "La série Altum est citée comme « popular », donc déjà existante ; il ne s'agit pas d'un lancement."
+        },
+        {
+          "id": "p7-prac-017-q2",
+          "qtype": "detail",
+          "stem": "According to the advertisement, what costs $25?",
+          "choices": [
+            "Having an item delivered",
+            "Having an item put together",
+            "Returning a sale item",
+            "Opening a business account"
+          ],
+          "answer": 1,
+          "explanation": "« Assembly service is available for $25 per item » : le montage d'un article coûte 25 dollars.",
+          "trap": "La livraison coûte $45 sous $400 et les articles en solde ne peuvent pas être retournés."
+        },
+        {
+          "id": "p7-prac-017-q3",
+          "qtype": "cross-reference",
+          "stem": "What discount should Ms. Benavidez's company receive in addition to the sale prices?",
+          "choices": [
+            "5%",
+            "15%",
+            "20%",
+            "30%"
+          ],
+          "answer": 0,
+          "explanation": "L'e-mail indique qu'elle a saisi « our company tax ID » pour une entreprise, et la publicité accorde aux « Business customers who present a company tax ID » 5 % supplémentaires.",
+          "trap": "30 % et 20 % sont les remises déjà appliquées sur les chaises et le bureau ; la question porte sur la remise additionnelle."
+        },
+        {
+          "id": "p7-prac-017-q4",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about the delivery charge on Ms. Benavidez's order?",
+          "choices": [
+            "It was applied by mistake.",
+            "It was correct because her office is too far from the showroom.",
+            "It was correct because her order was under $400.",
+            "It was waived because she is a business customer."
+          ],
+          "answer": 0,
+          "explanation": "La livraison est gratuite « within 30 miles of Riverton on orders over $400 » ; son bureau est à six miles et sa commande dépasse $1,800, donc les frais n'auraient pas dû être facturés.",
+          "trap": "Elle a bel et bien été facturée (« I was charged for delivery »), donc rien n'a été annulé ; les deux conditions de gratuité sont remplies."
+        },
+        {
+          "id": "p7-prac-017-q5",
+          "qtype": "detail",
+          "stem": "What does Ms. Benavidez ask about in her e-mail?",
+          "choices": [
+            "Changing the delivery date",
+            "Returning a defective chair",
+            "Adding items to her order",
+            "Canceling the assembly service"
+          ],
+          "answer": 2,
+          "explanation": "« We would also like to add two filing cabinets to the same order » : elle demande si elle peut ajouter des articles.",
+          "trap": "Elle mentionne la date du 14 avril pour savoir si l'ajout est encore possible, pas pour la modifier."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-018",
+      "part": 7,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["hr", "travel"],
+      "passages": [
+        {
+          "type": "job posting",
+          "heading": "Regional Sales Representative — Caldera Travel Group\nPosted: June 3 | Location: Based in Marlow, with travel across the northern region",
+          "text": "Caldera Travel Group, a provider of group tours for schools and clubs, is looking for an energetic Regional Sales Representative to develop new accounts and manage existing ones across our northern territory.\n\nWhat you will do:\n- Visit schools, sports clubs, and community organizations to present our tour packages\n- Prepare customized quotes and follow up on inquiries within 24 hours\n- Represent Caldera at three regional trade fairs each year\n- Report weekly to the Sales Director\n\nWhat we require:\n- A minimum of three years of sales experience, preferably in travel or hospitality\n- A valid driver's license and willingness to travel up to three days per week\n- Confident presentation skills and comfort with customer-management software\n- Availability to start no later than August 1\n\nA company car, laptop, and phone are provided. Please send a résumé and cover letter to Ms. Olwen Pak, Sales Director, at hiring@calderatravel.example by June 24."
+        },
+        {
+          "type": "letter",
+          "heading": "June 18\n\nMs. Olwen Pak\nSales Director, Caldera Travel Group\n14 Quay Road, Marlow",
+          "text": "Dear Ms. Pak,\n\nI am writing to apply for the position of Regional Sales Representative advertised on your website.\n\nFor the past five years I have been an account executive at Fenwick Conference Hotels, where I manage forty corporate clients and have exceeded my sales targets in each of the last four years. Before that, I spent two years as a tour guide, which gave me a firsthand understanding of what makes a group trip succeed. I present to groups regularly and have used two leading customer-management platforms daily since 2022.\n\nI hold a clean driver's license and am used to being on the road several days a week. I should mention that my current contract requires eight weeks' notice, so the earliest I could begin would be the middle of August. I hope this will not be an obstacle.\n\nMy résumé is attached, and I would welcome the chance to discuss the role.\n\nSincerely,\nRowan Ghorbani"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-018-q1",
+          "qtype": "detail",
+          "stem": "According to the job posting, what will the successful candidate do?",
+          "choices": [
+            "Lead tours for school groups",
+            "Attend several trade events each year",
+            "Design new tour packages",
+            "Train junior sales staff"
+          ],
+          "answer": 1,
+          "explanation": "« Represent Caldera at three regional trade fairs each year » : le poste implique de participer à plusieurs salons professionnels par an.",
+          "trap": "Le représentant présente les circuits aux écoles et clubs, il ne les guide pas ni ne les conçoit."
+        },
+        {
+          "id": "p7-prac-018-q2",
+          "qtype": "detail",
+          "stem": "What does Caldera Travel Group provide to the sales representative?",
+          "choices": [
+            "A vehicle",
+            "Housing in Marlow",
+            "A travel allowance",
+            "Language training"
+          ],
+          "answer": 0,
+          "explanation": "« A company car, laptop, and phone are provided » : une voiture de fonction est fournie.",
+          "trap": "Le poste est basé à Marlow, mais aucun logement ni aucune indemnité de déplacement n'est mentionné."
+        },
+        {
+          "id": "p7-prac-018-q3",
+          "qtype": "cross-reference",
+          "stem": "Which requirement of the position does Mr. Ghorbani NOT appear to meet?",
+          "choices": [
+            "The length of sales experience",
+            "The starting date",
+            "The willingness to travel",
+            "Familiarity with software"
+          ],
+          "answer": 1,
+          "explanation": "L'annonce exige une « Availability to start no later than August 1 », mais la lettre indique que « the earliest I could begin would be the middle of August ».",
+          "trap": "Il a cinq ans d'expérience (trois exigés), voyage déjà plusieurs jours par semaine et utilise des logiciels de gestion client depuis 2022."
+        },
+        {
+          "id": "p7-prac-018-q4",
+          "qtype": "cross-reference",
+          "stem": "What is indicated about Mr. Ghorbani's experience?",
+          "choices": [
+            "He has more years in sales than the position requires.",
+            "He has worked for Caldera Travel Group before.",
+            "He has sold tour packages to schools.",
+            "He has managed a team of sales representatives."
+          ],
+          "answer": 0,
+          "explanation": "L'annonce demande « A minimum of three years of sales experience » ; il a passé « the past five years » comme account executive, soit deux ans de plus.",
+          "trap": "Il a été guide touristique, pas vendeur de circuits scolaires ; il gère quarante clients, pas une équipe de commerciaux."
+        },
+        {
+          "id": "p7-prac-018-q5",
+          "qtype": "inference",
+          "stem": "What is suggested about Mr. Ghorbani's current employer?",
+          "choices": [
+            "It is closing its office in Marlow.",
+            "It requires employees to give notice before leaving.",
+            "It plans to promote Mr. Ghorbani soon.",
+            "It is a client of Caldera Travel Group."
+          ],
+          "answer": 1,
+          "explanation": "« my current contract requires eight weeks' notice » : son employeur actuel impose un préavis de huit semaines.",
+          "trap": "Fenwick Conference Hotels est un employeur du secteur hôtelier ; rien ne le relie à Caldera comme client."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-019",
+      "part": 7,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["events", "technology"],
+      "passages": [
+        {
+          "type": "web page",
+          "heading": "www.northerndatasummit.example/register\nNorthern Data Summit — October 15–16, Hallam Convention Center",
+          "text": "Registration options\n\nFull conference pass (both days, all keynote and breakout sessions, lunch included)\n- Early-bird rate (register by August 31): $590\n- Standard rate (September 1–October 10): $720\n- On-site rate: $800\n\nOne-day pass (October 15 or October 16): $410\n\nPre-conference workshops (October 14, 9:00 A.M.–4:00 P.M.), $250 each, limited to 25 participants:\n- W1: Data Visualization for Decision Makers\n- W2: Introduction to Machine Learning Pipelines\n- W3: Privacy Regulations Update\n\nGroups of three or more from the same organization receive 10% off conference passes (workshops excluded). Substitutions of attendees are permitted free of charge until October 10. Cancellations before September 30 receive a full refund minus a $50 processing fee; no refunds after that date."
+        },
+        {
+          "type": "invoice",
+          "heading": "Northern Data Summit — RECEIPT No. 3127\nIssued: August 28\nBilled to: Harrowgate Analytics, Attn: Emil Comeau",
+          "text": "Item | Attendee | Amount\nFull conference pass, early-bird | Emil Comeau | $590.00\nFull conference pass, early-bird | Lucia Otani | $590.00\nFull conference pass, early-bird | Samir Nawzad | $590.00\nWorkshop W2 | Lucia Otani | $250.00\nWorkshop W3 | Samir Nawzad | $250.00\n\nSubtotal: $2,270.00\nGroup discount (10% on passes): -$177.00\nTOTAL PAID: $2,093.00\nPaid by corporate card ending 4471\n\nConfirmation e-mails have been sent to each attendee. Workshop participants should bring a laptop with the software listed on the workshop page already installed. Please keep this receipt for your records; it will be required for any changes to the registration."
+        },
+        {
+          "type": "e-mail",
+          "heading": "To: registration@northerndatasummit.example\nFrom: Emil Comeau <e.comeau@harrowgate.example>\nDate: October 3\nSubject: Receipt No. 3127 — attendee change",
+          "text": "Hello,\n\nOne of our registered attendees, Samir Nawzad, has left the company, and we would like his place to be taken by a new colleague, Theo Annesly. Mr. Annesly will attend both conference days, and he would also like to take over the workshop seat on October 14 if that is possible. His e-mail address is t.annesly@harrowgate.example.\n\nSeparately, Lucia Otani now has a conflict on the second day of the conference. She will still attend her workshop and the first day. I understand that one-day passes are cheaper than full passes; could the difference be refunded, or at least credited toward next year's event?\n\nThank you for your help.\n\nEmil Comeau\nOperations Manager, Harrowgate Analytics"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-019-q1",
+          "qtype": "detail",
+          "stem": "According to the web page, what is included in a full conference pass?",
+          "choices": [
+            "A pre-conference workshop",
+            "A midday meal",
+            "Hotel accommodation",
+            "Parking at the convention center"
+          ],
+          "answer": 1,
+          "explanation": "Le pass complet comprend « lunch included », soit un repas de midi.",
+          "trap": "Les ateliers sont facturés à part ($250 chacun) et ne sont pas inclus dans le pass."
+        },
+        {
+          "id": "p7-prac-019-q2",
+          "qtype": "cross-reference",
+          "stem": "Why did Harrowgate Analytics pay $590 per conference pass?",
+          "choices": [
+            "The company registered before the end of August.",
+            "The company is a sponsor of the event.",
+            "The company purchased one-day passes.",
+            "The company registered at the convention center."
+          ],
+          "answer": 0,
+          "explanation": "Le reçu est daté du 28 août (« Issued: August 28 ») et la page Web indique que le tarif early-bird de $590 s'applique si l'on s'inscrit « by August 31 ».",
+          "trap": "Les pass d'une journée coûtent $410 et le tarif sur place $800 ; aucun sponsor n'est mentionné."
+        },
+        {
+          "id": "p7-prac-019-q3",
+          "qtype": "cross-reference",
+          "stem": "Which workshop will Mr. Annesly most likely attend?",
+          "choices": [
+            "Data Visualization for Decision Makers",
+            "Introduction to Machine Learning Pipelines",
+            "Privacy Regulations Update",
+            "He will not attend a workshop."
+          ],
+          "answer": 2,
+          "explanation": "Il reprend la place de Samir Nawzad, y compris « the workshop seat » ; le reçu montre que M. Nawzad était inscrit à l'atelier W3, qui est « Privacy Regulations Update » sur la page Web.",
+          "trap": "W2 (Machine Learning) est l'atelier de Lucia Otani, pas celui de M. Nawzad."
+        },
+        {
+          "id": "p7-prac-019-q4",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Mr. Comeau's request to replace Mr. Nawzad?",
+          "choices": [
+            "It will incur a $50 processing fee.",
+            "It should be accepted at no charge.",
+            "It was submitted too late.",
+            "It requires Mr. Nawzad's approval."
+          ],
+          "answer": 1,
+          "explanation": "L'e-mail est daté du 3 octobre et la page Web précise que « Substitutions of attendees are permitted free of charge until October 10 ».",
+          "trap": "Les $50 concernent les annulations avant le 30 septembre, pas les remplacements de participants."
+        },
+        {
+          "id": "p7-prac-019-q5",
+          "qtype": "inference",
+          "stem": "What is suggested about Ms. Otani?",
+          "choices": [
+            "She is unlikely to receive any money back.",
+            "She will attend the conference on October 16.",
+            "She has registered for two workshops.",
+            "She has left Harrowgate Analytics."
+          ],
+          "answer": 0,
+          "explanation": "La demande de remboursement partiel est faite le 3 octobre, alors que la page Web stipule « no refunds after » le 30 septembre.",
+          "trap": "Le 16 octobre est le deuxième jour, celui où elle a un empêchement ; c'est M. Nawzad qui a quitté l'entreprise."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-020",
+      "part": 7,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["real-estate", "office"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Riverbend Mill Reopens as Business Hub",
+          "text": "ELDERTON (March 3)—Nearly a decade after the last loom fell silent, the Riverbend Mill has reopened as a 120,000-square-foot business campus aimed at small and midsize firms priced out of the downtown core. The $46 million conversion, led by developer Kestrel Urban, preserved the brick exterior while adding a rooftop solar array that supplies about 40 percent of the building's electricity.\n\nTenants signing leases of five years or longer before June 30 will qualify for the city's Heritage Workplace Program, which refunds half of a company's local business tax for its first three years at the site. Early occupants include a software firm and a specialty food distributor; roughly 60 percent of the space remains available.\n\nCritics have questioned whether the mill's location, a 15-minute drive from the nearest train station, will deter younger workers. Kestrel says a shuttle service to the station is under discussion."
+        },
+        {
+          "type": "e-mail",
+          "heading": "To: Ines Benavidez, Chief Executive\nFrom: Marcus Phan, Chief Financial Officer\nDate: April 11\nSubject: Riverbend Mill—numbers",
+          "text": "Ines,\n\nI toured Riverbend yesterday with the broker. The third-floor suite is 9,800 square feet, almost double what we have now, at $21 per square foot compared with the $34 we pay downtown. Even after fit-out costs, we would save roughly $190,000 a year, and that is before any tax relief.\n\nTo get the tax refund, we would have to commit to at least five years and sign within the next eleven weeks. That is a tight timeline, but the broker confirmed that two other firms are looking at the same floor.\n\nMy main reservation is the commute. About a third of our staff rely on the train, and the shuttle Kestrel mentioned does not exist yet. I would not want to announce a move without a firm answer on that.\n\nMarcus"
+        },
+        {
+          "type": "memo",
+          "heading": "MEMO\nTo: All Staff, Lantern Digital\nFrom: Ines Benavidez, Chief Executive\nDate: June 2\nRe: Our new home",
+          "text": "I am delighted to announce that Lantern Digital has signed a six-year lease on the third floor of the Riverbend Mill in Elderton. We expect to move during the last week of September.\n\nThe new office gives us nearly twice our current space, including a dedicated client-demonstration room and a quiet library area that many of you requested in last year's survey.\n\nI know that transportation has been a concern. Kestrel Urban has confirmed that a free shuttle will run between the mill and Elderton Station every 20 minutes from 7:00 to 9:30 A.M. and 4:30 to 7:00 P.M., beginning the week we arrive. In addition, anyone whose commuting costs increase as a result of the move may claim up to $60 per month toward public transit passes.\n\nMarcus Phan will hold two information sessions on June 9 and 16. Please bring your questions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-020-q1",
+          "qtype": "detail",
+          "stem": "According to the article, what is true about the Riverbend Mill?",
+          "choices": [
+            "It is located in the center of Elderton.",
+            "It generates part of its own electricity.",
+            "It is already fully occupied.",
+            "It was converted by the city government."
+          ],
+          "answer": 1,
+          "explanation": "« a rooftop solar array that supplies about 40 percent of the building's electricity » : le bâtiment produit une partie de son énergie.",
+          "trap": "Le campus vise les entreprises « priced out of the downtown core », il n'est donc pas au centre-ville ; 60 % de l'espace reste disponible et le promoteur est Kestrel Urban."
+        },
+        {
+          "id": "p7-prac-020-q2",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word 'deter' in paragraph 3, line 1, is closest in meaning to",
+          "choices": [
+            "discourage",
+            "delay",
+            "attract",
+            "confuse"
+          ],
+          "answer": 0,
+          "explanation": "Les critiques se demandent si l'éloignement de la gare va « deter younger workers », c'est-à-dire les dissuader, les décourager de venir.",
+          "trap": "« attract » est le contraire ; le contexte (une critique sur la localisation) exclut un sens positif."
+        },
+        {
+          "id": "p7-prac-020-q3",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Lantern Digital's lease?",
+          "choices": [
+            "It qualifies the company for a reduction in local taxes.",
+            "It was signed after the program deadline.",
+            "It covers the entire third floor of the mill.",
+            "It is shorter than the developer requested."
+          ],
+          "answer": 0,
+          "explanation": "L'article exige un bail « of five years or longer before June 30 » pour le Heritage Workplace Program ; le mémo du 2 juin annonce « a six-year lease » déjà signé, donc les conditions sont remplies.",
+          "trap": "Le bail de six ans dépasse le minimum de cinq ans et le mémo est daté avant le 30 juin ; l'e-mail parle d'une « suite », pas de tout l'étage."
+        },
+        {
+          "id": "p7-prac-020-q4",
+          "qtype": "cross-reference",
+          "stem": "How was Mr. Phan's main concern addressed?",
+          "choices": [
+            "The company will pay for staff parking at the mill.",
+            "A shuttle service to the train station has been confirmed.",
+            "The move was postponed until the shuttle exists.",
+            "Staff who use the train will work from home."
+          ],
+          "answer": 1,
+          "explanation": "Dans l'e-mail, sa « main reservation is the commute » car la navette « does not exist yet » ; le mémo annonce que « Kestrel Urban has confirmed that a free shuttle will run » dès l'arrivée.",
+          "trap": "Le déménagement est maintenu fin septembre ; l'aide de $60 concerne les transports en commun, pas le parking."
+        },
+        {
+          "id": "p7-prac-020-q5",
+          "qtype": "detail",
+          "stem": "What will happen on June 9?",
+          "choices": [
+            "The company will move to its new office.",
+            "Employees can attend a question-and-answer session.",
+            "The shuttle service will begin operating.",
+            "The lease will be signed."
+          ],
+          "answer": 1,
+          "explanation": "« Marcus Phan will hold two information sessions on June 9 and 16. Please bring your questions. » : une séance d'information est prévue ce jour-là.",
+          "trap": "Le déménagement et la navette sont prévus pour la dernière semaine de septembre ; le bail est déjà signé."
+        }
+      ]
+    }
+  ]
+}

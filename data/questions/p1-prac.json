@@ -1,0 +1,429 @@
+{
+ "items": [
+  {
+   "id": "p1-prac-001",
+   "part": 1,
+   "level": 400,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "office"
+   ],
+   "image": "img/p1-prac-001.jpg",
+   "credit": "Patsy Lynch · Public domain · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A man is typing on a laptop.",
+    "Some people are leaving the office.",
+    "A woman is answering the phone.",
+    "The printer is being repaired."
+   ],
+   "answer": 0,
+   "explanation": "Au premier plan, un homme tape sur un ordinateur portable : « is typing on a laptop ». Les deux collègues discutent, personne ne part ni ne téléphone.",
+   "trap": "« printer » : il y a bien une imprimante sur la photo, mais personne ne la répare. Un objet présent ne suffit pas, l'action doit être exacte."
+  },
+  {
+   "id": "p1-prac-002",
+   "part": 1,
+   "level": 400,
+   "pool": "practice",
+   "accent": "UK",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "restaurant"
+   ],
+   "image": "img/p1-prac-002.jpg",
+   "credit": "Sunnya343 · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "The cook is washing some dishes.",
+    "A man is preparing food on a grill.",
+    "Customers are waiting in line.",
+    "Plates are being stacked on a shelf."
+   ],
+   "answer": 1,
+   "explanation": "L'homme en tablier cuisine sur une plaque chauffante : « preparing food on a grill ». Aucun client n'est visible.",
+   "trap": "« dishes » et « plates » sont visibles, mais personne ne les lave ni ne les empile : attention aux actions inventées autour d'objets réels."
+  },
+  {
+   "id": "p1-prac-003",
+   "part": 1,
+   "level": 400,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "transport"
+   ],
+   "image": "img/p1-prac-003.jpg",
+   "credit": "sari · CC BY-SA 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A man is riding a bicycle.",
+    "The street is being cleaned.",
+    "Some bicycles are parked against a wall.",
+    "People are crossing the road."
+   ],
+   "answer": 2,
+   "explanation": "Photo sans personnage : la bonne réponse décrit l'état des objets, « bicycles are parked against a wall ».",
+   "trap": "Quand il n'y a personne sur la photo, toute réponse qui décrit une personne en action (« a man is riding ») est fausse d'office."
+  },
+  {
+   "id": "p1-prac-004",
+   "part": 1,
+   "level": 400,
+   "pool": "practice",
+   "accent": "AU",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "education"
+   ],
+   "image": "img/p1-prac-004.jpg",
+   "credit": "Alex Proimos from Sydney, Australia · CC BY 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A librarian is closing the windows.",
+    "Students are standing in line.",
+    "The chairs are being moved.",
+    "Books are arranged on shelves."
+   ],
+   "answer": 3,
+   "explanation": "Grande salle de bibliothèque : les livres sont rangés sur des étagères, « arranged on shelves ». Les gens sont assis, pas debout en file.",
+   "trap": "Les réponses au passif (« are being moved ») décrivent une action en cours : les chaises ne bougent pas, elles sont occupées."
+  },
+  {
+   "id": "p1-prac-005",
+   "part": 1,
+   "level": 600,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "transport"
+   ],
+   "image": "img/p1-prac-005.jpg",
+   "credit": "YVSREDDY · CC BY-SA 3.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "The bus is being washed.",
+    "Passengers are getting on a bus.",
+    "People are waiting at a ticket counter.",
+    "A driver is checking the tires."
+   ],
+   "answer": 1,
+   "explanation": "Des passagers montent par la porte arrière du bus : « getting on a bus » (= boarding).",
+   "trap": "« ticket counter » et « driver » sont des mots du champ lexical du bus, mais rien sur la photo ne les montre."
+  },
+  {
+   "id": "p1-prac-006",
+   "part": 1,
+   "level": 600,
+   "pool": "practice",
+   "accent": "UK",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "community"
+   ],
+   "image": "img/p1-prac-006.jpg",
+   "credit": "Rudolph.A.furtado · Public domain · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A man is painting a railing.",
+    "Some tourists are taking photographs.",
+    "A trash can is being emptied.",
+    "A man is playing a guitar outdoors."
+   ],
+   "answer": 3,
+   "explanation": "Un musicien joue de la guitare assis sur une place avec vue sur la ville : « playing a guitar outdoors ».",
+   "trap": "La poubelle (« trash can ») et la balustrade (« railing ») sont présentes : les distracteurs s'appuient sur des objets visibles avec une action fausse."
+  },
+  {
+   "id": "p1-prac-007",
+   "part": 1,
+   "level": 600,
+   "pool": "practice",
+   "accent": "CA",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "transport"
+   ],
+   "image": "img/p1-prac-007.jpg",
+   "credit": "Billie Grace Ward from New York, USA · CC BY 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Pedestrians are crossing the street.",
+    "A woman is getting into a taxi.",
+    "A truck is being unloaded.",
+    "People are waiting for the light to change."
+   ],
+   "answer": 0,
+   "explanation": "Trois personnes marchent sur le passage piéton : « crossing the street ».",
+   "trap": "« waiting for the light » : ils sont déjà en train de traverser, pas d'attendre. Le temps de l'action compte."
+  },
+  {
+   "id": "p1-prac-008",
+   "part": 1,
+   "level": 600,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "travel"
+   ],
+   "image": "img/p1-prac-008.jpg",
+   "credit": "Bill Bradford from Houston, TX, USA · CC BY 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Passengers are boarding a train.",
+    "A train is pulling into the station.",
+    "Some people are waiting on a platform.",
+    "Luggage is being loaded onto a cart."
+   ],
+   "answer": 2,
+   "explanation": "Deux personnes avec une valise attendent sur le quai, aucun train n'est à quai : « waiting on a platform ».",
+   "trap": "Le wagon au loin ne bouge pas et personne ne monte dedans : « boarding » et « pulling into » décrivent des actions absentes."
+  },
+  {
+   "id": "p1-prac-009",
+   "part": 1,
+   "level": 600,
+   "pool": "practice",
+   "accent": "AU",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "retail"
+   ],
+   "image": "img/p1-prac-009.jpg",
+   "credit": "RG72 · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A clerk is restocking the shelves.",
+    "A shopper is selecting some vegetables.",
+    "Carrots are being weighed at a counter.",
+    "A woman is pushing a cart down an aisle."
+   ],
+   "answer": 1,
+   "explanation": "La femme choisit des carottes dans un bac : « selecting some vegetables ».",
+   "trap": "Elle a un chariot, mais elle ne le pousse pas ; les carottes ne sont pas pesées. Vérifie l'action, pas seulement l'objet."
+  },
+  {
+   "id": "p1-prac-010",
+   "part": 1,
+   "level": 800,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "manufacturing"
+   ],
+   "image": "img/p1-prac-010.jpg",
+   "credit": "Bembety · CC0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A car is being towed away.",
+    "A man is washing a windshield.",
+    "A mechanic is working under the hood of a car.",
+    "Tools have been arranged on a bench."
+   ],
+   "answer": 2,
+   "explanation": "L'homme a les mains dans le moteur, capot ouvert : « working under the hood ».",
+   "trap": "« windshield » (pare-brise) est visible en haut de l'image : le distracteur reprend un élément réel avec une action fausse."
+  },
+  {
+   "id": "p1-prac-011",
+   "part": 1,
+   "level": 800,
+   "pool": "practice",
+   "accent": "UK",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "community"
+   ],
+   "image": "img/p1-prac-011.jpg",
+   "credit": "Balcer · CC BY 2.5 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Workers are repairing a bridge.",
+    "A footbridge stretches over a path.",
+    "Cars are crossing a bridge.",
+    "A flag is being raised on a pole."
+   ],
+   "answer": 1,
+   "explanation": "Photo sans personne : une passerelle métallique enjambe un chemin, « stretches over a path ».",
+   "trap": "Les drapeaux sont déjà hissés et personne ne les manipule : « is being raised » décrit une action en cours qui n'existe pas."
+  },
+  {
+   "id": "p1-prac-012",
+   "part": 1,
+   "level": 800,
+   "pool": "practice",
+   "accent": "CA",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "community"
+   ],
+   "image": "img/p1-prac-012.jpg",
+   "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Some boats are tied to a dock.",
+    "People are strolling along the shore.",
+    "Leaves are being raked into piles.",
+    "A wooden bridge is reflected in the water."
+   ],
+   "answer": 3,
+   "explanation": "Le pont en bois se reflète dans l'étang : « reflected in the water ». Aucune personne, aucun bateau.",
+   "trap": "Les feuilles d'automne au sol peuvent faire penser à « raked », mais personne ne ratisse."
+  },
+  {
+   "id": "p1-prac-013",
+   "part": 1,
+   "level": 800,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "transport"
+   ],
+   "image": "img/p1-prac-013.jpg",
+   "credit": "玄史生 · CC0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A train has just arrived at the station.",
+    "Commuters are waiting behind a line on a platform.",
+    "Passengers are exiting through the doors.",
+    "A man is buying a ticket from a machine."
+   ],
+   "answer": 1,
+   "explanation": "Les voyageurs attendent derrière la ligne au sol, portes palières fermées : « waiting behind a line ».",
+   "trap": "Les portes sont fermées : aucun train à quai, personne ne sort. Le panneau annonce un train dans deux minutes."
+  },
+  {
+   "id": "p1-prac-014",
+   "part": 1,
+   "level": 900,
+   "pool": "practice",
+   "accent": "UK",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "community"
+   ],
+   "image": "img/p1-prac-014.jpg",
+   "credit": "Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Bicycles have been left near a tree.",
+    "Streetlights are being installed.",
+    "A couple is sitting on a bench.",
+    "Cyclists are riding through a park."
+   ],
+   "answer": 0,
+   "explanation": "Scène de nuit : des vélos sont garés au pied d'un arbre, « have been left near a tree ». Les bancs sont vides.",
+   "trap": "Le present perfect passif (« have been left ») décrit un résultat visible, pas une action en cours : c'est fréquent en Part 1 pour les objets."
+  },
+  {
+   "id": "p1-prac-015",
+   "part": 1,
+   "level": 900,
+   "pool": "practice",
+   "accent": "US",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "transport"
+   ],
+   "image": "img/p1-prac-015.jpg",
+   "credit": "Diego Torres Silvestre from Sao Paulo, Brazil · CC BY 2.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "Pedestrians are boarding a bus.",
+    "A bus has stopped beside a crosswalk.",
+    "A traffic light is being repaired.",
+    "Cars are parked in front of a store."
+   ],
+   "answer": 1,
+   "explanation": "Le bus est arrêté près du passage piéton pendant que des gens traversent : « has stopped beside a crosswalk ».",
+   "trap": "Les piétons traversent devant le bus, ils ne montent pas dedans : « boarding » est le piège classique de la photo de bus."
+  },
+  {
+   "id": "p1-prac-016",
+   "part": 1,
+   "level": 900,
+   "pool": "practice",
+   "accent": "AU",
+   "speakers": {
+    "r": "M1"
+   },
+   "tags": [
+    "education"
+   ],
+   "image": "img/p1-prac-016.jpg",
+   "credit": "Djembayz · CC BY-SA 3.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A clerk is labeling some boxes.",
+    "Some books are stacked on the floor.",
+    "Volumes have been lined up on a shelf.",
+    "A shelf is being assembled."
+   ],
+   "answer": 2,
+   "explanation": "Des volumes sont alignés sur une étagère : « lined up on a shelf ». Personne sur la photo.",
+   "trap": "« labeling » : les livres portent des étiquettes, mais personne n'est en train de les coller."
+  },
+  {
+   "id": "p1-prac-017",
+   "part": 1,
+   "level": 900,
+   "pool": "practice",
+   "accent": "CA",
+   "speakers": {
+    "r": "W1"
+   },
+   "tags": [
+    "retail"
+   ],
+   "image": "img/p1-prac-017.jpg",
+   "credit": "PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+   "stem": "Look at the picture.",
+   "choices": [
+    "A vendor is weighing some fruit.",
+    "Vegetables are being washed in a sink.",
+    "Shoppers are lining up at a counter.",
+    "Produce is displayed on a market stall."
+   ],
+   "answer": 3,
+   "explanation": "Gros plan sur des légumes et fruits étalés sur un étal de marché : « produce is displayed ».",
+   "trap": "« produce » (nom) signifie fruits et légumes frais, à ne pas confondre avec le verbe « to produce »."
+  }
+ ]
+}

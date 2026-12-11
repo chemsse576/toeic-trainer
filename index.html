@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEIC Trainer</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ET%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">TOEIC<span>Trainer</span></a>
+  <nav class="nav" id="nav">
+    <a href="#/" data-route="">Tableau de bord</a>
+    <a href="#/practice" data-route="practice">Entraînement</a>
+    <a href="#/exam" data-route="exam">Examens blancs</a>
+    <a href="#/notebook" data-route="notebook">Carnet d'erreurs</a>
+    <a href="#/vocab" data-route="vocab">Vocabulaire</a>
+    <a href="#/podcasts" data-route="podcasts">Labo d'écoute</a>
+    <a href="#/sheets" data-route="sheets">Fiches</a>
+    <a href="#/history" data-route="history">Historique</a>
+    <a href="#/guide" data-route="guide">Comment ça marche</a>
+    <a href="#/settings" data-route="settings">Réglages</a>
+  </nav>
+  <button class="icon-btn" id="themeBtn" title="Thème clair / sombre" aria-label="Changer de thème">◐</button>
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+</header>
+<main id="app" class="container"><div class="loading">Chargement des questions…</div></main>
+<nav class="tabbar" id="tabbar">
+  <a href="#/" data-route=""><span class="ti">🏠</span>Accueil</a>
+  <a href="#/practice" data-route="practice"><span class="ti">✏️</span>Séries</a>
+  <a href="#/exam" data-route="exam"><span class="ti">⏱️</span>Examens</a>
+  <a href="#/notebook" data-route="notebook"><span class="ti">🧠</span>Carnet</a>
+  <button type="button" id="moreBtn"><span class="ti">☰</span>Plus</button>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

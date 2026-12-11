@@ -1,0 +1,58 @@
+{
+ "quizzes": [
+  {
+   "page": "http://www.bbc.co.uk/programmes/p0psgn8p",
+   "title": "The future of Vietnam’s coffee",
+   "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+   "intro": "Écoute l'épisode une fois sans transcription, puis réponds. Les questions suivent l'ordre de l'épisode, comme en Part 4 du TOEIC.",
+   "questions": [
+    { "stem": "How many cups of coffee does Neil say he needs each day?", "choices": ["One", "Two", "Three", "None"], "answer": 1, "explanation": "Neil dit qu'il a besoin de deux tasses par jour ; Georgie en boit parfois trois. Piège : « three » est bien prononcé, mais par Georgie." },
+    { "stem": "What is the main question the programme sets out to answer?", "choices": ["Why Vietnamese people drink so much coffee", "Whether Vietnamese coffee can beat climate change", "How to make Vietnamese iced coffee", "Which country drinks the most coffee"], "answer": 1, "explanation": "Georgie annonce le sujet : « Will Vietnamese coffee beat climate change? ». En Part 4, l'objectif de l'annonce est presque toujours donné dans les premières phrases." },
+    { "stem": "According to the journalist Sen Nguyen, how many coffees had she already had that day?", "choices": ["One", "Two", "Three", "Four"], "answer": 2, "explanation": "Sen répond « Busted. This is my third one today. » Il faut convertir « third » en « three »." },
+    { "stem": "What does the expression “fess up” mean?", "choices": ["To stop drinking something", "To admit or confess something", "To order a drink", "To fall asleep"], "answer": 1, "explanation": "« Fess up » est une expression informelle pour « admit, confess »." },
+    { "stem": "Which country is the biggest coffee exporter in the world?", "choices": ["Vietnam", "Colombia", "Brazil", "Ethiopia"], "answer": 2, "explanation": "Le Vietnam est le deuxième exportateur mondial, après le Brésil. Piège classique : le pays dont on parle n'est pas la bonne réponse." },
+    { "stem": "What type of coffee bean is Vietnam famous for?", "choices": ["Arabica", "Robusta", "Liberica", "A blend of arabica and robusta"], "answer": 1, "explanation": "Le Brésil produit de l'arabica, le Vietnam est connu pour le robusta, plus amer." },
+    { "stem": "Why is arabica becoming harder to grow?", "choices": ["Because it needs cooler, higher places and temperatures are rising", "Because farmers prefer growing rice", "Because people drink less coffee", "Because it needs more rain than before"], "answer": 0, "explanation": "L'arabica préfère les climats frais en altitude ; avec le réchauffement, il devient plus difficile à cultiver." },
+    { "stem": "How do the farmers Sen Nguyen interviewed talk about the weather?", "choices": ["They use the words “climate change” all the time", "They say the rain is more regular than before", "They describe erratic weather and unbearable heat", "They say nothing has changed"], "answer": 2, "explanation": "Les agriculteurs n'emploient pas l'expression « climate change » : ils parlent de conditions « erratic » et d'une chaleur « unbearable »." },
+    { "stem": "What does “erratic” mean?", "choices": ["Very hot", "Unpredictable and changing often", "Slow and regular", "Extremely painful"], "answer": 1, "explanation": "« Erratic » = imprévisible, qui change souvent. « Unbearable » = insupportable, c'est l'autre mot de l'épisode." },
+    { "stem": "What was the correct answer to the quiz question about Vietnam’s coffee industry?", "choices": ["500,000 people", "1 million people", "2.5 million people", "5 million people"], "answer": 2, "explanation": "Neil propose un million ; la bonne réponse est 2,5 millions de personnes. Au TOEIC, note les chiffres dès que tu les entends." }
+   ]
+  },
+  {
+   "page": "http://www.bbc.co.uk/programmes/p0p4yd48",
+   "title": "Office English: Plans and strategies",
+   "transcript": "https://www.bbc.co.uk/learningenglish/english/features/office-english/260817",
+   "intro": "Vocabulaire de l'entreprise très proche de la Part 3 et de la Part 4 du TOEIC (objectifs, trimestres, KPI). Écoute une fois, puis réponds.",
+   "questions": [
+    { "stem": "According to Phil, what is a strategy?", "choices": ["A single target", "A very detailed plan with several steps", "A meeting with your manager", "A list of costs"], "answer": 1, "explanation": "Phil définit la stratégie comme un plan très détaillé, avec des étapes et des façons différentes de faire." },
+    { "stem": "What example of a strategy does Pippa give?", "choices": ["A recruitment strategy", "A sales strategy", "A marketing strategy", "A travel strategy"], "answer": 1, "explanation": "Pippa prend l'exemple d'une « sales strategy » pour augmenter les ventes." },
+    { "stem": "In the example “We’re aiming to cut costs by 25%”, what does the sentence express?", "choices": ["A deadline", "A complaint", "An objective", "A question"], "answer": 2, "explanation": "C'est le « what » : un objectif (« objective »), aussi appelé critère de réussite (« success criteria »)." },
+    { "stem": "How is a business year usually divided when people talk about timelines?", "choices": ["Into two halves", "Into three-month quarters", "Into weeks", "Into ten-day periods"], "answer": 1, "explanation": "L'année est découpée en trimestres de trois mois : Q1, Q2, Q3, Q4. Indispensable au TOEIC." },
+    { "stem": "In the example, when will the first phase of the plan be implemented?", "choices": ["In Q1", "In Q2", "In Q3", "In Q4"], "answer": 1, "explanation": "La première phase démarre au deuxième trimestre (Q2) et l'impact est évalué à la fin du troisième (Q3). Piège : deux trimestres sont cités." },
+    { "stem": "What kind of language does Phil recommend when describing how you will meet targets?", "choices": ["Vague language, such as “we’ll try to”", "Definite language, such as “we will”", "Questions", "Formal legal language"], "answer": 1, "explanation": "Phil conseille un langage affirmatif : « we will do » plutôt que « we'll try to do »." },
+    { "stem": "What does KPI stand for?", "choices": ["Key performance indicator", "Known product issue", "Key priority item", "Kind personal interest"], "answer": 0, "explanation": "KPI = key performance indicator : ce qu'on mesure pour savoir si la stratégie fonctionne." },
+    { "stem": "What should you do if the results are not what you hoped for?", "choices": ["Stop making strategies", "Hide the numbers", "Talk about changes and priorities", "Wait until next year"], "answer": 2, "explanation": "Si les résultats ne sont pas là, on discute des changements possibles, par exemple en changeant de priorité (augmenter les ventes plutôt que réduire les coûts)." },
+    { "stem": "Which job does Pippa mention as an example of day-to-day work?", "choices": ["A doctor", "A pilot", "A teacher", "A lawyer"], "answer": 0, "explanation": "Pippa cite le médecin, qui s'occupe des patients qui arrivent le jour même." },
+    { "stem": "What is the first step Phil suggests for people who are not used to long-term planning?", "choices": ["Ask a colleague to plan for them", "Think about their ultimate goal and write it down", "Change jobs", "Work more hours"], "answer": 1, "explanation": "Phil conseille de définir son objectif final (« ultimate goal »), de l'écrire et de le quantifier, puis de remonter à partir de là." }
+   ]
+  },
+  {
+   "page": "http://www.bbc.co.uk/programmes/p0ps8y33",
+   "title": "Social media ban for under 16s in UK",
+   "transcript": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261209",
+   "intro": "Un sujet d'actualité et trois expressions utiles. Questions sur le contenu puis sur le vocabulaire des titres.",
+   "questions": [
+    { "stem": "Who will be banned from most social media platforms in the UK?", "choices": ["Everyone under 18", "People under 16", "People under 13", "Students only"], "answer": 1, "explanation": "La mesure vise les moins de 16 ans." },
+    { "stem": "From when will the UK ban apply?", "choices": ["Next month", "May next year", "In two years", "Immediately"], "answer": 1, "explanation": "Le gouvernement annonce l'interdiction à partir de mai de l'année suivante (le 26 mai d'après un des titres de presse)." },
+    { "stem": "Which types of sites are NOT covered by the ban?", "choices": ["Video platforms", "Messaging, gaming and news sites", "Shopping sites", "Search engines"], "answer": 1, "explanation": "Des exemptions existent pour la messagerie, les jeux et les sites d'information." },
+    { "stem": "Which country introduced a similar ban a year earlier?", "choices": ["Canada", "France", "Australia", "The United States"], "answer": 2, "explanation": "L'Australie a mis en place une interdiction similaire un an plus tôt." },
+    { "stem": "According to one study, what percentage of Australian teenagers continued to use social media despite the ban?", "choices": ["15%", "50%", "85%", "100%"], "answer": 2, "explanation": "Une étude cite 85 % d'adolescents interrogés qui continuaient à utiliser les réseaux sociaux. Attention à la confusion fifteen / fifty / eighty-five." },
+    { "stem": "What is one criticism of this kind of ban mentioned in the story?", "choices": ["It costs too much money", "It takes responsibility away from parents", "It makes phones more expensive", "It only applies to boys"], "answer": 1, "explanation": "Deux critiques : la mesure déresponsabilise les parents et peut pousser les ados vers des coins d'internet moins connus et plus dangereux." },
+    { "stem": "In the headline “The UK social media ban kicks in on May 26”, what does “kick in” mean?", "choices": ["To be cancelled", "To begin to have an effect", "To be discussed", "To become more expensive"], "answer": 1, "explanation": "« Kick in » = commencer à faire effet, entrer en vigueur." },
+    { "stem": "What does “follow suit” mean in “UK to follow suit”?", "choices": ["To wear formal clothes", "To do the same as someone else", "To go to court", "To disagree"], "answer": 1, "explanation": "« Follow suit » = faire la même chose que quelqu'un d'autre. Piège : « suit » (costume) n'a rien à voir ici." },
+    { "stem": "What is a “tipping point”?", "choices": ["A place where you leave money for staff", "The point where significant or irreversible change happens", "The top of a mountain", "The end of a meeting"], "answer": 1, "explanation": "« Tipping point » = point de bascule, moment où un changement important ou irréversible se produit. Piège : « tip » (pourboire)." },
+    { "stem": "What has the British government said about the Australian experience?", "choices": ["That it will copy it exactly", "That it has learned from it and will be tougher", "That it was a complete success", "That it has no opinion"], "answer": 1, "explanation": "Le gouvernement dit avoir tiré les leçons de l'Australie et vouloir une approche plus stricte." }
+   ]
+  }
+ ]
+}

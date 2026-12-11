@@ -1,0 +1,232 @@
+{
+  "items": [
+    {
+      "id": "p6-ex01-001",
+      "part": 6,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["retail"],
+      "passages": [
+        {
+          "type": "e-mail",
+          "heading": "To: All Brightway Rewards members\nFrom: Customer Service, Brightway Home Goods\nSubject: Changes to your rewards account\nDate: March 2",
+          "text": "Dear Rewards Member,\n\nStarting April 1, Brightway Home Goods will [1] a new rewards program. Members will now earn two points for every dollar spent in our stores and online, instead of one. [2] Points can be redeemed for discounts at checkout, and they will no longer expire after twelve months.\n\nTo continue earning points, you do not need to take any action. Your current balance will be transferred [3] to the new program on April 1. If you have questions, please contact our customer service team at 555-0148 or visit any of our [4] locations.\n\nThank you for shopping with us.\n\nSincerely,\n\nDaniel Comeau\nCustomer Service Manager"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-ex01-001-q1",
+          "tags": ["verb-tense"],
+          "stem": "[1]",
+          "choices": ["launch", "launched", "launching", "launches"],
+          "answer": 0,
+          "explanation": "Après le modal « will », le verbe est toujours à la base verbale : « will launch ».",
+          "trap": "« launches » accorde le verbe avec le sujet singulier, mais un modal n'est jamais suivi d'un verbe conjugué."
+        },
+        {
+          "id": "p6-ex01-001-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "[2]",
+          "choices": [
+            "This change applies to all purchases made after that date.",
+            "The store will close earlier on weekdays.",
+            "Please bring your receipt to receive a refund.",
+            "We regret that the program has been discontinued."
+          ],
+          "answer": 0,
+          "explanation": "La phrase précédente annonce le passage à deux points par dollar ; « This change » et « that date » (April 1) reprennent exactement ce qui vient d'être dit.",
+          "trap": "La phrase sur l'arrêt du programme contredit tout le message, qui annonce au contraire un programme amélioré."
+        },
+        {
+          "id": "p6-ex01-001-q3",
+          "tags": ["word-form"],
+          "stem": "[3]",
+          "choices": ["automatically", "automatic", "automation", "automated"],
+          "answer": 0,
+          "explanation": "Le mot modifie le verbe passif « will be transferred » : il faut l'adverbe « automatically ».",
+          "trap": "« automatic » est un adjectif ; il devrait précéder un nom, pas suivre un verbe."
+        },
+        {
+          "id": "p6-ex01-001-q4",
+          "tags": ["vocabulary"],
+          "stem": "[4]",
+          "choices": ["participating", "competing", "remaining", "closing"],
+          "answer": 0,
+          "explanation": "« participating locations » désigne les magasins qui prennent part au programme : c'est l'expression habituelle dans ce type de message.",
+          "trap": "« remaining » et « closing » suggèrent des fermetures, ce dont le message ne parle pas du tout."
+        }
+      ]
+    },
+    {
+      "id": "p6-ex01-002",
+      "part": 6,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "passages": [
+        {
+          "type": "memo",
+          "heading": "MEMO\nTo: All staff, Linden Street office\nFrom: Priya Annesly, Facilities Director\nDate: June 9\nRe: Parking garage maintenance",
+          "text": "Beginning Monday, June 16, the lower level of the employee parking garage will be closed for approximately three weeks [1] resurfacing work is carried out. During this period, roughly 60 parking spaces will be unavailable.\n\nTo reduce the impact, we have arranged temporary parking at the Mercer Lot, two blocks east of the office. Employees who normally park on the lower level will receive a Mercer Lot pass by e-mail on Friday. [2] Alternatively, staff may wish to consider carpooling or using the Route 12 bus, which stops directly in front of the building.\n\nWe apologize for any [3] this may cause. The work is [4] to be completed by July 7, and the lower level will reopen the following Monday.\n\nPlease direct questions to the Facilities Help Desk at extension 4410."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-ex01-002-q1",
+          "tags": ["conjunctions"],
+          "stem": "[1]",
+          "choices": ["while", "during", "meanwhile", "despite"],
+          "answer": 0,
+          "explanation": "Une proposition complète suit (« resurfacing work is carried out ») : il faut la conjonction de temps « while ».",
+          "trap": "« during » exprime la même idée mais c'est une préposition, suivie d'un nom et non d'une proposition."
+        },
+        {
+          "id": "p6-ex01-002-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "[2]",
+          "choices": [
+            "Please display it on your dashboard whenever you park there.",
+            "The garage will be converted into office space next year.",
+            "Visitors should register their vehicles at the front desk.",
+            "The bus schedule has been attached to this memo."
+          ],
+          "answer": 0,
+          "explanation": "Le pronom « it » renvoie au « Mercer Lot pass » mentionné juste avant, et « there » au parking temporaire : la phrase prolonge logiquement l'instruction.",
+          "trap": "La phrase sur l'horaire du bus semble liée à « Route 12 bus », mais celui-ci n'est cité qu'après le blanc, et le mémo ne mentionne aucune pièce jointe."
+        },
+        {
+          "id": "p6-ex01-002-q3",
+          "tags": ["word-form"],
+          "stem": "[3]",
+          "choices": ["inconvenience", "inconvenient", "inconveniently", "inconvenienced"],
+          "answer": 0,
+          "explanation": "Après le quantifieur « any » et avant la relative « this may cause », il faut un nom : « any inconvenience ».",
+          "trap": "« inconvenient » est un adjectif ; il ne peut pas être complément direct de « cause »."
+        },
+        {
+          "id": "p6-ex01-002-q4",
+          "tags": ["vocabulary"],
+          "stem": "[4]",
+          "choices": ["expected", "decided", "reminded", "hoped"],
+          "answer": 0,
+          "explanation": "« is expected to be completed » (devrait être terminé) est la tournure standard pour une date prévisionnelle.",
+          "trap": "« hoped » exprime aussi une attente, mais on ne dit pas « the work is hoped to be completed » ; il faudrait « we hope that »."
+        }
+      ]
+    },
+    {
+      "id": "p6-ex01-003",
+      "part": 6,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["education"],
+      "passages": [
+        {
+          "type": "letter",
+          "heading": "Westbrook Community College\n410 Harbor Road, Westbrook\n\nApril 18\n\nMr. Tomas Benavidez\nOperations Manager\nKestrel Logistics\n88 Dockside Avenue, Westbrook",
+          "text": "Dear Mr. Benavidez,\n\nThank you for meeting with me last week about a possible partnership between Kestrel Logistics and our Supply Chain Management program. As I mentioned, our students complete a required eight-week internship in their final semester, and local employers [1] in the program consistently report that interns make valuable contributions to their teams.\n\nI have enclosed a summary of the program's requirements, [2] a sample internship agreement. [3] Most host companies assign interns to a single department, but some rotate them through several areas for a broader view of the business.\n\nIf Kestrel Logistics is interested in hosting one or two interns this fall, please let me know by May 15 so that we can match students with your needs. I would be happy to [4] any of the details by phone or in person.\n\nSincerely,\n\nLena Ghorbani\nInternship Coordinator"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-ex01-003-q1",
+          "tags": ["word-form"],
+          "stem": "[1]",
+          "choices": ["participating", "participation", "participate", "participated"],
+          "answer": 0,
+          "explanation": "« employers participating in the program » est une relative réduite (= employers who participate) : le participe présent qualifie le nom.",
+          "trap": "« participated » ne convient pas : le verbe est intransitif, donc pas de sens passif possible, et le verbe principal de la phrase est déjà « report »."
+        },
+        {
+          "id": "p6-ex01-003-q2",
+          "tags": ["prepositions"],
+          "stem": "[2]",
+          "choices": ["along with", "as well", "in addition", "moreover"],
+          "answer": 0,
+          "explanation": "Pour ajouter un second élément après un nom, il faut la locution prépositionnelle « along with » (ainsi que).",
+          "trap": "« as well » et « in addition » exigeraient respectivement « as » et « to » pour introduire un nom ; « moreover » relie des phrases, pas des noms."
+        },
+        {
+          "id": "p6-ex01-003-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "[3]",
+          "choices": [
+            "The agreement outlines the responsibilities of both the student and the employer.",
+            "Unfortunately, the program has been canceled for this year.",
+            "Our students have already accepted positions with other firms.",
+            "The college is located several miles from the harbor."
+          ],
+          "answer": 0,
+          "explanation": "La phrase reprend « agreement », cité juste avant, et introduit naturellement le passage sur l'organisation du stage chez les entreprises d'accueil.",
+          "trap": "Les phrases sur l'annulation du programme ou les étudiants déjà placés contredisent l'invitation à accueillir des stagiaires cet automne."
+        },
+        {
+          "id": "p6-ex01-003-q4",
+          "tags": ["vocabulary"],
+          "stem": "[4]",
+          "choices": ["discuss", "speak", "talk", "inform"],
+          "answer": 0,
+          "explanation": "« discuss » est transitif direct : « discuss the details » (discuter des détails).",
+          "trap": "« speak » et « talk » exigent « about », et « inform » prend une personne comme objet (« inform you of the details »)."
+        }
+      ]
+    },
+    {
+      "id": "p6-ex01-004",
+      "part": 6,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["manufacturing", "technology"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Halden Robotics to Expand Production in Oakmont\nBy Simone Nakagawa, Business Reporter",
+          "text": "OAKMONT (May 22)—Halden Robotics announced yesterday that it will invest $40 million to expand its assembly plant on Ridge Road, nearly doubling the facility's output of warehouse robots. The expansion, [1] is scheduled to be completed by early next year, will create an estimated 150 jobs.\n\nDemand for the company's products has grown sharply as retailers automate their distribution centers. [2] \"Our order backlog is now the longest in our history,\" said chief executive Marcus Pak. \"Expanding here, rather than opening a new site elsewhere, lets us build on an experienced workforce.\"\n\nThe city council approved a five-year tax incentive for the project in March, [3] the company to hire at least 100 local residents. Halden [4] employs about 320 people in Oakmont and expects to begin recruiting for the new positions in September."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-ex01-004-q1",
+          "tags": ["relative-clauses"],
+          "stem": "[1]",
+          "choices": ["which", "that", "what", "where"],
+          "answer": 0,
+          "explanation": "La relative est encadrée par des virgules (relative explicative) et son antécédent est une chose : seul « which » convient.",
+          "trap": "« that » ne s'emploie jamais dans une relative explicative, après une virgule."
+        },
+        {
+          "id": "p6-ex01-004-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "[2]",
+          "choices": [
+            "Halden's revenue rose 35 percent last year, outpacing the industry average.",
+            "The company was founded in Oakmont more than a century ago.",
+            "Several council members voted against the incentive.",
+            "Warehouse robots are typically replaced every ten years."
+          ],
+          "answer": 0,
+          "explanation": "Le paragraphe traite de la forte hausse de la demande ; une phrase chiffrée sur la croissance du chiffre d'affaires la développe et prépare la citation sur le carnet de commandes record.",
+          "trap": "La phrase sur le conseil municipal se rattache au paragraphe suivant, pas à celui sur la demande."
+        },
+        {
+          "id": "p6-ex01-004-q3",
+          "tags": ["word-form"],
+          "stem": "[3]",
+          "choices": ["requiring", "required", "requires", "requirement"],
+          "answer": 0,
+          "explanation": "Après la virgule, un participe présent introduit une proposition participiale : l'incitation fiscale « exige » (requiring) que l'entreprise embauche localement.",
+          "trap": "« requires » créerait un second verbe conjugué sans sujet ni conjonction ; « required » donnerait un sens passif incohérent."
+        },
+        {
+          "id": "p6-ex01-004-q4",
+          "tags": ["adverbs"],
+          "stem": "[4]",
+          "choices": ["currently", "lately", "formerly", "previously"],
+          "answer": 0,
+          "explanation": "Le présent simple « employs » décrit la situation actuelle : « currently » (actuellement) est le seul adverbe compatible.",
+          "trap": "« formerly » et « previously » renvoient au passé, et « lately » exige le present perfect."
+        }
+      ]
+    }
+  ]
+}

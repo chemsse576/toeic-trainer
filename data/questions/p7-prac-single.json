@@ -1,0 +1,930 @@
+{
+  "items": [
+    {
+      "id": "p7-prac-001",
+      "part": 7,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["retail"],
+      "passages": [
+        {
+          "type": "advertisement",
+          "heading": "Bramblewood Bakery — Grand Opening!",
+          "text": "Bramblewood Bakery opens its doors on Saturday, March 14, at 42 Harbor Street. Come and try our fresh bread, cakes, and cookies, all baked every morning before 6:00 A.M.\n\nOpening weekend specials:\n- Buy one loaf of bread, get a second loaf free (Saturday only)\n- Free coffee with any purchase over $10\n- 20% off all birthday cakes ordered before March 31\n\nWe are open Monday through Saturday, 7:00 A.M. to 6:00 P.M. Closed on Sundays. Free parking is available behind the store. Bring this advertisement to receive a free cookie!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-001-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the advertisement?",
+          "choices": [
+            "To announce the opening of a new business",
+            "To advertise a baking class",
+            "To describe a change in business hours",
+            "To promote a holiday sale"
+          ],
+          "answer": 0,
+          "explanation": "La première phrase dit « opens its doors on Saturday, March 14 » et le titre parle de « Grand Opening » : il s'agit de l'ouverture d'une nouvelle boulangerie.",
+          "trap": "Les horaires sont mentionnés, mais rien n'indique qu'ils changent ; les réductions sont liées à l'ouverture, pas à une fête."
+        },
+        {
+          "id": "p7-prac-001-q2",
+          "qtype": "detail",
+          "stem": "When can customers get a second loaf of bread for free?",
+          "choices": [
+            "On the first day the bakery is open",
+            "Every day until March 31",
+            "On weekends only",
+            "With any purchase over $10"
+          ],
+          "answer": 0,
+          "explanation": "L'offre « Buy one loaf of bread, get a second loaf free » est marquée « Saturday only », et le samedi 14 mars est le jour d'ouverture.",
+          "trap": "« before March 31 » concerne les gâteaux d'anniversaire et « over $10 » concerne le café gratuit, pas le pain."
+        },
+        {
+          "id": "p7-prac-001-q3",
+          "qtype": "detail",
+          "stem": "What is indicated about Bramblewood Bakery?",
+          "choices": [
+            "It is open seven days a week.",
+            "It charges for parking.",
+            "It bakes its products daily.",
+            "It delivers birthday cakes."
+          ],
+          "answer": 2,
+          "explanation": "Le texte précise « all baked every morning before 6:00 A.M. », donc les produits sont cuits chaque jour.",
+          "trap": "La boulangerie est fermée le dimanche (« Closed on Sundays ») et le parking est gratuit (« Free parking »)."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-002",
+      "part": 7,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["community", "real-estate"],
+      "passages": [
+        {
+          "type": "notice",
+          "heading": "NOTICE TO ALL RESIDENTS OF MAPLE COURT APARTMENTS",
+          "text": "The parking lot behind Building B will be repaved on Tuesday, April 7, and Wednesday, April 8. Please move your vehicle out of the lot before 7:00 A.M. on April 7. Any vehicle left in the lot will be towed at the owner's expense.\n\nDuring the work, residents may park for free in the Garrison Street public garage, two blocks away. Show your Maple Court resident card at the garage entrance.\n\nThe lot will reopen on Thursday, April 9, at 6:00 A.M. We apologize for the inconvenience and thank you for your cooperation.\n\nQuestions? Call the building office at 555-0142."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-002-q1",
+          "qtype": "main-idea",
+          "stem": "Why was the notice written?",
+          "choices": [
+            "To announce a change in parking fees",
+            "To inform residents about upcoming repair work",
+            "To introduce a new building manager",
+            "To invite residents to a meeting"
+          ],
+          "answer": 1,
+          "explanation": "L'avis annonce que le parking « will be repaved » les 7 et 8 avril et explique ce que les résidents doivent faire pendant les travaux.",
+          "trap": "Le mot « free » apparaît, mais il s'agit d'un parking gratuit temporaire, pas d'un changement de tarif."
+        },
+        {
+          "id": "p7-prac-002-q2",
+          "qtype": "detail",
+          "stem": "What should residents do before 7:00 A.M. on April 7?",
+          "choices": [
+            "Pay a parking fee at the office",
+            "Call the building office",
+            "Park their vehicles somewhere else",
+            "Pick up a new resident card"
+          ],
+          "answer": 2,
+          "explanation": "« Please move your vehicle out of the lot before 7:00 A.M. on April 7 » : les véhicules doivent être déplacés, par exemple vers le garage de Garrison Street.",
+          "trap": "Le numéro du bureau n'est donné que pour les questions ; la carte de résident existe déjà et sert à entrer au garage."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-003",
+      "part": 7,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["office"],
+      "passages": [
+        {
+          "type": "text message chain",
+          "text": "Dario Benavidez (9:05) Hi Priya, are you in the office yet?\nPriya Nawzad (9:06) Not yet. My train is late. I should be there by 9:40.\nDario Benavidez (9:07) No problem. The client meeting starts at 10:00 in Room 3. Could you bring the printed price lists?\nPriya Nawzad (9:08) They are on my desk. I printed them yesterday.\nDario Benavidez (9:09) Great. I'll pick them up and set up the room.\nPriya Nawzad (9:10) Thanks. Could you also make sure the projector works? It didn't turn on last week.\nDario Benavidez (9:12) Already on it. See you soon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-003-q1",
+          "qtype": "detail",
+          "stem": "Why is Ms. Nawzad late?",
+          "choices": [
+            "She has a doctor's appointment.",
+            "Her transportation was delayed.",
+            "She had to print some documents.",
+            "She went to a different office."
+          ],
+          "answer": 1,
+          "explanation": "À 9:06, elle écrit « My train is late » : son moyen de transport a du retard.",
+          "trap": "Les documents ont été imprimés la veille (« I printed them yesterday »), ce n'est pas la cause du retard."
+        },
+        {
+          "id": "p7-prac-003-q2",
+          "qtype": "intent",
+          "stem": "At 9:12, what does Mr. Benavidez mean when he writes, 'Already on it'?",
+          "choices": [
+            "He has started checking the equipment.",
+            "He has already arrived in Room 3.",
+            "He has turned on his computer.",
+            "He has already printed the price lists."
+          ],
+          "answer": 0,
+          "explanation": "Il répond à la demande « make sure the projector works » : « Already on it » signifie qu'il s'en occupe déjà.",
+          "trap": "Les listes de prix ont été imprimées par Ms. Nawzad, pas par lui ; il n'a pas dit qu'il était déjà dans la salle."
+        },
+        {
+          "id": "p7-prac-003-q3",
+          "qtype": "next-action",
+          "stem": "What will Mr. Benavidez most likely do next?",
+          "choices": [
+            "Call the client",
+            "Go to Ms. Nawzad's desk",
+            "Buy a new projector",
+            "Take a later train"
+          ],
+          "answer": 1,
+          "explanation": "Les listes de prix sont « on my desk » (le bureau de Ms. Nawzad) et il écrit « I'll pick them up » : il va donc aller les chercher à son bureau.",
+          "trap": "Il doit vérifier le projecteur, pas en acheter un ; c'est Ms. Nawzad qui est dans le train."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-004",
+      "part": 7,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["education", "community"],
+      "passages": [
+        {
+          "type": "schedule",
+          "heading": "Westbridge Public Library — Spring Workshop Schedule",
+          "text": "All workshops take place in the Community Room on the second floor. Registration is required for workshops marked with an asterisk (*). Register at the front desk or at www.westbridgelibrary.example.\n\nSaturday, May 2, 10:00 A.M. — Introduction to Spreadsheets* (Instructor: Hana Otani)\nSaturday, May 9, 10:00 A.M. — Writing a Strong Résumé (Instructor: Marcus Annesly)\nSaturday, May 16, 2:00 P.M. — Photo Editing for Beginners* (Instructor: Hana Otani)\nSaturday, May 23, 2:00 P.M. — Starting a Small Business (Instructor: Lena Ghorbani)\n\nAll workshops are free and last 90 minutes. Laptops are provided for the spreadsheet and photo editing workshops. Children under 12 must be accompanied by an adult."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-004-q1",
+          "qtype": "detail",
+          "stem": "For which workshop must participants sign up in advance?",
+          "choices": [
+            "Writing a Strong Résumé",
+            "Starting a Small Business",
+            "Photo Editing for Beginners",
+            "All of the workshops"
+          ],
+          "answer": 2,
+          "explanation": "L'astérisque signale les ateliers où « Registration is required » ; « Photo Editing for Beginners* » en porte un.",
+          "trap": "Seuls deux ateliers sur quatre ont un astérisque, donc « All of the workshops » est faux."
+        },
+        {
+          "id": "p7-prac-004-q2",
+          "qtype": "detail",
+          "stem": "What is indicated about Ms. Otani?",
+          "choices": [
+            "She works at the front desk.",
+            "She will lead two workshops.",
+            "She teaches only in the afternoon.",
+            "She owns a small business."
+          ],
+          "answer": 1,
+          "explanation": "Hana Otani est indiquée comme instructrice le 2 mai et le 16 mai, soit deux ateliers.",
+          "trap": "Son premier atelier est à 10:00 A.M., donc elle n'enseigne pas seulement l'après-midi ; l'atelier sur les petites entreprises est animé par Lena Ghorbani."
+        },
+        {
+          "id": "p7-prac-004-q3",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT mentioned about the workshops?",
+          "choices": [
+            "Where they are held",
+            "How long they last",
+            "How much they cost",
+            "How many people can attend"
+          ],
+          "answer": 3,
+          "explanation": "Le lieu (« Community Room »), la durée (« 90 minutes ») et le prix (« free ») sont donnés, mais aucun nombre maximum de participants n'est indiqué.",
+          "trap": "Ne confonds pas l'obligation de s'inscrire avec une limite de places : le texte ne mentionne aucun nombre."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-005",
+      "part": 7,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["hr", "office"],
+      "passages": [
+        {
+          "type": "e-mail",
+          "heading": "To: All Staff\nFrom: Rosalind Comeau, Human Resources Director\nDate: October 3\nSubject: Updated vacation request procedure",
+          "text": "Dear colleagues,\n\nBeginning November 1, all vacation requests must be submitted through the new online portal, StaffHub, instead of by paper form. The portal can be reached from the company intranet, and your login details are the same as those you use for your e-mail account.\n\nRequests should be entered at least two weeks before the first day of leave. Your supervisor will receive an automatic notification and must approve or decline the request within five working days. If you do not receive a reply within that time, please contact the HR office directly rather than resubmitting the request, since duplicate entries slow down the system.\n\nPaper forms already submitted for dates in November or December will still be honored, so there is no need to enter them again. A short video explaining how to use StaffHub is available on the intranet, and I will hold two drop-in sessions in Conference Room B on October 15 and 22 for anyone who would like help.\n\nThank you for your cooperation.\n\nRosalind Comeau"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-005-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the e-mail?",
+          "choices": [
+            "To announce a change in a company procedure",
+            "To remind staff of the holiday schedule",
+            "To introduce a new human resources director",
+            "To ask employees to update their e-mail passwords"
+          ],
+          "answer": 0,
+          "explanation": "Le sujet « Updated vacation request procedure » et la première phrase (« must be submitted through the new online portal ... instead of by paper form ») annoncent une nouvelle procédure.",
+          "trap": "Les identifiants e-mail sont mentionnés uniquement parce qu'ils servent aussi pour StaffHub ; aucun changement de mot de passe n'est demandé."
+        },
+        {
+          "id": "p7-prac-005-q2",
+          "qtype": "detail",
+          "stem": "What should employees do if their supervisor does not respond within five days?",
+          "choices": [
+            "Submit the request a second time",
+            "Speak with a supervisor in another department",
+            "Get in touch with the HR department",
+            "Watch the training video"
+          ],
+          "answer": 2,
+          "explanation": "« please contact the HR office directly rather than resubmitting the request » : il faut contacter les RH.",
+          "trap": "Le texte interdit justement de soumettre à nouveau la demande (« duplicate entries slow down the system »)."
+        },
+        {
+          "id": "p7-prac-005-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about requests already made on paper?",
+          "choices": [
+            "They must be entered in StaffHub by November 1.",
+            "They will be processed as usual.",
+            "They will be returned to the employees.",
+            "They will be reviewed at the drop-in sessions."
+          ],
+          "answer": 1,
+          "explanation": "« will still be honored, so there is no need to enter them again » : les formulaires papier déjà envoyés restent valables.",
+          "trap": "Le texte dit exactement le contraire de A : il n'est pas nécessaire de les ressaisir."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-006",
+      "part": 7,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["technology", "office"],
+      "passages": [
+        {
+          "type": "memo",
+          "heading": "MEMO\nTo: All employees, Pellston Insurance\nFrom: IT Department\nRe: Network maintenance this weekend",
+          "text": "The IT Department will replace the main office server on Saturday, June 13, from 8:00 A.M. to approximately 4:00 P.M. During this time, the company network, shared drives, and e-mail will be unavailable. Internet access through the guest Wi-Fi will not be affected.\n\nPlease save all work and shut down your computer before leaving the office on Friday, June 12. Computers that are left on may not connect properly to the new server on Monday morning. Laptop users who need to work over the weekend should download any necessary files to their hard drive by Friday afternoon.\n\nWhen you log in on Monday, June 15, you will be asked to create a new password. It must contain at least ten characters, including one number and one symbol. If you have trouble logging in, call the help desk at extension 4400 rather than sending an e-mail, as the help desk inbox may take several hours to process messages that morning.\n\nWe appreciate your patience."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-006-q1",
+          "qtype": "main-idea",
+          "stem": "What is the main purpose of the memo?",
+          "choices": [
+            "To announce a temporary interruption of computer services",
+            "To explain how to use a new e-mail system",
+            "To report a problem with the guest Wi-Fi",
+            "To request feedback on the IT Department"
+          ],
+          "answer": 0,
+          "explanation": "Le mémo annonce que le réseau, les lecteurs partagés et l'e-mail « will be unavailable » pendant le remplacement du serveur le 13 juin.",
+          "trap": "Le Wi-Fi invité est cité pour dire qu'il ne sera PAS affecté ; aucun nouveau système d'e-mail n'est décrit."
+        },
+        {
+          "id": "p7-prac-006-q2",
+          "qtype": "detail",
+          "stem": "What are employees asked to do on June 12?",
+          "choices": [
+            "Change their passwords",
+            "Turn off their computers",
+            "Call the help desk",
+            "Work from home"
+          ],
+          "answer": 1,
+          "explanation": "« shut down your computer before leaving the office on Friday, June 12 » : il faut éteindre son ordinateur avant de partir.",
+          "trap": "Le mot de passe se change le lundi 15 juin, pas le vendredi ; le help desk n'est à appeler qu'en cas de problème."
+        },
+        {
+          "id": "p7-prac-006-q3",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT mentioned as a requirement for the new password?",
+          "choices": [
+            "A minimum number of characters",
+            "A number",
+            "A symbol",
+            "A capital letter"
+          ],
+          "answer": 3,
+          "explanation": "Le mémo exige « at least ten characters, including one number and one symbol » ; rien n'est dit sur une majuscule.",
+          "trap": "Les trois autres éléments sont tous cités mot pour mot dans le troisième paragraphe."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-007",
+      "part": 7,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["retail", "finance"],
+      "passages": [
+        {
+          "type": "invoice",
+          "heading": "Fairhaven Office Supply\n118 Linden Avenue, Portsville\nINVOICE No. 20483",
+          "text": "Bill to: Clearwater Dental Clinic, 77 Riverside Drive, Portsville\nOrder date: August 4 | Delivery date: August 6 | Payment due: September 3\n\nItem | Quantity | Unit price | Total\nCopy paper, letter size (box of 10 reams) | 6 | $42.00 | $252.00\nToner cartridge, model TK-310 | 2 | $89.50 | $179.00\nErgonomic desk chair, gray | 1 | $215.00 | $215.00\nAppointment cards, printed (pack of 500) | 4 | $18.00 | $72.00\n\nSubtotal: $718.00\nDelivery: $0.00 (free on orders over $500)\nSales tax (6%): $43.08\nTOTAL DUE: $761.08\n\nNotes: The desk chair was out of stock on the delivery date and will be shipped separately at no extra charge, expected August 12. Payment may be made by check or bank transfer. A 2% discount applies to invoices paid within 10 days of the delivery date. Please quote the invoice number with your payment."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-007-q1",
+          "qtype": "detail",
+          "stem": "What is indicated about the delivery charge?",
+          "choices": [
+            "It was waived because of the size of the order.",
+            "It was added to the sales tax.",
+            "It will be billed on a separate invoice.",
+            "It applies only to the desk chair."
+          ],
+          "answer": 0,
+          "explanation": "La ligne « Delivery: $0.00 (free on orders over $500) » montre que la livraison est gratuite car le sous-total ($718) dépasse $500.",
+          "trap": "La chaise sera expédiée séparément « at no extra charge » : il n'y a pas de frais de livraison à venir."
+        },
+        {
+          "id": "p7-prac-007-q2",
+          "qtype": "detail",
+          "stem": "Which item had not been delivered by August 6?",
+          "choices": [
+            "The copy paper",
+            "The toner cartridges",
+            "The desk chair",
+            "The appointment cards"
+          ],
+          "answer": 2,
+          "explanation": "Les notes précisent que « The desk chair was out of stock on the delivery date » et qu'elle est attendue le 12 août.",
+          "trap": "Les autres articles ne font l'objet d'aucune remarque : ils ont été livrés le 6 août."
+        },
+        {
+          "id": "p7-prac-007-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about Clearwater Dental Clinic?",
+          "choices": [
+            "It is a new customer of Fairhaven Office Supply.",
+            "It can reduce its bill by paying before August 16.",
+            "It must pay by credit card.",
+            "It ordered the chair for its waiting room."
+          ],
+          "answer": 1,
+          "explanation": "Une remise de 2 % s'applique aux factures payées « within 10 days of the delivery date » ; la livraison étant le 6 août, il faut payer avant le 16 août.",
+          "trap": "Les modes de paiement acceptés sont le chèque et le virement, pas la carte ; rien n'indique que le client est nouveau."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-008",
+      "part": 7,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["hr", "health"],
+      "passages": [
+        {
+          "type": "job posting",
+          "heading": "Patient Services Coordinator — Northgate Family Clinic",
+          "text": "Northgate Family Clinic, a busy medical practice with four physicians, is seeking a full-time Patient Services Coordinator to join our front-office team.\n\nResponsibilities:\n- Greet patients and schedule appointments by phone and online\n- Verify insurance information and collect payments\n- Maintain accurate electronic patient records\n- Order office supplies and coordinate with outside laboratories\n\nRequirements:\n- High school diploma; associate's degree preferred\n- At least two years of experience in a medical or dental office\n- Strong computer skills, including spreadsheet software\n- Excellent communication skills; fluency in Spanish is a plus\n\nHours are Monday through Friday, 8:00 A.M. to 4:30 P.M., with one Saturday morning per month. We offer a competitive salary, health insurance, and three weeks of paid vacation after the first year.\n\nTo apply, send a résumé and a brief cover letter to Dr. Felix Pak at careers@northgateclinic.example by July 20. Interviews will be held during the first week of August. No phone calls, please."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-008-q1",
+          "qtype": "detail",
+          "stem": "What is one duty of the position?",
+          "choices": [
+            "Treating patients with minor injuries",
+            "Managing patient appointments",
+            "Training new physicians",
+            "Delivering samples to laboratories"
+          ],
+          "answer": 1,
+          "explanation": "« schedule appointments by phone and online » correspond à la gestion des rendez-vous des patients.",
+          "trap": "Le poste « coordinate with outside laboratories », ce qui ne veut pas dire livrer des échantillons ; les soins sont assurés par les médecins."
+        },
+        {
+          "id": "p7-prac-008-q2",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT a stated requirement for the job?",
+          "choices": [
+            "Experience in a medical setting",
+            "The ability to use spreadsheets",
+            "A university degree",
+            "Good communication skills"
+          ],
+          "answer": 2,
+          "explanation": "Seul un « High school diploma » est exigé ; le diplôme d'associate's degree est « preferred », donc pas obligatoire, et aucun diplôme universitaire n'est demandé.",
+          "trap": "« associate's degree preferred » peut faire croire qu'un diplôme est requis, mais « preferred » signifie souhaité, pas exigé."
+        },
+        {
+          "id": "p7-prac-008-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about the position?",
+          "choices": [
+            "It occasionally requires weekend work.",
+            "It is a temporary position.",
+            "It involves travel to other clinics.",
+            "It offers paid vacation immediately."
+          ],
+          "answer": 0,
+          "explanation": "« with one Saturday morning per month » indique qu'il faut travailler un samedi matin par mois, donc parfois le week-end.",
+          "trap": "Les congés payés ne sont accordés qu'« after the first year », pas immédiatement ; le poste est « full-time », pas temporaire."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-009",
+      "part": 7,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["manufacturing", "technology"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Corvane Robotics to Expand Dunmore Plant",
+          "text": "DUNMORE (May 14)—Corvane Robotics announced yesterday that it will invest $38 million to enlarge its manufacturing facility on Kessler Road, adding 60,000 square feet of production space and creating an estimated 140 jobs over the next two years. — [1] —\n\nThe company, which makes automated sorting systems for warehouses and distribution centers, has seen demand climb sharply since it introduced its compact ArcLine series in 2024. \"Our order book is full through next spring,\" said chief operating officer Teodora Ghorbani. \"We simply cannot keep up at our current capacity.\" — [2] —\n\nConstruction is scheduled to begin in August and should be completed by the end of next year. The expansion will include a training center where new employees will spend their first six weeks learning to assemble and test the equipment. — [3] — Corvane has also agreed to partner with Dunmore Technical College, which will design a two-year certificate program in industrial automation.\n\nMayor Lionel Annesly welcomed the news, noting that the town had offered the company a ten-year reduction in property taxes to secure the project. — [4] — \"Corvane could have chosen several other sites,\" he said. \"This keeps good jobs here.\""
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-009-q1",
+          "qtype": "main-idea",
+          "stem": "What is the article mainly about?",
+          "choices": [
+            "The opening of a technical college",
+            "A company's plan to increase its production capacity",
+            "Changes in local property tax rates",
+            "The launch of a new robotics product"
+          ],
+          "answer": 1,
+          "explanation": "L'article porte sur l'investissement de 38 millions pour « enlarge its manufacturing facility » parce que l'entreprise « cannot keep up at our current capacity ».",
+          "trap": "Le partenariat avec le college, la réduction d'impôts et la série ArcLine sont des détails secondaires, pas le sujet principal."
+        },
+        {
+          "id": "p7-prac-009-q2",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word 'secure' in paragraph 4, line 2, is closest in meaning to",
+          "choices": [
+            "protect",
+            "lock",
+            "obtain",
+            "tighten"
+          ],
+          "answer": 2,
+          "explanation": "La ville a offert une réduction d'impôts « to secure the project », c'est-à-dire pour l'obtenir, le décrocher face à d'autres sites possibles.",
+          "trap": "« secure » signifie souvent « protéger » ou « fermer », mais ici le contexte (le maire dit que Corvane aurait pu choisir d'autres sites) impose le sens « obtenir »."
+        },
+        {
+          "id": "p7-prac-009-q3",
+          "qtype": "sentence-insertion",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Most of these positions will be in assembly and quality control.\"",
+          "choices": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 0,
+          "explanation": "« these positions » renvoie directement aux « 140 jobs » annoncés dans la phrase qui précède la position [1].",
+          "trap": "En [3], la phrase précédente parle de formation, pas de postes à créer ; « these positions » n'aurait pas d'antécédent clair."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-010",
+      "part": 7,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["real-estate"],
+      "passages": [
+        {
+          "type": "letter",
+          "heading": "Halvorsen Property Management\n310 Cedar Lane, Suite 4, Brookfield\n\nMarch 2\n\nMs. Ingrid Phan\nUnit 12, Orchard View Apartments\nBrookfield",
+          "text": "Dear Ms. Phan,\n\nThank you for your letter of February 24 regarding the heating problems in your apartment. I understand how frustrating it must have been to go without reliable heat during the coldest week of the year, and I apologize for the delay in resolving the issue.\n\nOur technician's report confirms that the boiler serving Units 10 through 14 is beyond repair. A replacement unit has been ordered and is due to be installed on Thursday, March 12. The work will take most of the day, and the technician will need access to the utility closet in the hallway outside your unit, but not to your apartment itself. In the meantime, the portable heaters delivered last week are yours to keep until the new boiler is operating.\n\nAs a gesture of goodwill, we will credit $150 toward your April rent. You do not need to take any action; the adjustment will appear on your next statement.\n\nShould you experience any further difficulties, please call me directly at 555-0188 rather than using the general maintenance line.\n\nSincerely,\nAnders Halvorsen\nProperty Manager"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-010-q1",
+          "qtype": "main-idea",
+          "stem": "Why did Mr. Halvorsen write the letter?",
+          "choices": [
+            "To respond to a tenant's complaint",
+            "To announce an increase in rent",
+            "To schedule an inspection of Ms. Phan's apartment",
+            "To request payment for a repair"
+          ],
+          "answer": 0,
+          "explanation": "La lettre répond au courrier du 24 février « regarding the heating problems » et présente des excuses ainsi qu'une solution.",
+          "trap": "Le technicien n'a pas besoin d'entrer dans l'appartement (« but not to your apartment itself »), donc il ne s'agit pas d'une inspection chez elle."
+        },
+        {
+          "id": "p7-prac-010-q2",
+          "qtype": "detail",
+          "stem": "What is indicated about the work on March 12?",
+          "choices": [
+            "It will require Ms. Phan to stay at home.",
+            "It will be done in a shared area of the building.",
+            "It will take several days to complete.",
+            "It will be performed by Mr. Halvorsen."
+          ],
+          "answer": 1,
+          "explanation": "Le technicien aura besoin d'accéder au « utility closet in the hallway outside your unit », c'est-à-dire un espace commun du bâtiment.",
+          "trap": "Le travail prendra « most of the day », pas plusieurs jours, et la présence de Ms. Phan n'est pas nécessaire."
+        },
+        {
+          "id": "p7-prac-010-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about Ms. Phan?",
+          "choices": [
+            "She has lived in the building for many years.",
+            "She will pay less than usual for her rent in April.",
+            "She must return the portable heaters by March 12.",
+            "She has complained about the heating several times."
+          ],
+          "answer": 1,
+          "explanation": "« we will credit $150 toward your April rent » : son loyer d'avril sera réduit de 150 dollars.",
+          "trap": "Les radiateurs portables sont « yours to keep until the new boiler is operating » ; aucune date de retour n'est imposée."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-011",
+      "part": 7,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["travel", "transport"],
+      "passages": [
+        {
+          "type": "web page",
+          "heading": "www.saltmarshferries.example/faq\nSaltmarsh Ferries — Frequently Asked Questions",
+          "text": "How early should I arrive?\nFoot passengers should be at the terminal 20 minutes before departure. Vehicles must be in the boarding lane at least 45 minutes before departure; vehicles arriving later will be placed on the next available crossing, and the fare difference, if any, will be charged.\n\nCan I change my booking?\nReservations can be changed free of charge up to 24 hours before departure through the \"Manage my trip\" page. Changes made within 24 hours carry a $15 fee per booking. Tickets are nonrefundable, but the full value can be applied to a future crossing within 12 months.\n\nAre there services on board?\nAll vessels have a café serving hot and cold food, free Wi-Fi, and a quiet lounge on the upper deck. On the Harlow Island route, the café is closed on crossings before 7:00 A.M.\n\nWhat happens if the weather is bad?\nSailings may be delayed or canceled in high winds. Affected passengers are notified by text message and may rebook at no charge or hold the value of the ticket as described above. We recommend checking the status page before leaving home."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-011-q1",
+          "qtype": "detail",
+          "stem": "What must drivers do to be sure of traveling on the crossing they booked?",
+          "choices": [
+            "Pay a $15 fee at the terminal",
+            "Arrive at least 45 minutes before departure",
+            "Reserve a space on the status page",
+            "Check in at the café on the upper deck"
+          ],
+          "answer": 1,
+          "explanation": "« Vehicles must be in the boarding lane at least 45 minutes before departure » ; sinon ils sont placés sur la traversée suivante.",
+          "trap": "Les 20 minutes concernent les passagers à pied ; les $15 sont des frais de modification de réservation."
+        },
+        {
+          "id": "p7-prac-011-q2",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT mentioned as being available on the ferries?",
+          "choices": [
+            "Internet access",
+            "A place to buy meals",
+            "A play area for children",
+            "A quiet area"
+          ],
+          "answer": 2,
+          "explanation": "Le texte cite « a café », « free Wi-Fi » et « a quiet lounge », mais rien pour les enfants.",
+          "trap": "Les trois autres services sont reformulés : « Internet access » = Wi-Fi, « a place to buy meals » = café, « a quiet area » = quiet lounge."
+        },
+        {
+          "id": "p7-prac-011-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about a passenger whose sailing is canceled because of weather?",
+          "choices": [
+            "They will receive their money back in cash.",
+            "They must travel the following day.",
+            "They will be contacted by telephone call.",
+            "They can use their ticket for another trip without penalty."
+          ],
+          "answer": 3,
+          "explanation": "Les passagers concernés « may rebook at no charge or hold the value of the ticket », donc ils peuvent réutiliser leur billet sans frais.",
+          "trap": "Les billets sont « nonrefundable » (pas de remboursement) et la notification se fait « by text message », pas par appel."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-012",
+      "part": 7,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["restaurant"],
+      "passages": [
+        {
+          "type": "review",
+          "heading": "Dining Out — Reader Reviews\nThe Copper Kettle, 9 Mill Street ★★★★☆\nReviewed by Jonas Obi",
+          "text": "I had passed The Copper Kettle dozens of times without going in, assuming it was just another sandwich shop. I was wrong. Since new owners took over in January, the former lunch counter has become a proper restaurant with a short, seasonal menu that changes every week.\n\nOn my visit, the smoked trout starter was outstanding, and the roast chicken with root vegetables was cooked perfectly, though the portion was on the modest side for $26. Desserts are made in house; the pear tart alone is worth the trip. The wine list is brief but well chosen, and the staff were happy to recommend pairings without being pushy.\n\nService was warm but slow: we waited almost 25 minutes between courses, which the manager attributed to a large party in the back room. To be fair, she apologized without being asked and took the coffee off our bill.\n\nReservations are strongly advised on weekends, and note that the restaurant is closed Mondays and Tuesdays. Street parking is limited, but the municipal lot on Weaver Street is a two-minute walk. I'll be back—ideally on a quieter evening."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-012-q1",
+          "qtype": "inference",
+          "stem": "What is suggested about The Copper Kettle?",
+          "choices": [
+            "It used to be a less formal eating place.",
+            "It serves the same dishes all year.",
+            "It has been owned by Mr. Obi since January.",
+            "It is located next to a parking lot."
+          ],
+          "answer": 0,
+          "explanation": "« the former lunch counter has become a proper restaurant » : l'endroit était auparavant un simple comptoir de déjeuner, moins formel.",
+          "trap": "Le menu est « seasonal » et « changes every week » ; le parking municipal est à deux minutes à pied, pas à côté."
+        },
+        {
+          "id": "p7-prac-012-q2",
+          "qtype": "detail",
+          "stem": "What did the manager do?",
+          "choices": [
+            "She offered the reviewer a free dessert.",
+            "She removed a charge from the bill.",
+            "She moved the reviewer to the back room.",
+            "She recommended a wine pairing."
+          ],
+          "answer": 1,
+          "explanation": "« took the coffee off our bill » signifie qu'elle a retiré le café de la note.",
+          "trap": "Ce sont les serveurs (« the staff ») qui ont recommandé les accords vins ; le dessert a été payé."
+        },
+        {
+          "id": "p7-prac-012-q3",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word 'modest' in paragraph 2, line 2, is closest in meaning to",
+          "choices": [
+            "humble",
+            "small",
+            "shy",
+            "reasonable"
+          ],
+          "answer": 1,
+          "explanation": "« the portion was on the modest side for $26 » : la portion était plutôt petite pour le prix.",
+          "trap": "« modest » décrit souvent une personne humble ou timide, mais appliqué à une portion, il signifie « peu abondante »."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-013",
+      "part": 7,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["finance", "community"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Local Credit Union Bets on Branches as Rivals Close Theirs",
+          "text": "At a time when most financial institutions are steering customers toward mobile apps and closing branches, Ridgeway Community Credit Union is doing the opposite. The member-owned lender opened its third new location in eighteen months last week, in a former hardware store on Beacon Avenue, with two more planned for next year. — [1] —\n\nChief executive Marisol Benavidez concedes that the strategy runs counter to industry wisdom. \"Routine transactions have moved online, and they are not coming back,\" she said. \"But the decisions that matter to people—a first mortgage, a small-business loan—are still made face to face.\" — [2] — Ridgeway's own figures appear to bear this out: branch visits per member have fallen by a third since 2021, yet the average value of products opened in person has nearly doubled.\n\nThe new branches are deliberately small, with no teller counters. — [3] — Instead, staff sit at open desks alongside members, and a self-service kiosk handles deposits and withdrawals. Each location also sets aside a meeting room that local nonprofits may reserve at no cost.\n\nSkeptics note that Ridgeway's deposits grew more slowly than the regional average last year. — [4] — Ms. Benavidez is unmoved. \"We are not trying to be the biggest,\" she said. \"We are trying to be the one people still walk into.\""
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-013-q1",
+          "qtype": "main-idea",
+          "stem": "What is the article mainly about?",
+          "choices": [
+            "A credit union's unusual approach to serving its members",
+            "The decline of mobile banking applications",
+            "A merger between two regional lenders",
+            "New regulations on mortgage lending"
+          ],
+          "answer": 0,
+          "explanation": "L'article décrit la stratégie à contre-courant de Ridgeway (« doing the opposite », « runs counter to industry wisdom ») : ouvrir des agences quand les autres ferment.",
+          "trap": "Les applis mobiles sont évoquées comme la tendance générale, pas comme un déclin ; aucune fusion ni réglementation n'est mentionnée."
+        },
+        {
+          "id": "p7-prac-013-q2",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word 'concedes' in paragraph 2, line 1, is closest in meaning to",
+          "choices": [
+            "surrenders",
+            "admits",
+            "allows",
+            "denies"
+          ],
+          "answer": 1,
+          "explanation": "Mme Benavidez « concedes that the strategy runs counter to industry wisdom » : elle reconnaît, admet que sa stratégie va à l'encontre de l'avis général.",
+          "trap": "« concede » peut signifier « céder » ou « accorder », mais suivi de « that » et d'un fait défavorable, il veut dire « admettre »."
+        },
+        {
+          "id": "p7-prac-013-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about Ridgeway's members?",
+          "choices": [
+            "They visit branches more often than they did in 2021.",
+            "They tend to make larger financial commitments in person.",
+            "They prefer teller counters to self-service kiosks.",
+            "They have moved their deposits to other institutions."
+          ],
+          "answer": 1,
+          "explanation": "« the average value of products opened in person has nearly doubled » : les produits souscrits en agence sont de plus en plus importants.",
+          "trap": "Les visites ont au contraire « fallen by a third » ; la croissance plus lente des dépôts ne signifie pas que les membres les ont déplacés ailleurs."
+        },
+        {
+          "id": "p7-prac-013-q4",
+          "qtype": "sentence-insertion",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Its lending volume, however, grew at twice that rate.\"",
+          "choices": [
+            "[1]",
+            "[2]",
+            "[3]",
+            "[4]"
+          ],
+          "answer": 3,
+          "explanation": "« however » et « that rate » s'opposent à la phrase précédant [4], où les dépôts ont crû « more slowly than the regional average » ; la phrase nuance la critique avant la réponse de la dirigeante.",
+          "trap": "En [2], le texte parle des visites et des produits souscrits, pas d'un taux de croissance auquel « that rate » pourrait renvoyer."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-014",
+      "part": 7,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["events"],
+      "passages": [
+        {
+          "type": "text message chain",
+          "text": "Kenji Otani (14:02) Quick update from the venue: the ballroom's main screen is dead. The technician says the controller board failed and he can't get a part before Monday.\nFarah Ghorbani (14:04) Monday is no good—the awards dinner is tomorrow night. What are our options?\nKenji Otani (14:05) Two rental companies can deliver a portable LED wall by 10:00 tomorrow, but the cheaper one is 4 meters wide instead of 6.\nFarah Ghorbani (14:06) The sponsor logos were designed for the 6-meter format. Luc, can you resize everything if we go with the smaller screen?\nLuc Comeau (14:09) Give me three hours and it's done. Honestly, the smaller screen will read better from the back tables anyway—the 6-meter one was always too bright.\nFarah Ghorbani (14:10) Then let's not throw money at the bigger one. Kenji, book the 4-meter and ask the venue to cover the difference, since the failure is on their side.\nKenji Otani (14:12) Already drafting that e-mail. I'll copy you both.\nLuc Comeau (14:13) One more thing: the rehearsal is at 9:00. If the screen isn't in until 10:00, we rehearse without it.\nFarah Ghorbani (14:14) Fine—push the rehearsal to 11:00 and tell the presenters. Better late than blind."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-014-q1",
+          "qtype": "detail",
+          "stem": "What problem does Mr. Otani report?",
+          "choices": [
+            "A technician has canceled an appointment.",
+            "A piece of equipment at the venue has stopped working.",
+            "The awards dinner has been moved to Monday.",
+            "A rental company cannot deliver until Monday."
+          ],
+          "answer": 1,
+          "explanation": "À 14:02, il écrit que « the ballroom's main screen is dead » : l'écran principal de la salle est en panne.",
+          "trap": "C'est la pièce de rechange qui n'arrivera pas avant lundi, pas la livraison des loueurs, qui peuvent livrer dès 10:00 le lendemain."
+        },
+        {
+          "id": "p7-prac-014-q2",
+          "qtype": "intent",
+          "stem": "At 14:10, what does Ms. Ghorbani mean when she writes, 'let's not throw money at the bigger one'?",
+          "choices": [
+            "She wants to cancel the screen rental entirely.",
+            "She thinks the larger screen is not worth the extra cost.",
+            "She believes the venue should buy a new screen.",
+            "She is worried that the sponsors will not pay."
+          ],
+          "answer": 1,
+          "explanation": "Luc vient de dire que le petit écran sera même meilleur ; elle en conclut qu'il est inutile de dépenser plus pour le grand et demande à Kenji de réserver le 4 mètres.",
+          "trap": "Elle ne renonce pas à la location : elle choisit l'option la moins chère et demande au lieu de payer la différence."
+        },
+        {
+          "id": "p7-prac-014-q3",
+          "qtype": "inference",
+          "stem": "What will most likely happen at 11:00 tomorrow?",
+          "choices": [
+            "The rental company will deliver the screen.",
+            "The presenters will practice with the screen in place.",
+            "Mr. Comeau will finish resizing the logos.",
+            "The venue will send an e-mail about the costs."
+          ],
+          "answer": 1,
+          "explanation": "La répétition est décalée à 11:00 (« push the rehearsal to 11:00 ») justement pour que l'écran, livré à 10:00, soit installé.",
+          "trap": "La livraison est prévue pour 10:00 ; les logos seront prêts dans trois heures, soit le jour même vers 17:00."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-015",
+      "part": 7,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["education"],
+      "passages": [
+        {
+          "type": "form",
+          "heading": "Lindqvist Institute of Continuing Education\nCOURSE WITHDRAWAL AND REFUND REQUEST FORM",
+          "text": "Student name: Beatriz Nawzad | Student ID: 44-20917\nCourse: Advanced Project Management (PM-402) | Section: Thursday evenings, 6:30–9:00 P.M.\nCourse start date: September 11 | Date of this request: September 24\nTuition paid: $1,240 | Payment method: Employer voucher (Hollis Engineering)\n\nReason for withdrawal (check one):\n[ ] Schedule conflict   [X] Change in employment   [ ] Course not as described   [ ] Medical   [ ] Other\n\nComments: My department has been transferred to the Trenholm site, and I will be working a rotating shift beginning October 1. The Thursday class is no longer possible. I would like to transfer to the Saturday morning section of PM-402 in January if a place is available; otherwise, please process a refund.\n\nRefund policy (for office use and student information):\nWithdrawal before the first class meeting: 100% refund\nWithdrawal within 14 days of the first class meeting: 75% refund, or 100% credit toward a future course\nWithdrawal after 14 days: no refund; credit toward a future course at the discretion of the program director\nRefunds for employer-paid tuition are returned to the employer, not the student.\n\nStudent signature: B. Nawzad | Received by: D. Pak, Registrar's Office"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-015-q1",
+          "qtype": "detail",
+          "stem": "Why is Ms. Nawzad withdrawing from the course?",
+          "choices": [
+            "The course content was not what she expected.",
+            "Her work schedule is changing.",
+            "She is moving to a different city.",
+            "She has medical appointments on Thursdays."
+          ],
+          "answer": 1,
+          "explanation": "La case cochée est « Change in employment » et le commentaire précise « I will be working a rotating shift beginning October 1 ».",
+          "trap": "« Schedule conflict » semble proche, mais ce n'est pas la case cochée ; le transfert concerne son service, pas son domicile."
+        },
+        {
+          "id": "p7-prac-015-q2",
+          "qtype": "inference",
+          "stem": "What is suggested about any refund for this course?",
+          "choices": [
+            "It would be sent to Ms. Nawzad's employer.",
+            "It would be for the full amount of the tuition.",
+            "It would be issued only in January.",
+            "It would require the program director's approval."
+          ],
+          "answer": 0,
+          "explanation": "Les frais ont été payés par « Employer voucher (Hollis Engineering) » et la politique précise que « Refunds for employer-paid tuition are returned to the employer ».",
+          "trap": "La demande (24 septembre) est faite dans les 14 jours après le 11 septembre : elle donne droit à 75 %, pas 100 %, et ne dépend pas du directeur de programme."
+        },
+        {
+          "id": "p7-prac-015-q3",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT indicated on the form?",
+          "choices": [
+            "The time the course meets",
+            "How the tuition was paid",
+            "The name of the course instructor",
+            "The student's identification number"
+          ],
+          "answer": 2,
+          "explanation": "L'horaire (« Thursday evenings, 6:30–9:00 P.M. »), le mode de paiement et le numéro d'étudiant figurent sur le formulaire, mais aucun nom d'enseignant.",
+          "trap": "« D. Pak » est la personne du bureau du registraire qui a reçu le formulaire, pas l'enseignant du cours."
+        }
+      ]
+    },
+    {
+      "id": "p7-prac-016",
+      "part": 7,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["marketing"],
+      "passages": [
+        {
+          "type": "e-mail",
+          "heading": "To: Soraya Pak <s.pak@verdantleaf.example>\nFrom: Hugo Annesly <h.annesly@brightmarker.example>\nDate: February 9\nSubject: Re: Spring campaign—revised proposal",
+          "text": "Dear Ms. Pak,\n\nThank you for your candid feedback on Friday. You were right that the first draft leaned too heavily on influencer content, and I appreciate your spelling out where it fell short of Verdant Leaf's positioning.\n\nAttached is a revised proposal that scales back the influencer component to roughly a quarter of the budget and reallocates the balance to two areas your team flagged as priorities: in-store sampling in the twelve highest-volume locations and a loyalty-program launch tied to the new packaging. We have also dropped the celebrity endorsement idea altogether; it would have sat awkwardly with a brand whose appeal rests on understatement.\n\nOne point I would gently push back on is timing. Launching the full campaign on March 1 gives us barely three weeks to produce the sampling materials, and rushing them risks the inconsistency you raised. I would suggest a soft launch of the loyalty program on March 1, with the sampling and media components following on March 22. If that is not acceptable, we can meet March 1 across the board, but we would need to agree now on which elements can be simplified.\n\nI can walk you through the changes any afternoon this week.\n\nBest regards,\nHugo Annesly\nAccount Director, Brightmarker Agency"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-prac-016-q1",
+          "qtype": "main-idea",
+          "stem": "Why did Mr. Annesly send the e-mail?",
+          "choices": [
+            "To present an updated version of a plan",
+            "To request an increase in the campaign budget",
+            "To introduce a new account director",
+            "To confirm the launch date of a product"
+          ],
+          "answer": 0,
+          "explanation": "« Attached is a revised proposal » : il envoie une version révisée de la proposition après les remarques de Mme Pak.",
+          "trap": "Le budget est réparti autrement (« reallocates the balance »), pas augmenté ; la date de lancement est justement discutée, pas confirmée."
+        },
+        {
+          "id": "p7-prac-016-q2",
+          "qtype": "inference",
+          "stem": "What is suggested about Verdant Leaf?",
+          "choices": [
+            "It has used influencers in previous campaigns.",
+            "It operates more than twelve stores.",
+            "It has worked with celebrities before.",
+            "It plans to close some of its locations."
+          ],
+          "answer": 1,
+          "explanation": "Le sampling aura lieu dans « the twelve highest-volume locations », ce qui implique qu'il existe d'autres points de vente moins fréquentés.",
+          "trap": "L'idée de célébrité a été abandonnée avant toute mise en œuvre ; rien n'indique que des influenceurs aient déjà été utilisés par la marque."
+        },
+        {
+          "id": "p7-prac-016-q3",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word 'candid' in paragraph 1, line 1, is closest in meaning to",
+          "choices": [
+            "frank",
+            "harsh",
+            "hidden",
+            "brief"
+          ],
+          "answer": 0,
+          "explanation": "« candid feedback » désigne un retour franc et sincère ; la suite (« You were right that... ») montre qu'il l'accueille positivement.",
+          "trap": "Le mot ne signifie pas « dur » : il remercie Mme Pak pour sa franchise, pas pour sa sévérité."
+        }
+      ]
+    }
+  ]
+}

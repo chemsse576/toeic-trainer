@@ -1,0 +1,30 @@
+import { h } from "../ui.js";
+
+export function viewGuide(app) {
+  app.append(h("div", { class: "card guide" },
+    h("h1", {}, "Comment ça marche"),
+    h("p", { class: "lead" }, "Le TOEIC Listening & Reading dure 2 heures : 100 questions d'écoute (45 min) puis 100 questions de lecture (75 min), notées sur 990. On ne perd pas de points pour une mauvaise réponse, donc on répond toujours. Cette appli reproduit le format exact de chaque partie et t'explique, question par question, pourquoi une réponse est juste et pourquoi le piège attire."),
+    h("h2", {}, "Le parcours en 4 temps"),
+    h("ol", {},
+      h("li", {}, h("b", {}, "Positionnement."), " 30 questions sur les 7 parties, en conditions d'examen. Résultat : un score estimé et un niveau de départ (400, 600, 800 ou 900+). Les niveaux supérieurs se débloquent à 75 % de réussite sur 40 questions, ou par un examen blanc."),
+      h("li", {}, h("b", {}, "Séries d'entraînement."), " 10 questions d'une partie, filtrables par thème de grammaire, type de question, thème ou accent. Correction immédiate avec la règle et le piège. Compte 5 à 10 minutes par série."),
+      h("li", {}, h("b", {}, "Carnet d'erreurs et vocabulaire."), " Toute question ratée revient jusqu'à deux bonnes réponses consécutives. Les 240 mots du vocabulaire TOEIC se révisent en répétition espacée : les mots que tu connais reviennent de moins en moins souvent."),
+      h("li", {}, h("b", {}, "Examens blancs."), " 200 questions en 2 heures, écoute unique sans retour en arrière, chrono sur le Reading, score estimé Listening et Reading, puis correction détaillée. Des mini-examens de 30 et 60 minutes existent pour les jours chargés.")),
+    h("div", { class: "tip" }, "Rythme conseillé : 20 questions par jour (l'anneau du tableau de bord), un mini-examen par semaine, un examen complet toutes les deux semaines, et le vocabulaire chaque jour. La série de jours consécutifs est là pour t'aider à tenir."),
+    h("h2", {}, "Les 7 parties en une ligne"),
+    h("ul", {},
+      h("li", {}, h("b", {}, "Part 1 · Photos (6)"), " : 4 phrases, une seule décrit la photo. Piège : un objet présent mais une action fausse."),
+      h("li", {}, h("b", {}, "Part 2 · Questions-réponses (25)"), " : une question, 3 réponses, rien n'est écrit. Piège : mot répété ou son proche."),
+      h("li", {}, h("b", {}, "Part 3 · Conversations (39)"), " : 13 dialogues, 3 questions chacun. Lis les questions pendant la consigne."),
+      h("li", {}, h("b", {}, "Part 4 · Annonces (30)"), " : 10 monologues (messages, annonces, réunions). Même méthode qu'en Part 3."),
+      h("li", {}, h("b", {}, "Part 5 · Phrases à trous (30)"), " : grammaire et vocabulaire. 20 secondes par question, pas plus."),
+      h("li", {}, h("b", {}, "Part 6 · Textes à trous (16)"), " : 4 textes, 4 trous dont une phrase entière à insérer."),
+      h("li", {}, h("b", {}, "Part 7 · Compréhension (54)"), " : textes simples, doubles et triples. C'est là qu'on manque de temps : garde 55 minutes.")),
+    h("h2", {}, "Le Labo d'écoute"),
+    h("p", {}, "Les exercices au format TOEIC utilisent des voix de synthèse neuronales avec accents américain, britannique, australien et canadien. Pour entendre de vrais locuteurs, le Labo d'écoute diffuse les podcasts gratuits de BBC Learning English directement depuis la BBC, avec transcription sur leur site. Dix minutes par jour, en plus des séries."),
+    h("h2", {}, "Le score estimé"),
+    h("p", {}, "ETS ne publie pas sa table de conversion. L'appli utilise une approximation courante : prends le résultat à ± 50 points. L'important est la tendance de la courbe, et la précision par partie, qui te dit où travailler."),
+    h("h2", {}, "Tes données"),
+    h("p", {}, "Tout est enregistré dans ce navigateur, rien n'est envoyé nulle part. Pour changer d'appareil, exporte ta progression dans Réglages et importe le fichier ailleurs."),
+    h("div", { class: "row", style: { marginTop: "1rem" } }, h("a", { class: "btn primary", href: "#/placement" }, "Faire le test de positionnement"), h("a", { class: "btn", href: "#/sheets" }, "Fiches de méthode"))));
+}

@@ -1,0 +1,479 @@
+{
+  "items": [
+    {
+      "id": "p2-ex01-001",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["manufacturing"],
+      "qtype": "wh-question",
+      "accent": "US",
+      "speakers": { "q": "W1", "r": "M1" },
+      "stem": "When's the earliest you could ship the replacement parts?",
+      "choices": [
+        "They're shipped from Ohio.",
+        "Our warehouse is closed until Monday.",
+        "The parts are under warranty."
+      ],
+      "answer": 1,
+      "explanation": "Question en « When » à réponse indirecte : si l'entrepôt est fermé jusqu'à lundi, l'envoi ne pourra pas partir avant.",
+      "trap": "« shipped » répète le verbe mais répond à « Where » ; « parts » est repris dans la C pour parler de garantie."
+    },
+    {
+      "id": "p2-ex01-002",
+      "part": 2,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["travel"],
+      "qtype": "yes-no",
+      "accent": "UK",
+      "speakers": { "q": "M1", "r": "W2" },
+      "stem": "Is there a pharmacy near the hotel?",
+      "choices": [
+        "The hotel has two hundred rooms.",
+        "Yes, I took the medicine.",
+        "There's one just across the street."
+      ],
+      "answer": 2,
+      "explanation": "Question fermée sur l'existence d'un lieu : la réponse C confirme et indique où se trouve la pharmacie.",
+      "trap": "« hotel » est répété dans la A hors sujet ; la B dit « Yes » mais parle d'un médicament déjà pris."
+    },
+    {
+      "id": "p2-ex01-003",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["technology"],
+      "qtype": "statement",
+      "accent": "US",
+      "speakers": { "q": "W2", "r": "M2" },
+      "stem": "I can't seem to get the projector to connect.",
+      "choices": [
+        "Did you try the other cable?",
+        "The project is due next week.",
+        "It connects to the main office."
+      ],
+      "answer": 0,
+      "explanation": "Affirmation signalant un problème technique : la bonne réaction est de proposer une piste de dépannage.",
+      "trap": "« project » sonne comme « projector » ; « connects » est répété dans la C dans un autre sens."
+    },
+    {
+      "id": "p2-ex01-004",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "qtype": "wh-question",
+      "accent": "CA",
+      "speakers": { "q": "M2", "r": "W1" },
+      "stem": "Who's going to take notes at the board meeting?",
+      "choices": [
+        "The notes are in the shared folder.",
+        "Isn't that usually Ms. Pak's job?",
+        "The board meets on the tenth."
+      ],
+      "answer": 1,
+      "explanation": "Question en « Who » à réponse indirecte : la B désigne la personne habituelle sous forme de question.",
+      "trap": "« notes » est répété dans la A pour parler d'un emplacement ; « board meets » répond à « When »."
+    },
+    {
+      "id": "p2-ex01-005",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["hr"],
+      "qtype": "tag",
+      "accent": "US",
+      "speakers": { "q": "W1", "r": "M2" },
+      "stem": "The new hire starts on Monday, doesn't she?",
+      "choices": [
+        "Yes, she's hired a new assistant.",
+        "Mondays are always busy.",
+        "Her background check isn't finished yet."
+      ],
+      "answer": 2,
+      "explanation": "Question avec tag demandant confirmation : la réponse C corrige indirectement, la date de début dépend encore d'une vérification.",
+      "trap": "« hired » et « new » sont repris dans la A avec un autre sujet ; « Mondays » est répété sans répondre."
+    },
+    {
+      "id": "p2-ex01-006",
+      "part": 2,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["events"],
+      "qtype": "wh-question",
+      "accent": "AU",
+      "speakers": { "q": "M1", "r": "W2" },
+      "stem": "How much is the registration fee for the conference?",
+      "choices": [
+        "Two hundred dollars for members.",
+        "You can register online.",
+        "It's a three-day conference."
+      ],
+      "answer": 0,
+      "explanation": "Question en « How much » : on attend un montant. Seule la réponse A en donne un.",
+      "trap": "« register » reprend « registration » pour répondre à « How » ; « conference » est répété dans la C pour donner une durée."
+    },
+    {
+      "id": "p2-ex01-007",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["events"],
+      "qtype": "choice",
+      "accent": "UK",
+      "speakers": { "q": "W2", "r": "M1" },
+      "stem": "Would you rather present first or wrap up the session?",
+      "choices": [
+        "Yes, I'd be glad to present.",
+        "Whichever gives me more time to prepare.",
+        "The wrapping paper is in the closet."
+      ],
+      "answer": 1,
+      "explanation": "Question à choix (« or ») : la réponse B ne nomme pas une option mais donne le critère de choix, ce qui est une réponse indirecte valable.",
+      "trap": "« Yes » ne convient pas à un choix ; « wrapping » joue sur le son de « wrap up »."
+    },
+    {
+      "id": "p2-ex01-008",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["real-estate"],
+      "qtype": "request",
+      "accent": "US",
+      "speakers": { "q": "M2", "r": "W2" },
+      "stem": "Could you forward me the revised floor plan?",
+      "choices": [
+        "The floor was waxed yesterday.",
+        "I'll move forward with the plan.",
+        "The architect hasn't sent it over yet."
+      ],
+      "answer": 2,
+      "explanation": "Demande d'envoi : la réponse C explique indirectement qu'elle ne peut pas encore le transmettre.",
+      "trap": "« floor » est pris au sens littéral dans la A ; « forward » et « plan » sont repris dans la B avec un autre sens."
+    },
+    {
+      "id": "p2-ex01-009",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["restaurant"],
+      "qtype": "negative",
+      "accent": "AU",
+      "speakers": { "q": "W1", "r": "M1" },
+      "stem": "Didn't the caterer confirm the headcount?",
+      "choices": [
+        "I'll give them a call right now.",
+        "We counted sixty chairs.",
+        "Yes, the food was delicious."
+      ],
+      "answer": 0,
+      "explanation": "Question négative exprimant une attente : la réponse A admet indirectement que ce n'est pas confirmé et propose d'agir.",
+      "trap": "« counted » reprend « headcount » ; « food » est lié à « caterer » mais répond au passé sur un autre sujet."
+    },
+    {
+      "id": "p2-ex01-010",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["marketing"],
+      "qtype": "wh-question",
+      "accent": "CA",
+      "speakers": { "q": "M1", "r": "W1" },
+      "stem": "What made the client change their mind about the proposal?",
+      "choices": [
+        "I changed the font on page two.",
+        "Our competitor undercut us on price.",
+        "They'll let us know by Friday."
+      ],
+      "answer": 1,
+      "explanation": "Question en « What made... » (= pourquoi) : la réponse B donne la cause du revirement du client.",
+      "trap": "« changed » est repris dans la A dans un autre contexte ; la C parle d'un délai à venir alors que la décision est déjà prise."
+    },
+    {
+      "id": "p2-ex01-011",
+      "part": 2,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "qtype": "suggestion",
+      "accent": "US",
+      "speakers": { "q": "W2", "r": "M2" },
+      "stem": "How about meeting at the café by the station?",
+      "choices": [
+        "The station is very crowded.",
+        "I met him yesterday.",
+        "Perfect, I'll be there at ten."
+      ],
+      "answer": 2,
+      "explanation": "Suggestion (« How about... ») : la réponse C accepte et fixe une heure.",
+      "trap": "« station » est répété dans la A sans répondre ; « met » reprend « meeting » au passé."
+    },
+    {
+      "id": "p2-ex01-012",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "qtype": "yes-no",
+      "accent": "UK",
+      "speakers": { "q": "M2", "r": "W1" },
+      "stem": "Do you know if the elevator's been fixed?",
+      "choices": [
+        "I took the stairs this morning.",
+        "It's on the fifth floor.",
+        "Yes, I fixed the schedule."
+      ],
+      "answer": 0,
+      "explanation": "Question fermée indirecte : « I took the stairs » laisse entendre que l'ascenseur ne marchait toujours pas ce matin.",
+      "trap": "« fifth floor » répond à « Where » ; « fixed » est répété dans la C avec un autre objet."
+    },
+    {
+      "id": "p2-ex01-013",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["marketing"],
+      "qtype": "wh-question",
+      "accent": "US",
+      "speakers": { "q": "W1", "r": "M1" },
+      "stem": "Why hasn't the quarterly newsletter gone out yet?",
+      "choices": [
+        "It goes out every three months.",
+        "I subscribed to it last year.",
+        "Legal's still reviewing one of the articles."
+      ],
+      "answer": 2,
+      "explanation": "Question en « Why » : on attend une raison. Le service juridique qui relit encore un article explique le retard.",
+      "trap": "« goes out » et « every three months » reprennent la question sans donner de cause ; la B parle d'abonnement, hors sujet."
+    },
+    {
+      "id": "p2-ex01-014",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["retail"],
+      "qtype": "statement",
+      "accent": "AU",
+      "speakers": { "q": "M1", "r": "W2" },
+      "stem": "Sales in the northern region dropped again last month.",
+      "choices": [
+        "I dropped the samples off.",
+        "Should we send someone up there?",
+        "The region has four stores."
+      ],
+      "answer": 1,
+      "explanation": "Affirmation signalant une baisse des ventes : la réponse B réagit en proposant une action corrective.",
+      "trap": "« dropped » est repris dans un autre sens ; « region » est répété dans la C avec un détail sans lien."
+    },
+    {
+      "id": "p2-ex01-015",
+      "part": 2,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["finance"],
+      "qtype": "wh-question",
+      "accent": "US",
+      "speakers": { "q": "W2", "r": "M1" },
+      "stem": "Where should I leave the signed contracts?",
+      "choices": [
+        "Just put them on my desk.",
+        "Yes, please sign them.",
+        "Around five o'clock."
+      ],
+      "answer": 0,
+      "explanation": "Question en « Where » : on attend un lieu. « On my desk » est la seule localisation.",
+      "trap": "« Yes » ne répond pas à une question en wh- ; « five o'clock » répond à « When »."
+    },
+    {
+      "id": "p2-ex01-016",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["manufacturing"],
+      "qtype": "tag",
+      "accent": "UK",
+      "speakers": { "q": "M2", "r": "W1" },
+      "stem": "We're still on for the site visit tomorrow, aren't we?",
+      "choices": [
+        "The website is down.",
+        "We visited them last year.",
+        "Unless it rains, yes."
+      ],
+      "answer": 2,
+      "explanation": "Question avec tag demandant confirmation : la réponse C confirme avec une condition.",
+      "trap": "« website » joue sur le son de « site » ; « visited » reprend « visit » au passé."
+    },
+    {
+      "id": "p2-ex01-017",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["marketing"],
+      "qtype": "wh-question",
+      "accent": "UK",
+      "speakers": { "q": "W1", "r": "M2" },
+      "stem": "How soon can the printer get us a second proof?",
+      "choices": [
+        "The second floor has a printer.",
+        "I'd say two business days at best.",
+        "Proofreading is Ana's job."
+      ],
+      "answer": 1,
+      "explanation": "Question en « How soon » : on attend un délai. « Two business days » est la seule réponse temporelle.",
+      "trap": "« printer » et « second » sont repris dans la A dans un autre sens ; « proofreading » détourne « proof » vers une tâche."
+    },
+    {
+      "id": "p2-ex01-018",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["finance"],
+      "qtype": "request",
+      "accent": "US",
+      "speakers": { "q": "M1", "r": "W2" },
+      "stem": "Would you mind reviewing my expense report?",
+      "choices": [
+        "The expenses were higher than usual.",
+        "Can it wait until after my call?",
+        "I reviewed the hotel online."
+      ],
+      "answer": 1,
+      "explanation": "Demande polie : la réponse B accepte implicitement mais négocie le moment, ce qui est une réaction indirecte naturelle.",
+      "trap": "« expenses » est répété dans la A sans accepter ni refuser ; « reviewed » reprend le verbe au passé pour autre chose."
+    },
+    {
+      "id": "p2-ex01-019",
+      "part": 2,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["restaurant"],
+      "qtype": "wh-question",
+      "accent": "CA",
+      "speakers": { "q": "W2", "r": "M2" },
+      "stem": "What time does the cafeteria close on Fridays?",
+      "choices": [
+        "It's on the ground floor.",
+        "The soup is very good.",
+        "An hour earlier than usual, at two."
+      ],
+      "answer": 2,
+      "explanation": "Question en « What time » : on attend une heure. La réponse C donne l'heure de fermeture.",
+      "trap": "« ground floor » répond à « Where » ; « soup » est lié à la cafétéria mais hors sujet."
+    },
+    {
+      "id": "p2-ex01-020",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["hr"],
+      "qtype": "negative",
+      "accent": "US",
+      "speakers": { "q": "M2", "r": "W1" },
+      "stem": "Aren't we supposed to submit the timesheets today?",
+      "choices": [
+        "The deadline was pushed to Monday.",
+        "I submitted my resignation.",
+        "Yes, the time is nine fifteen."
+      ],
+      "answer": 0,
+      "explanation": "Question négative vérifiant une échéance : la réponse A corrige l'information en donnant la nouvelle date.",
+      "trap": "« submitted » est repris pour un autre document ; « time » dans la C est pris au sens d'heure."
+    },
+    {
+      "id": "p2-ex01-021",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "qtype": "wh-question",
+      "accent": "AU",
+      "speakers": { "q": "W1", "r": "M1" },
+      "stem": "What's the point of another round of edits?",
+      "choices": [
+        "Round-trip tickets are cheaper.",
+        "The client still isn't happy with the tone.",
+        "The editor starts at nine."
+      ],
+      "answer": 1,
+      "explanation": "Question en « What's the point » (= à quoi bon) : la réponse B justifie les nouvelles corrections par l'insatisfaction du client.",
+      "trap": "« round » est repris dans un autre sens ; « editor » dérive d'« edits » pour parler d'une personne."
+    },
+    {
+      "id": "p2-ex01-022",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["finance"],
+      "qtype": "yes-no",
+      "accent": "US",
+      "speakers": { "q": "M1", "r": "W2" },
+      "stem": "Has anyone heard back from the insurance company?",
+      "choices": [
+        "I heard the news this morning.",
+        "The company has two hundred employees.",
+        "Their adjuster's coming on Wednesday."
+      ],
+      "answer": 2,
+      "explanation": "Question fermée à réponse indirecte : la venue de l'expert mercredi implique que l'assureur a répondu.",
+      "trap": "« heard » est répété dans la A dans un autre contexte ; « company » dans la B donne un détail sans lien."
+    },
+    {
+      "id": "p2-ex01-023",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "qtype": "choice",
+      "accent": "UK",
+      "speakers": { "q": "W2", "r": "M2" },
+      "stem": "Do you want the summary in a document or a slide deck?",
+      "choices": [
+        "Whatever's faster for you to put together.",
+        "The deck is on the roof.",
+        "Yes, a summary would be helpful."
+      ],
+      "answer": 0,
+      "explanation": "Question à choix (« or ») : la réponse A laisse le choix à l'autre, ce qui est une réponse indirecte acceptable.",
+      "trap": "« deck » est pris au sens de terrasse ; « Yes » ne répond pas à un choix même si « summary » est répété."
+    },
+    {
+      "id": "p2-ex01-024",
+      "part": 2,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["hr"],
+      "qtype": "suggestion",
+      "accent": "US",
+      "speakers": { "q": "M2", "r": "W1" },
+      "stem": "Maybe we should hold off on hiring until the audit's done.",
+      "choices": [
+        "The audit found three errors.",
+        "Finance would certainly appreciate that.",
+        "We hired two people last year."
+      ],
+      "answer": 1,
+      "explanation": "Suggestion (« Maybe we should... ») : la réponse B approuve indirectement en évoquant la réaction positive du service financier.",
+      "trap": "« audit » et « hired » sont repris dans les réponses A et C sans réagir à la proposition d'attendre."
+    },
+    {
+      "id": "p2-ex01-025",
+      "part": 2,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["transport"],
+      "qtype": "statement",
+      "accent": "CA",
+      "speakers": { "q": "W1", "r": "M2" },
+      "stem": "The shipment to Montreal is stuck at customs.",
+      "choices": [
+        "Montreal is lovely in the fall.",
+        "Have you let the customer know?",
+        "Our customers are very loyal."
+      ],
+      "answer": 1,
+      "explanation": "Affirmation annonçant un retard : la réponse B réagit en pensant à prévenir le client concerné.",
+      "trap": "« Montreal » est répété hors sujet ; « customers » joue sur le son de « customs »."
+    }
+  ]
+}

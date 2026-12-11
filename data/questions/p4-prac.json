@@ -1,0 +1,818 @@
+{
+  "items": [
+    {
+      "id": "p4-prac-001",
+      "part": 4,
+      "level": 400,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["retail"],
+      "talkType": "announcement",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Attention, shoppers. Thank you for visiting Harlow Home Goods today." },
+            { "speaker": "W1", "text": "For the next hour, all kitchen items on the second floor are twenty percent off. That includes pots, pans, and coffee makers. The sale ends at six, so don't wait too long." },
+            { "speaker": "W1", "text": "Also, please remember that the store closes at eight o'clock tonight, one hour earlier than usual, because of the holiday weekend." },
+            { "speaker": "W1", "text": "If you need help finding anything, just ask a staff member in a green vest. Thanks, and enjoy your shopping." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-001-q1",
+          "qtype": "main-idea",
+          "stem": "Where is the announcement most likely being made?",
+          "choices": ["In a department store", "In a restaurant", "In a train station", "In a coffee shop"],
+          "answer": 0,
+          "explanation": "La speaker s'adresse aux « shoppers » et parle d'articles de cuisine « on the second floor » : on est dans un grand magasin.",
+          "trap": "« coffee makers » et « pots, pans » évoquent un café ou un restaurant, mais ce sont des produits en vente."
+        },
+        {
+          "id": "p4-prac-001-q2",
+          "qtype": "detail",
+          "stem": "What will happen at eight o'clock tonight?",
+          "choices": ["A sale will begin", "The store will close", "A new floor will open", "A holiday event will start"],
+          "answer": 1,
+          "explanation": "« the store closes at eight o'clock tonight » : le magasin ferme à vingt heures, plus tôt que d'habitude.",
+          "trap": "La promotion se termine « at six », pas à huit heures, et le week-end férié n'est que la raison de la fermeture."
+        },
+        {
+          "id": "p4-prac-001-q3",
+          "qtype": "next-action",
+          "stem": "What should listeners do if they need assistance?",
+          "choices": ["Go to the second floor", "Call a telephone number", "Talk to an employee in a green vest", "Visit the customer service desk"],
+          "answer": 2,
+          "explanation": "« just ask a staff member in a green vest » : il faut s'adresser à un employé en gilet vert.",
+          "trap": "Le « second floor » est mentionné pour les articles en promotion, pas pour obtenir de l'aide."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-002",
+      "part": 4,
+      "level": 400,
+      "pool": "practice",
+      "accent": "UK",
+      "tags": ["health"],
+      "talkType": "telephone message",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Hello, this is Daniel Pak calling from Riverside Dental Clinic. This message is for Ms. Ghorbani." },
+            { "speaker": "M1", "text": "I'm calling to remind you that you have an appointment with Doctor Nawzad on Thursday, the fourteenth, at nine thirty in the morning." },
+            { "speaker": "M1", "text": "Please arrive ten minutes early to fill in a short form, and bring your insurance card with you." },
+            { "speaker": "M1", "text": "If you can't make it, call us back at least twenty-four hours before to change the date. Our number is five five five, zero one nine two. Thank you, and have a nice day." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-002-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the message?",
+          "choices": ["To cancel an appointment", "To confirm an upcoming appointment", "To ask for a payment", "To change a doctor's schedule"],
+          "answer": 1,
+          "explanation": "« I'm calling to remind you that you have an appointment » : c'est un rappel de rendez-vous.",
+          "trap": "« change the date » n'est qu'une possibilité offerte à la patiente, pas le but de l'appel."
+        },
+        {
+          "id": "p4-prac-002-q2",
+          "qtype": "detail",
+          "stem": "What should Ms. Ghorbani bring to the appointment?",
+          "choices": ["A signed form", "A list of medications", "Proof of her insurance", "A referral letter"],
+          "answer": 2,
+          "explanation": "« bring your insurance card with you » : elle doit apporter sa carte d'assurance.",
+          "trap": "Le « form » est à remplir sur place en arrivant, pas à apporter."
+        },
+        {
+          "id": "p4-prac-002-q3",
+          "qtype": "next-action",
+          "stem": "Why would Ms. Ghorbani call the clinic back?",
+          "choices": ["To ask for directions", "To reschedule her appointment", "To speak to Doctor Nawzad", "To pay a bill"],
+          "answer": 1,
+          "explanation": "« If you can't make it, call us back ... to change the date » : elle rappelle uniquement pour déplacer le rendez-vous.",
+          "trap": "Le nom du docteur est cité, mais rien n'indique qu'elle doive lui parler."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-003",
+      "part": 4,
+      "level": 400,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["community", "education"],
+      "talkType": "tour information",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Good morning, everyone, and welcome to the Greenfield City Museum. My name is Rosa, and I'll be your guide today." },
+            { "speaker": "W1", "text": "Our group is scheduled for the ten o'clock tour, but that gallery is closed this morning for cleaning. So instead, we'll join the tour that starts an hour later." },
+            { "speaker": "W1", "text": "Before we begin, please leave your bags and umbrellas in the lockers by the entrance. Photos are allowed, but please turn off the flash." },
+            { "speaker": "W1", "text": "The tour takes about forty-five minutes. After that, you're free to visit the café on the first floor. Okay, let's get started." }
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Greenfield City Museum - Guided Tours",
+        "columns": ["Time", "Tour"],
+        "rows": [
+          ["10:00", "Ancient Pottery"],
+          ["11:00", "Local History"],
+          ["1:00", "Modern Art"],
+          ["2:30", "Photography"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p4-prac-003-q1",
+          "qtype": "main-idea",
+          "stem": "Who most likely is the speaker?",
+          "choices": ["A museum guide", "A café owner", "A security guard", "An art teacher"],
+          "answer": 0,
+          "explanation": "« welcome to the Greenfield City Museum ... I'll be your guide today » : c'est une guide du musée.",
+          "trap": "Le « café » et la sécurité des sacs sont mentionnés, mais la speaker se présente clairement comme guide."
+        },
+        {
+          "id": "p4-prac-003-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Which tour will the group take?",
+          "choices": ["Ancient Pottery", "Local History", "Modern Art", "Photography"],
+          "answer": 1,
+          "explanation": "La visite de dix heures est annulée et le groupe rejoint « the tour that starts an hour later », donc celle de onze heures : Local History.",
+          "trap": "Ancient Pottery est la visite prévue à l'origine, mais sa galerie est fermée."
+        },
+        {
+          "id": "p4-prac-003-q3",
+          "qtype": "next-action",
+          "stem": "What are listeners asked to do before the tour?",
+          "choices": ["Buy tickets at the café", "Store their belongings in lockers", "Take photos with a flash", "Wait at the entrance"],
+          "answer": 1,
+          "explanation": "« please leave your bags and umbrellas in the lockers » : ils doivent ranger leurs affaires dans les casiers.",
+          "trap": "Les photos sont autorisées, mais « turn off the flash » : le flash est justement interdit."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-004",
+      "part": 4,
+      "level": 400,
+      "pool": "practice",
+      "accent": "AU",
+      "tags": ["restaurant"],
+      "talkType": "advertisement",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Are you looking for a new place to have lunch? Then come to Bella's Garden Kitchen, now open on Market Street, right across from the post office." },
+            { "speaker": "M1", "text": "We serve fresh salads, homemade soups, and sandwiches made with bread baked every morning. Everything on our menu costs less than twelve dollars." },
+            { "speaker": "M1", "text": "This week only, show this ad on your phone and get a free drink with any meal." },
+            { "speaker": "M1", "text": "We're open Monday to Saturday from eleven in the morning to three in the afternoon. Bella's Garden Kitchen. Good food, good prices, good friends." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-004-q1",
+          "qtype": "main-idea",
+          "stem": "What is being advertised?",
+          "choices": ["A bakery", "A restaurant", "A grocery store", "A cooking class"],
+          "answer": 1,
+          "explanation": "« a new place to have lunch », « salads, homemade soups, and sandwiches », « our menu » : c'est un restaurant.",
+          "trap": "« bread baked every morning » fait penser à une boulangerie, mais le pain sert aux sandwichs du restaurant."
+        },
+        {
+          "id": "p4-prac-004-q2",
+          "qtype": "detail",
+          "stem": "What time does the restaurant close each day?",
+          "choices": ["At eleven o'clock", "At noon", "At three o'clock", "At six o'clock"],
+          "answer": 2,
+          "explanation": "« from eleven in the morning to three in the afternoon » : la fermeture est à quinze heures.",
+          "trap": "« eleven » est l'heure d'ouverture, pas de fermeture."
+        },
+        {
+          "id": "p4-prac-004-q3",
+          "qtype": "next-action",
+          "stem": "What should customers do to receive a free drink?",
+          "choices": ["Order a sandwich", "Show the advertisement on their phone", "Spend at least twelve dollars", "Come before eleven o'clock"],
+          "answer": 1,
+          "explanation": "« show this ad on your phone and get a free drink with any meal » : il suffit de montrer la publicité.",
+          "trap": "« twelve dollars » est le prix maximum des plats, pas une condition pour la boisson gratuite."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-005",
+      "part": 4,
+      "level": 600,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["transport"],
+      "talkType": "broadcast",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Good morning. You're listening to Metro Drive Time on Radio Ninety-Two Point Five, and here's your traffic update." },
+            { "speaker": "M1", "text": "If you're heading downtown this morning, expect long delays on the Harbor Bridge. A delivery truck lost part of its load around six forty-five, and crews are still clearing the right lane. Traffic is backed up for nearly three miles." },
+            { "speaker": "M1", "text": "The city is advising drivers to use the Pine Street tunnel instead, or better yet, take the Blue Line train, which is running on a normal schedule." },
+            { "speaker": "M1", "text": "The bridge should be fully open again by nine. We'll have another update in fifteen minutes, right after the weather with Carla Benavidez." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-005-q1",
+          "qtype": "main-idea",
+          "stem": "What is the broadcast mainly about?",
+          "choices": ["A new train schedule", "A traffic problem", "Weather conditions", "Road construction plans"],
+          "answer": 1,
+          "explanation": "« here's your traffic update ... expect long delays on the Harbor Bridge » : il s'agit d'un bouchon dû à un incident.",
+          "trap": "Le train et la météo sont cités, mais seulement comme alternative et comme rubrique suivante."
+        },
+        {
+          "id": "p4-prac-005-q2",
+          "qtype": "detail",
+          "stem": "What caused the delay?",
+          "choices": ["A truck dropped some of its cargo", "A lane is being repaved", "A train broke down", "Heavy rain flooded the tunnel"],
+          "answer": 0,
+          "explanation": "« A delivery truck lost part of its load » : un camion a perdu une partie de son chargement.",
+          "trap": "« crews are still clearing the right lane » : les équipes nettoient la voie, elles ne la refont pas."
+        },
+        {
+          "id": "p4-prac-005-q3",
+          "qtype": "next-action",
+          "stem": "What will listeners most likely hear next?",
+          "choices": ["A traffic update", "A weather report", "An interview", "A news summary"],
+          "answer": 1,
+          "explanation": "« another update in fifteen minutes, right after the weather » : la météo vient juste après ce flash.",
+          "trap": "Le prochain point circulation n'arrive que dans quinze minutes, après la météo."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-006",
+      "part": 4,
+      "level": 600,
+      "pool": "practice",
+      "accent": "CA",
+      "tags": ["office", "hr"],
+      "talkType": "excerpt from a meeting",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Okay, the last item on today's agenda is the new timesheet system. Starting on the first of next month, we'll stop using the paper forms." },
+            { "speaker": "W1", "text": "Instead, everyone will record their hours through the online portal. You'll get an e-mail with your login details on Friday. The portal works on your phone too, so you can enter your hours from a job site." },
+            { "speaker": "W1", "text": "I know some of you are worried about the change, so we've set up two training sessions next week, one on Tuesday morning and one on Wednesday afternoon." },
+            { "speaker": "W1", "text": "Please sign up for one of them with Marcus before you leave today. He has the sheet at the back of the room." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-006-q1",
+          "qtype": "main-idea",
+          "stem": "What is the speaker mainly discussing?",
+          "choices": ["A change to hiring procedures", "A new way of reporting work hours", "An update to the e-mail system", "A schedule for job site visits"],
+          "answer": 1,
+          "explanation": "« the new timesheet system ... everyone will record their hours through the online portal » : on change la façon de déclarer ses heures.",
+          "trap": "L'« e-mail » et les « job sites » sont des détails, pas le sujet principal."
+        },
+        {
+          "id": "p4-prac-006-q2",
+          "qtype": "detail",
+          "stem": "According to the speaker, what will employees receive on Friday?",
+          "choices": ["A paper form", "Their login information", "A training manual", "Their first paycheck"],
+          "answer": 1,
+          "explanation": "« You'll get an e-mail with your login details on Friday » : ils recevront leurs identifiants.",
+          "trap": "Les « paper forms » sont justement ce qu'on abandonne, et les formations ont lieu la semaine suivante."
+        },
+        {
+          "id": "p4-prac-006-q3",
+          "qtype": "next-action",
+          "stem": "What are listeners asked to do before leaving?",
+          "choices": ["Return their paper timesheets", "Register for a training session", "Download an application", "Speak to the speaker individually"],
+          "answer": 1,
+          "explanation": "« Please sign up for one of them with Marcus before you leave today » : ils doivent s'inscrire à une formation.",
+          "trap": "C'est auprès de Marcus qu'on s'inscrit, pas auprès de la speaker."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-007",
+      "part": 4,
+      "level": 600,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["marketing"],
+      "talkType": "podcast introduction",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Hey everyone, welcome back to Small Business Soundwaves, the podcast for people who run their own companies. I'm your host, Theo Comeau." },
+            { "speaker": "M1", "text": "Today we're talking about social media, and specifically, how to get customers to notice you without spending a lot of money." },
+            { "speaker": "M1", "text": "My guest is Priya Annesly. She owns a small flower shop in Portland, and two years ago she had about two hundred followers online. Today she has over forty thousand, and she says most of her new customers find her through short videos." },
+            { "speaker": "M1", "text": "She's going to share the three things that made the biggest difference. But first, a quick reminder: our live event is on March ninth, and tickets are available on our website. Alright, Priya, welcome to the show." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-007-q1",
+          "qtype": "main-idea",
+          "stem": "What is the podcast episode mainly about?",
+          "choices": ["Opening a flower shop", "Promoting a business online at low cost", "Organizing a live event", "Finding investors for a company"],
+          "answer": 1,
+          "explanation": "« how to get customers to notice you without spending a lot of money » sur les réseaux sociaux : le thème est la promotion à petit budget.",
+          "trap": "Le « flower shop » et le « live event » sont mentionnés, mais ce ne sont pas le sujet de l'épisode."
+        },
+        {
+          "id": "p4-prac-007-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say about Priya Annesly?",
+          "choices": ["She has worked in marketing for years", "She has greatly increased her online audience", "She recently opened a second shop", "She will host a live event"],
+          "answer": 1,
+          "explanation": "« two hundred followers ... Today she has over forty thousand » : son audience en ligne a explosé.",
+          "trap": "Le « live event » est organisé par le podcast, pas par l'invitée."
+        },
+        {
+          "id": "p4-prac-007-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker remind listeners to do?",
+          "choices": ["Follow the podcast on social media", "Purchase tickets for an upcoming event", "Send questions for the guest", "Watch a video on the website"],
+          "answer": 1,
+          "explanation": "« our live event is on March ninth, and tickets are available on our website » : il rappelle d'acheter des billets.",
+          "trap": "Les « short videos » et « social media » concernent la stratégie de l'invitée, pas une demande aux auditeurs."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-008",
+      "part": 4,
+      "level": 600,
+      "pool": "practice",
+      "accent": "UK",
+      "tags": ["education", "events"],
+      "talkType": "talk",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Good morning, and thank you all for coming to the Spring Teaching Workshop. I'm Helen Otani, and I'm the coordinator for today's event." },
+            { "speaker": "W1", "text": "Before we start, I have two quick announcements. First, the session right after the lunch break has been moved to the library, because the projector in the original room isn't working. The library is just past the main entrance, on your left." },
+            { "speaker": "W1", "text": "Second, lunch will be served in the cafeteria from twelve thirty, and it's included in your registration fee, so please don't go anywhere else." },
+            { "speaker": "W1", "text": "Finally, you'll find a short feedback form in your welcome pack. We'd really appreciate it if you filled it in before you leave this afternoon. Now, let me introduce our first speaker." }
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Spring Teaching Workshop - Program",
+        "columns": ["Time", "Session", "Room"],
+        "rows": [
+          ["9:30", "Welcome Address", "Hall A"],
+          ["10:15", "Digital Classrooms", "Room 2"],
+          ["11:30", "Student Motivation", "Room 2"],
+          ["1:30", "Assessment Tools", "Room 5"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p4-prac-008-q1",
+          "qtype": "main-idea",
+          "stem": "Who most likely is the speaker?",
+          "choices": ["A librarian", "An event organizer", "A guest speaker", "A cafeteria manager"],
+          "answer": 1,
+          "explanation": "« I'm the coordinator for today's event » : elle organise l'atelier.",
+          "trap": "Elle parle de la « library » et du « first speaker », mais elle n'est ni bibliothécaire ni intervenante."
+        },
+        {
+          "id": "p4-prac-008-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Which session will take place in the library?",
+          "choices": ["Welcome Address", "Digital Classrooms", "Student Motivation", "Assessment Tools"],
+          "answer": 3,
+          "explanation": "« the session right after the lunch break has been moved to the library » : le déjeuner est à douze heures trente, la séance suivante est celle de treize heures trente, Assessment Tools.",
+          "trap": "Student Motivation précède le déjeuner ; il faut repérer la séance qui vient après."
+        },
+        {
+          "id": "p4-prac-008-q3",
+          "qtype": "next-action",
+          "stem": "What are listeners asked to do before leaving?",
+          "choices": ["Return their welcome pack", "Complete a feedback form", "Pay a registration fee", "Pick up a lunch ticket"],
+          "answer": 1,
+          "explanation": "« a short feedback form ... if you filled it in before you leave » : on leur demande de remplir un questionnaire.",
+          "trap": "Le « registration fee » a déjà été payé ; il inclut le déjeuner."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-009",
+      "part": 4,
+      "level": 800,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["real-estate"],
+      "talkType": "telephone message",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Hi, Mr. Phan, this is Dana Whitlock from Cornerstone Realty, returning your call about the two-bedroom unit on Elm Avenue." },
+            { "speaker": "W1", "text": "Good news first: the owner has agreed to the lower rent you suggested, so it would be fourteen fifty a month instead of fifteen hundred. Here's the catch, though. He wants a tenant who can move in by the first of the month, which is only ten days away, and he's asked for a two-year lease rather than one." },
+            { "speaker": "W1", "text": "I know you mentioned your current lease doesn't end until the thirtieth, so there might be some overlap." },
+            { "speaker": "W1", "text": "Think it over, and if you're still interested, I'll need a signed application and the deposit by Wednesday. Otherwise he'll offer it to the next person on the list. Talk soon." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-009-q1",
+          "qtype": "main-idea",
+          "stem": "Why is the speaker calling?",
+          "choices": ["To arrange a viewing of an apartment", "To report the owner's response to an offer", "To ask for a reference from a previous landlord", "To confirm that a deposit was received"],
+          "answer": 1,
+          "explanation": "« the owner has agreed to the lower rent you suggested » puis ses conditions : elle transmet la réponse du propriétaire à la proposition de M. Phan.",
+          "trap": "Le « deposit » est demandé pour mercredi, il n'a pas encore été versé."
+        },
+        {
+          "id": "p4-prac-009-q2",
+          "qtype": "intent",
+          "stem": "What does the speaker mean when she says, \"Here's the catch\"?",
+          "choices": ["The apartment has a hidden defect", "The owner's agreement comes with conditions", "The rent will be higher than expected", "Another tenant has already applied"],
+          "answer": 1,
+          "explanation": "Après la bonne nouvelle, « Here's the catch » introduit les contreparties : emménager sous dix jours et signer un bail de deux ans.",
+          "trap": "Le « next person on the list » n'a pas encore reçu d'offre ; le loyer est au contraire plus bas."
+        },
+        {
+          "id": "p4-prac-009-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker ask Mr. Phan to do by Wednesday?",
+          "choices": ["End his current lease", "Submit paperwork and a payment", "Call the owner directly", "Visit the office on Elm Avenue"],
+          "answer": 1,
+          "explanation": "« I'll need a signed application and the deposit by Wednesday » : un dossier signé et un acompte.",
+          "trap": "« Elm Avenue » est l'adresse de l'appartement, pas celle de l'agence."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-010",
+      "part": 4,
+      "level": 800,
+      "pool": "practice",
+      "accent": "AU",
+      "tags": ["travel", "transport"],
+      "talkType": "announcement",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "May I have your attention, please. This is an announcement for passengers on Skyward Air flight two seven four to Wellington." },
+            { "speaker": "M1", "text": "Due to a late incoming aircraft, this flight will now depart from gate thirty-one instead of gate eighteen. Gate thirty-one is in the east wing, about a ten-minute walk from here, so please make your way there now. Boarding is expected to begin at four fifteen, which is roughly forty minutes later than scheduled." },
+            { "speaker": "M1", "text": "Passengers with connecting flights in Wellington should speak to a member of staff at the service desk opposite gate thirty-one, where rebooking assistance is available." },
+            { "speaker": "M1", "text": "We apologize for the inconvenience, and we thank you for your patience." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-010-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the announcement?",
+          "choices": ["To announce a flight cancellation", "To inform passengers of a new departure location", "To call passengers for boarding", "To explain new security procedures"],
+          "answer": 1,
+          "explanation": "« this flight will now depart from gate thirty-one instead of gate eighteen » : la porte d'embarquement a changé.",
+          "trap": "Le vol est retardé, pas annulé, et l'embarquement ne commence qu'à « four fifteen »."
+        },
+        {
+          "id": "p4-prac-010-q2",
+          "qtype": "detail",
+          "stem": "What caused the change?",
+          "choices": ["A mechanical problem", "Bad weather in Wellington", "The arriving plane was delayed", "A shortage of staff"],
+          "answer": 2,
+          "explanation": "« Due to a late incoming aircraft » : l'avion qui doit assurer le vol est arrivé en retard.",
+          "trap": "« member of staff » apparaît dans l'annonce, mais pas comme cause du problème."
+        },
+        {
+          "id": "p4-prac-010-q3",
+          "qtype": "next-action",
+          "stem": "What should passengers with connecting flights do?",
+          "choices": ["Board the aircraft first", "Wait at gate eighteen", "Go to a service desk for help", "Call the airline's hotline"],
+          "answer": 2,
+          "explanation": "« speak to a member of staff at the service desk opposite gate thirty-one » : ils doivent se rendre au comptoir de service.",
+          "trap": "La porte « eighteen » est l'ancienne porte ; tout le monde doit aller à la trente-un."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-011",
+      "part": 4,
+      "level": 800,
+      "pool": "practice",
+      "accent": "UK",
+      "tags": ["manufacturing"],
+      "talkType": "excerpt from a meeting",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Right, let's move on to the packaging line. We've had three unplanned stoppages this month, and each one cost us about four hours of production." },
+            { "speaker": "M1", "text": "The maintenance team traced the problem to the sealing unit, which is nearly twelve years old. A replacement would cost around sixty thousand and take six weeks to arrive. Here's the thing. The Hadley order is due at the end of next month, and we can't afford another stoppage before then." },
+            { "speaker": "M1", "text": "So I've asked Priya to arrange a temporary repair this week, and we'll put the replacement into next year's budget." },
+            { "speaker": "M1", "text": "Before we close, I'd like each team leader to send me a list of any other equipment that's over ten years old. I need it by Friday." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-011-q1",
+          "qtype": "main-idea",
+          "stem": "What problem is the speaker discussing?",
+          "choices": ["A delay in a customer's payment", "Repeated interruptions in production", "A shortage of packaging materials", "A rise in maintenance costs"],
+          "answer": 1,
+          "explanation": "« three unplanned stoppages this month, and each one cost us about four hours of production » : des arrêts de production à répétition.",
+          "trap": "« packaging » et « maintenance » sont entendus, mais le problème n'est ni un manque de matériaux ni une hausse des coûts."
+        },
+        {
+          "id": "p4-prac-011-q2",
+          "qtype": "intent",
+          "stem": "What does the speaker mean when he says, \"Here's the thing\"?",
+          "choices": ["A full replacement is not possible right now", "The cause of the problem is still unknown", "The purchase should be approved immediately", "The customer's order will have to be delayed"],
+          "answer": 0,
+          "explanation": "Juste après, il explique que la commande Hadley est due avant l'arrivée de la pièce (« six weeks ») : remplacer tout de suite n'est pas envisageable.",
+          "trap": "La cause est connue (« traced the problem to the sealing unit ») et la commande doit justement être livrée à temps."
+        },
+        {
+          "id": "p4-prac-011-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker ask team leaders to do?",
+          "choices": ["Repair the sealing unit this week", "Contact the Hadley company", "Report on the age of their equipment", "Prepare next year's budget"],
+          "answer": 2,
+          "explanation": "« send me a list of any other equipment that's over ten years old » : un inventaire du matériel ancien, pour vendredi.",
+          "trap": "La réparation temporaire est confiée à Priya, pas aux chefs d'équipe."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-012",
+      "part": 4,
+      "level": 800,
+      "pool": "practice",
+      "accent": "CA",
+      "tags": ["technology"],
+      "talkType": "advertisement",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Running out of space on your laptop again? CloudNest keeps your files safe online, so you can open them from any device, anywhere." },
+            { "speaker": "W1", "text": "We offer four plans, and they're all month to month, so you can cancel whenever you like. Most of our individual customers choose the plan that gives them one terabyte of storage without paying extra for phone support. That's enough for about two hundred thousand photos." },
+            { "speaker": "W1", "text": "Businesses love our Team plan, which lets up to ten people share one account. And right now, if you sign up before the end of June, your first three months are half price, whatever plan you pick." },
+            { "speaker": "W1", "text": "Visit cloudnest dot com, click Start Free, and you'll be backing up your files in under five minutes." }
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "CloudNest Storage Plans",
+        "columns": ["Plan", "Storage", "Phone Support", "Monthly Price"],
+        "rows": [
+          ["Basic", "100 GB", "No", "$4"],
+          ["Plus", "1 TB", "No", "$9"],
+          ["Pro", "1 TB", "Yes", "$14"],
+          ["Team", "5 TB", "Yes", "$29"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p4-prac-012-q1",
+          "qtype": "main-idea",
+          "stem": "What is being advertised?",
+          "choices": ["A laptop computer", "An online file storage service", "A photo printing company", "A phone support service"],
+          "answer": 1,
+          "explanation": "« keeps your files safe online ... backing up your files » : c'est un service de stockage en ligne.",
+          "trap": "« laptop », « photos » et « phone support » sont entendus, mais ce ne sont pas le produit vendu."
+        },
+        {
+          "id": "p4-prac-012-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Which plan do most individual customers choose?",
+          "choices": ["Basic", "Plus", "Pro", "Team"],
+          "answer": 1,
+          "explanation": "« one terabyte of storage without paying extra for phone support » : dans le tableau, 1 TB sans assistance téléphonique correspond au plan Plus.",
+          "trap": "Pro offre aussi 1 TB, mais avec l'assistance téléphonique payante en plus."
+        },
+        {
+          "id": "p4-prac-012-q3",
+          "qtype": "next-action",
+          "stem": "According to the speaker, how can listeners start using the service?",
+          "choices": ["By calling a phone number", "By downloading an application", "By visiting a website", "By going to a store"],
+          "answer": 2,
+          "explanation": "« Visit cloudnest dot com, click Start Free » : tout se fait sur le site web.",
+          "trap": "Le « phone support » est une option de certains plans, pas le moyen de s'inscrire."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-013",
+      "part": 4,
+      "level": 900,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["finance", "transport"],
+      "talkType": "broadcast",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "In business news, shares of Lumen Rail, the freight operator, fell nearly eight percent this morning after the company cut its profit forecast for the second time this year." },
+            { "speaker": "W1", "text": "In a statement, chief executive Marcus Obi blamed a sharp drop in coal shipments, which still account for roughly a third of the company's revenue. He also acknowledged that a long dispute with the drivers' union had pushed labor costs above projections." },
+            { "speaker": "W1", "text": "Analysts, however, were quick to point out that the company's container business grew by eleven percent over the same period, suggesting the picture isn't entirely bleak." },
+            { "speaker": "W1", "text": "Lumen Rail is expected to unveil a revised strategy at its investor day on October second. Until then, several brokerages have downgraded the stock to hold. More business headlines after the break." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-013-q1",
+          "qtype": "main-idea",
+          "stem": "What is the report mainly about?",
+          "choices": ["A merger between two rail companies", "A company's weaker-than-expected financial outlook", "A strike by railway workers", "A rise in coal prices"],
+          "answer": 1,
+          "explanation": "« cut its profit forecast for the second time this year » et la chute du cours : le sujet est la révision à la baisse des perspectives financières.",
+          "trap": "Le « dispute with the drivers' union » est une cause parmi d'autres, pas une grève, et le charbon baisse en volume, pas en prix."
+        },
+        {
+          "id": "p4-prac-013-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say about the container business?",
+          "choices": ["It makes up a third of the company's revenue", "It has been affected by the union dispute", "It has expanded recently", "It will be sold in October"],
+          "answer": 2,
+          "explanation": "« the company's container business grew by eleven percent » : cette activité est en croissance.",
+          "trap": "Le « third of the company's revenue » concerne le charbon, pas les conteneurs."
+        },
+        {
+          "id": "p4-prac-013-q3",
+          "qtype": "next-action",
+          "stem": "What will Lumen Rail most likely do on October second?",
+          "choices": ["Announce a new business plan", "Resume coal shipments", "Sign an agreement with the union", "Release its quarterly results"],
+          "answer": 0,
+          "explanation": "« unveil a revised strategy at its investor day on October second » : la société présentera une stratégie révisée.",
+          "trap": "Rien n'indique qu'un accord avec le syndicat soit prévu à cette date."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-014",
+      "part": 4,
+      "level": 900,
+      "pool": "practice",
+      "accent": "UK",
+      "tags": ["hr", "events"],
+      "talkType": "talk",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Thank you, everyone. Before we cut the cake, a few words about our guest of honor." },
+            { "speaker": "M1", "text": "When Margaret Annesly joined Fairbrook Logistics twenty-eight years ago, we had one warehouse and six vans. She started in the dispatch office, and she'll tell you she only took the job because it was a short walk from her flat. That short walk turned into nearly three decades, during which she built the customer service department from scratch and trained most of the people in this room." },
+            { "speaker": "M1", "text": "Margaret, whoever takes over your desk on Monday has a tough act to follow. We'll miss your calm voice on the phone and your legendary Friday biscuits." },
+            { "speaker": "M1", "text": "Now, Margaret has promised to say a few words herself, so please give her a warm welcome." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-014-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the talk?",
+          "choices": ["To introduce a new department head", "To honor a retiring employee", "To celebrate a company anniversary", "To announce a move to a new warehouse"],
+          "answer": 1,
+          "explanation": "« whoever takes over your desk on Monday », « We'll miss your calm voice » : on fête le départ de Margaret après vingt-huit ans.",
+          "trap": "Les « twenty-eight years » et le « warehouse » concernent l'histoire de Margaret, pas un anniversaire de l'entreprise."
+        },
+        {
+          "id": "p4-prac-014-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say Margaret Annesly did at the company?",
+          "choices": ["She managed the fleet of vans", "She established a department", "She hired the speaker", "She organized Friday meetings"],
+          "answer": 1,
+          "explanation": "« she built the customer service department from scratch » : elle a créé le service client.",
+          "trap": "Elle a formé (« trained ») les collègues, pas embauché le speaker, et les « Friday biscuits » ne sont pas des réunions."
+        },
+        {
+          "id": "p4-prac-014-q3",
+          "qtype": "intent",
+          "stem": "What does the speaker imply when he says, \"a tough act to follow\"?",
+          "choices": ["Margaret has been difficult to work with", "Margaret's successor will struggle to match her performance", "Margaret should delay her departure", "Margaret will give a speech next"],
+          "answer": 1,
+          "explanation": "L'expression signifie que la personne qui vient après aura du mal à faire aussi bien : « whoever takes over your desk » hérite d'une lourde tâche.",
+          "trap": "« tough » ne décrit pas le caractère de Margaret, mais la difficulté pour celui ou celle qui lui succède."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-015",
+      "part": 4,
+      "level": 900,
+      "pool": "practice",
+      "accent": "US",
+      "tags": ["manufacturing"],
+      "talkType": "tour information",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Welcome to Ridgeway Ceramics. I'm Sam, the production supervisor, and I'll be walking you through the plant this morning." },
+            { "speaker": "M1", "text": "We'll start where the clay is mixed, then move on to the forming line and the kilns. The kilns run at about twelve hundred degrees, so stay behind the yellow line at all times, and keep your safety glasses on until we're back in this lobby." },
+            { "speaker": "M1", "text": "A lot of people ask why we still hand-finish every piece when a machine could do it faster. Hold that thought. You'll see the answer for yourselves at the quality station, and it's probably not what you expect." },
+            { "speaker": "M1", "text": "One more thing: photography is fine everywhere except the glazing room, where we're testing some new designs. Right, follow me, and mind the step." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-015-q1",
+          "qtype": "main-idea",
+          "stem": "Who most likely is the speaker?",
+          "choices": ["A factory supervisor", "A ceramics designer", "A safety inspector", "A museum guide"],
+          "answer": 0,
+          "explanation": "« I'm Sam, the production supervisor, and I'll be walking you through the plant » : il supervise la production de l'usine.",
+          "trap": "Il donne des consignes de sécurité et parle de « new designs », mais ce n'est ni un inspecteur ni un designer."
+        },
+        {
+          "id": "p4-prac-015-q2",
+          "qtype": "detail",
+          "stem": "What are listeners NOT allowed to do?",
+          "choices": ["Take photographs in one particular room", "Approach the kilns without a guide", "Remove their glasses in the lobby", "Touch the finished pieces"],
+          "answer": 0,
+          "explanation": "« photography is fine everywhere except the glazing room » : interdiction de photographier dans la salle d'émaillage.",
+          "trap": "Les lunettes doivent rester en place jusqu'au retour dans le « lobby » ; c'est là qu'on peut les enlever."
+        },
+        {
+          "id": "p4-prac-015-q3",
+          "qtype": "intent",
+          "stem": "Why does the speaker say, \"Hold that thought\"?",
+          "choices": ["To ask listeners to stop talking", "To postpone answering a question until later in the tour", "To warn listeners about a dangerous area", "To suggest that machines will replace workers"],
+          "answer": 1,
+          "explanation": "Il pose la question du finissage à la main puis dit « You'll see the answer for yourselves at the quality station » : il remet la réponse à plus tard.",
+          "trap": "« a machine could do it faster » est l'objection qu'il va réfuter, pas une annonce de remplacement."
+        }
+      ]
+    },
+    {
+      "id": "p4-prac-016",
+      "part": 4,
+      "level": 900,
+      "pool": "practice",
+      "accent": "AU",
+      "tags": ["health"],
+      "talkType": "podcast introduction",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Hello and welcome to Well at Work, the podcast about staying healthy in busy jobs. I'm Dr. Lena Ghorbani." },
+            { "speaker": "W1", "text": "If you've ever answered e-mails at eleven at night and then wondered why you couldn't sleep, this one's for you. We're looking at how evening screen time affects sleep, and what realistic steps you can take when switching off completely just isn't an option." },
+            { "speaker": "W1", "text": "My guest is sleep researcher Dr. Tomas Nawzad, whose latest study followed four hundred shift workers for eighteen months. Some of his findings surprised me." },
+            { "speaker": "W1", "text": "Before we get to that, a quick word about our listener survey. It takes three minutes, it closes on Sunday, and your answers will shape next season's topics. The link is in the show notes. Right, Tomas, lovely to have you here." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-prac-016-q1",
+          "qtype": "main-idea",
+          "stem": "What is the main topic of the episode?",
+          "choices": ["Managing e-mail more efficiently", "The effect of evening device use on sleep", "Health risks for shift workers", "Designing better work schedules"],
+          "answer": 1,
+          "explanation": "« how evening screen time affects sleep » : l'épisode porte sur les écrans le soir et le sommeil.",
+          "trap": "Les « e-mails » et les « shift workers » sont des exemples et un échantillon d'étude, pas le thème central."
+        },
+        {
+          "id": "p4-prac-016-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say about Dr. Nawzad?",
+          "choices": ["He works at the same hospital as the speaker", "He recently completed a long-term study", "He has appeared on the podcast before", "He switches off his devices completely"],
+          "answer": 1,
+          "explanation": "« whose latest study followed four hundred shift workers for eighteen months » : il vient de mener une étude de longue durée.",
+          "trap": "« switching off completely » décrit ce que les auditeurs ne peuvent pas faire, pas l'invité."
+        },
+        {
+          "id": "p4-prac-016-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker encourage listeners to do?",
+          "choices": ["Complete a short questionnaire", "Suggest topics by e-mail", "Attend a live recording on Sunday", "Download a study report"],
+          "answer": 0,
+          "explanation": "« our listener survey. It takes three minutes ... The link is in the show notes » : elle invite à répondre à un court sondage.",
+          "trap": "« Sunday » est la date de clôture du sondage, pas celle d'un événement."
+        }
+      ]
+    }
+  ]
+}

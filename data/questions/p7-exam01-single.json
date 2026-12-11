@@ -1,0 +1,559 @@
+{
+  "items": [
+    {
+      "id": "p7-ex01-001",
+      "part": 7,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["health", "retail"],
+      "passages": [
+        {
+          "type": "advertisement",
+          "heading": "Harbor Lane Fitness — Grand Opening Saturday, March 7",
+          "text": "Harbor Lane Fitness opens its doors on Saturday, March 7, at 215 Harbor Lane, right next to the Pierview Shopping Center. Members enjoy 24-hour access, two indoor pools, and more than forty group classes every week, from early-morning cycling to evening yoga.\n\nJoin before March 31 and pay no registration fee. Bring a friend on opening day, and you will both receive a free personal training session with one of our certified coaches.\n\nFree parking is available behind the building. For a complete class schedule, visit www.harborlanefitness.com or call 555-0142."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-001-q1",
+          "qtype": "detail",
+          "stem": "What is indicated about Harbor Lane Fitness?",
+          "choices": [
+            "It is open around the clock.",
+            "It is located inside a shopping center.",
+            "It charges members for parking.",
+            "It offers classes only in the evening."
+          ],
+          "answer": 0,
+          "explanation": "« 24-hour access » signifie que la salle est accessible à toute heure, ce que reformule « open around the clock ».",
+          "trap": "Le centre est « next to » (à côté de) Pierview Shopping Center, pas à l'intérieur ; le parking est gratuit et les cours vont du matin au soir."
+        },
+        {
+          "id": "p7-ex01-001-q2",
+          "qtype": "detail",
+          "stem": "How can customers avoid paying a registration fee?",
+          "choices": [
+            "By bringing a friend on opening day",
+            "By signing up before the end of March",
+            "By booking a personal training session",
+            "By registering on the Web site"
+          ],
+          "answer": 1,
+          "explanation": "« Join before March 31 and pay no registration fee » : il faut s'inscrire avant la fin du mois de mars.",
+          "trap": "Amener un ami le jour de l'ouverture donne une séance de coaching gratuite, pas l'exonération des frais d'inscription."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-002",
+      "part": 7,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["office", "marketing"],
+      "passages": [
+        {
+          "type": "text message chain",
+          "text": "Dana Whitlock (9:05) Hi Ravi, are you still at the print shop?\nRavi Menon (9:06) Yes, just picking up the brochures now. Why?\nDana Whitlock (9:07) The client moved the presentation up to 10:30. Could you bring the brochures straight to the conference room instead of the office?\nRavi Menon (9:08) No problem. I'm about fifteen minutes away.\nDana Whitlock (9:09) Great. Also, they printed 200 copies, right? We'll need at least 150 for the attendees.\nRavi Menon (9:10) Let me check the boxes. Hold on.\nRavi Menon (9:13) Only 120. The shop says the rest will be ready at noon.\nDana Whitlock (9:14) That won't do. Ask them if they can finish 30 more in the next hour, and tell them we'll pay the rush fee.\nRavi Menon (9:15) On it."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-002-q1",
+          "qtype": "intent",
+          "stem": "At 9:14, what does Ms. Whitlock most likely mean when she writes, \"That won't do\"?",
+          "choices": [
+            "She does not need any more brochures.",
+            "The number of copies is not sufficient.",
+            "The shop's prices are too high.",
+            "Mr. Menon should not go to the conference room."
+          ],
+          "answer": 1,
+          "explanation": "Elle vient d'apprendre que seules 120 brochures sont prêtes alors qu'il en faut au moins 150 : « That won't do » exprime que cela ne suffit pas.",
+          "trap": "Elle propose de payer un supplément d'urgence, donc le prix n'est pas le problème ; elle demande au contraire plus de copies."
+        },
+        {
+          "id": "p7-ex01-002-q2",
+          "qtype": "detail",
+          "stem": "What does Ms. Whitlock ask Mr. Menon to do?",
+          "choices": [
+            "Deliver the brochures to a different location",
+            "Pay for the brochures in cash",
+            "Pick up 200 extra copies",
+            "Return to the office before 10:30"
+          ],
+          "answer": 0,
+          "explanation": "À 9:07, elle lui demande d'apporter les brochures « straight to the conference room instead of the office », c'est-à-dire à un autre endroit que prévu.",
+          "trap": "Le chiffre 200 correspond au nombre total commandé, pas à des copies supplémentaires, et elle lui dit justement de ne pas passer par le bureau."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-003",
+      "part": 7,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["real-estate"],
+      "passages": [
+        {
+          "type": "notice",
+          "heading": "NOTICE TO ALL TENANTS — Ridgefield Tower",
+          "text": "Beginning Monday, June 15, the main lobby elevators will be modernized one at a time. Work on Elevator A is scheduled from June 15 to June 26, followed by Elevator B from June 29 to July 10. During each phase, the remaining elevator will operate normally, and the freight elevator at the rear entrance will be open to all tenants between 7:00 A.M. and 7:00 P.M.\n\nPlease allow extra time when arriving for appointments, and inform your visitors and delivery services of the change. Deliveries of large items should be scheduled for weekends whenever possible.\n\nWe apologize for any inconvenience. Questions may be directed to the building manager, Teodora Vasquez, at extension 300."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-003-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the notice?",
+          "choices": [
+            "To announce a change in building hours",
+            "To inform tenants about upcoming work",
+            "To introduce a new building manager",
+            "To request feedback on a service"
+          ],
+          "answer": 1,
+          "explanation": "L'avis annonce la modernisation des ascenseurs (« will be modernized one at a time ») et ses conséquences pour les occupants.",
+          "trap": "Les horaires 7:00 A.M.–7:00 P.M. concernent l'accès au monte-charge, pas un changement des horaires de l'immeuble ; Teodora Vasquez est simplement la personne à contacter."
+        },
+        {
+          "id": "p7-ex01-003-q2",
+          "qtype": "detail",
+          "stem": "According to the notice, what are tenants asked to do?",
+          "choices": [
+            "Use the rear entrance after 7:00 P.M.",
+            "Arrange large deliveries on weekends",
+            "Contact Ms. Vasquez before receiving visitors",
+            "Avoid the freight elevator during the week"
+          ],
+          "answer": 1,
+          "explanation": "« Deliveries of large items should be scheduled for weekends whenever possible » : les grosses livraisons doivent être planifiées le week-end.",
+          "trap": "Le monte-charge est au contraire ouvert à tous en semaine de 7h à 19h, et on demande d'informer les visiteurs, pas de contacter la gérante avant leur venue."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-004",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["technology", "office"],
+      "passages": [
+        {
+          "type": "e-mail",
+          "heading": "To: All Sales Associates\nFrom: Priya Raghunathan, Regional Sales Director\nDate: October 2\nSubject: New quoting software",
+          "text": "Dear team,\n\nAs announced at last month's meeting, we will replace our current quoting tool with QuoteFlow on Monday, October 20. The new system connects directly to our inventory database, so prices and stock levels will update automatically instead of being entered by hand. — [1] —.\n\nTo prepare, each of you must complete the two online training modules by October 15. — [2] —. They take about ninety minutes in total, and your progress is saved if you need to stop partway through. Associates who finish both modules by the deadline will receive early access to the system on October 17.\n\nPlease note that any quotes still open in the old tool on October 19 will not be transferred. — [3] —. Close them before the launch or re-create them in QuoteFlow afterward.\n\nIf you have questions, contact our implementation lead, Marco Belotti, at extension 4471. — [4] —.\n\nBest regards,\nPriya Raghunathan"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-004-q1",
+          "qtype": "sentence-insertion",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This should significantly reduce the pricing errors we saw last quarter.\"",
+          "choices": ["[1]", "[2]", "[3]", "[4]"],
+          "answer": 0,
+          "explanation": "« This » renvoie à la mise à jour automatique des prix et des stocks décrite juste avant [1] ; la réduction des erreurs de prix en est la conséquence logique.",
+          "trap": "En [2] ou [3], « This » renverrait aux modules de formation ou aux devis non transférés, ce qui n'a aucun lien avec des erreurs de prix."
+        },
+        {
+          "id": "p7-ex01-004-q2",
+          "qtype": "detail",
+          "stem": "What is true about the training modules?",
+          "choices": [
+            "They must be completed in a single session.",
+            "They are taught by Mr. Belotti.",
+            "They can be finished in under two hours.",
+            "They become available on October 17."
+          ],
+          "answer": 2,
+          "explanation": "« They take about ninety minutes in total » : environ 1h30, donc moins de deux heures.",
+          "trap": "Le texte précise que la progression est sauvegardée si on s'arrête, donc pas besoin de tout faire d'une traite ; le 17 octobre correspond à l'accès anticipé au système, pas aux modules."
+        },
+        {
+          "id": "p7-ex01-004-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about quotes created in the old tool?",
+          "choices": [
+            "They will be moved to QuoteFlow automatically.",
+            "They will have to be entered again if left open.",
+            "They contained many errors last quarter.",
+            "They are stored in the inventory database."
+          ],
+          "answer": 1,
+          "explanation": "Les devis encore ouverts le 19 octobre « will not be transferred » et devront être « re-created in QuoteFlow », donc ressaisis.",
+          "trap": "« Automatically » apparaît dans le texte mais à propos des prix et des stocks, pas du transfert des devis."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-005",
+      "part": 7,
+      "level": 600,
+      "pool": "exam-01",
+      "tags": ["retail", "community"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Local Bakery Expands to Second Location",
+          "text": "MILLBROOK (May 3)—Golden Crust Bakery, a fixture on Elm Street for twelve years, will open a second shop in the Northgate district this August. Owner Lucinda Ferreira said the decision came after months of requests from customers who commute from the north side of town.\n\nThe new location, at 48 Northgate Avenue, will be nearly twice the size of the original and will include a small seating area and a dedicated counter for custom cake orders. Ms. Ferreira plans to hire eight additional employees, including two pastry chefs.\n\n\"Our Elm Street shop is simply too small to keep up with demand,\" she said. \"On weekends, the line often stretches out the door.\"\n\nThe original bakery will remain open with its regular hours. Both locations will offer the same core menu, though the Northgate shop will also serve breakfast sandwiches."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-005-q1",
+          "qtype": "main-idea",
+          "stem": "What is the article mainly about?",
+          "choices": [
+            "The retirement of a bakery owner",
+            "A business's plan to grow",
+            "A change in a bakery's opening hours",
+            "A new bus route for commuters"
+          ],
+          "answer": 1,
+          "explanation": "L'article porte sur l'ouverture d'une deuxième boutique et l'embauche de personnel, c'est-à-dire l'expansion de l'entreprise.",
+          "trap": "Les horaires de la boutique d'origine restent inchangés (« regular hours »), et les « commuters » ne sont mentionnés que comme clients."
+        },
+        {
+          "id": "p7-ex01-005-q2",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word \"fixture\" in paragraph 1, line 1, is closest in meaning to",
+          "choices": [
+            "a decoration",
+            "a longtime business",
+            "a piece of equipment",
+            "a scheduled event"
+          ],
+          "answer": 1,
+          "explanation": "« A fixture on Elm Street for twelve years » désigne un commerce installé depuis longtemps, devenu une institution du quartier.",
+          "trap": "« Fixture » peut aussi désigner un élément fixe d'une installation (robinet, luminaire) ou une rencontre sportive, mais ces sens ne conviennent pas ici."
+        },
+        {
+          "id": "p7-ex01-005-q3",
+          "qtype": "detail",
+          "stem": "What is indicated about the Northgate location?",
+          "choices": [
+            "It will replace the Elm Street shop.",
+            "It will have more space than the original.",
+            "It will open in May.",
+            "It will sell only breakfast items."
+          ],
+          "answer": 1,
+          "explanation": "« Nearly twice the size of the original » : la nouvelle boutique sera presque deux fois plus grande.",
+          "trap": "Mai est la date de l'article, pas de l'ouverture (août) ; les sandwichs du petit-déjeuner s'ajoutent au menu commun, ils ne le remplacent pas."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-006",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["office"],
+      "passages": [
+        {
+          "type": "memo",
+          "heading": "MEMO\nTo: All Department Heads\nFrom: Hideo Kuramoto, Facilities Manager\nDate: February 9\nRe: Revised procedures for conference room reservations",
+          "text": "Over the past several months, the number of double bookings and unused reservations for our conference rooms has risen sharply. Effective March 1, the following procedures will apply to all five rooms on the third and fourth floors.\n\nReservations must be made through the online calendar at least two hours in advance; the paper sign-up sheets outside each room will be removed. Any reservation that is not claimed within fifteen minutes of its start time will be released automatically so that other teams can use the space. Recurring bookings are limited to one hour per day and must be renewed every quarter.\n\nRooms 3A and 4B are now equipped with videoconferencing units. Staff who wish to use them should request a short orientation from the IT help desk. Please note that food is no longer permitted in these two rooms because of the new equipment.\n\nDepartment heads are responsible for sharing these procedures with their teams. I will attend the managers' meeting on February 20 to answer any questions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-006-q1",
+          "qtype": "main-idea",
+          "stem": "Why was the memo written?",
+          "choices": [
+            "To announce new rules for booking meeting spaces",
+            "To report the results of a facilities survey",
+            "To request funding for videoconferencing equipment",
+            "To reschedule a managers' meeting"
+          ],
+          "answer": 0,
+          "explanation": "Le mémo détaille les « revised procedures for conference room reservations » qui entrent en vigueur le 1er mars.",
+          "trap": "Le matériel de visioconférence est déjà installé (« are now equipped »), et la réunion du 20 février est seulement l'occasion de répondre aux questions."
+        },
+        {
+          "id": "p7-ex01-006-q2",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT mentioned as a new procedure?",
+          "choices": [
+            "Reserving rooms through an online system",
+            "Releasing unclaimed rooms after a set time",
+            "Limiting the length of recurring bookings",
+            "Charging departments for unused reservations"
+          ],
+          "answer": 3,
+          "explanation": "Le mémo parle de réservation en ligne, de libération après quinze minutes et de limitation des réservations récurrentes, mais jamais d'une facturation aux services.",
+          "trap": "« Unused reservations » apparaît dans le premier paragraphe comme problème constaté, pas comme motif de facturation."
+        },
+        {
+          "id": "p7-ex01-006-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about Rooms 3A and 4B?",
+          "choices": [
+            "They are the largest rooms in the building.",
+            "They may be reserved only by IT staff.",
+            "They were recently fitted with new technology.",
+            "They are mainly used for lunch meetings."
+          ],
+          "answer": 2,
+          "explanation": "« Are now equipped with videoconferencing units » et « the new equipment » indiquent une installation récente.",
+          "trap": "Le service informatique propose une formation, mais rien ne dit que les salles lui sont réservées ; la nourriture y est désormais interdite, donc pas de déjeuners."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-007",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["retail"],
+      "passages": [
+        {
+          "type": "web page",
+          "heading": "www.trailmark-outfitters.com/returns\nTrailmark Outfitters — Returns and Exchanges",
+          "text": "We want you to be completely satisfied with your gear. Items purchased on our Web site may be returned within 60 days of delivery for a full refund to the original payment method, provided they are unworn and still carry their tags. Footwear must also be returned in its original box.\n\nTo start a return, sign in to your account, select the order, and print the prepaid shipping label. A flat fee of $6.95 will be deducted from your refund unless you are a Summit Rewards member, in which case return shipping is free. Refunds are issued within five business days of our warehouse receiving the package.\n\nExchanges for a different size or color can be requested in the same way and ship free of charge for all customers. Because our inventory changes quickly, we recommend placing a new order if the item you want is low in stock rather than waiting for the exchange to be processed.\n\nItems bought in one of our retail stores must be returned to a store; they cannot be mailed to the warehouse. Final-sale items, personalized products, and opened safety equipment are not eligible for return or exchange."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-007-q1",
+          "qtype": "detail",
+          "stem": "What is required for an online purchase to be refunded?",
+          "choices": [
+            "It must be returned within 30 days.",
+            "It must be in unused condition.",
+            "It must have been bought at a retail store.",
+            "It must be shipped in its original box."
+          ],
+          "answer": 1,
+          "explanation": "Les articles doivent être « unworn and still carry their tags », c'est-à-dire jamais portés, donc en état neuf.",
+          "trap": "La boîte d'origine n'est exigée que pour les chaussures (« Footwear must also... »), et le délai est de 60 jours, pas 30."
+        },
+        {
+          "id": "p7-ex01-007-q2",
+          "qtype": "detail",
+          "stem": "Who can return an item without paying a shipping fee?",
+          "choices": [
+            "Customers who request a refund of $6.95",
+            "Customers who belong to a loyalty program",
+            "Customers who paid with a credit card",
+            "Customers who return items within five business days"
+          ],
+          "answer": 1,
+          "explanation": "Les frais de 6,95 $ sont retenus « unless you are a Summit Rewards member » : les membres du programme de fidélité ne les paient pas.",
+          "trap": "Les « five business days » correspondent au délai de remboursement après réception, pas à une condition pour la gratuité."
+        },
+        {
+          "id": "p7-ex01-007-q3",
+          "qtype": "inference",
+          "stem": "Why does the Web page recommend placing a new order in some cases?",
+          "choices": [
+            "Because exchanges take longer than refunds",
+            "Because the desired item might sell out",
+            "Because exchange shipping is not free",
+            "Because the warehouse is closed on weekends"
+          ],
+          "answer": 1,
+          "explanation": "« Because our inventory changes quickly... if the item you want is low in stock » : l'article risque de ne plus être disponible avant le traitement de l'échange.",
+          "trap": "Le texte dit au contraire que les échanges sont expédiés gratuitement pour tous ; rien n'est dit sur les horaires de l'entrepôt."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-008",
+      "part": 7,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["events", "community"],
+      "passages": [
+        {
+          "type": "letter",
+          "heading": "Orrington Chamber Music Society\n18 Fenwick Street\nOrrington, VT 05401\n\nMarch 14\n\nDr. Anneliese Brandt\n92 Hollow Oak Drive\nOrrington, VT 05402",
+          "text": "Dear Dr. Brandt,\n\nOn behalf of the board, I would like to thank you for your generous support during our thirtieth-anniversary season. — [1] —. Contributions from patrons like you accounted for nearly half of our operating budget, enabling us to present nine concerts and to extend our school outreach program to four additional districts.\n\nAs you may have heard, the Wexley Auditorium will be closed for renovation from September through next May. — [2] —. Our concerts will therefore take place at St. Ambrose Hall, a smaller venue roughly a mile east of our usual home. Although the hall seats only 240, its acoustics are widely regarded as among the finest in the region, and we are confident that our audiences will find the setting rewarding.\n\nBecause of the reduced capacity, we are inviting our most loyal supporters to renew their subscriptions before tickets are offered to the general public on June 1. — [3] —. Enclosed you will find a renewal form along with a preliminary program for the coming season.\n\n— [4] —. We look forward to welcoming you back this fall.\n\nWith gratitude,\n\nFerdinand Oyelaran\nExecutive Director"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-008-q1",
+          "qtype": "sentence-insertion",
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This early window closes on May 15.\"",
+          "choices": ["[1]", "[2]", "[3]", "[4]"],
+          "answer": 2,
+          "explanation": "« This early window » désigne la période de renouvellement réservée aux fidèles, avant la vente au public le 1er juin, décrite juste avant [3].",
+          "trap": "En [2], la phrase suivrait l'annonce de la fermeture de l'auditorium, et « window » serait compris à tort comme une période de travaux."
+        },
+        {
+          "id": "p7-ex01-008-q2",
+          "qtype": "vocabulary-in-context",
+          "stem": "The word \"rewarding\" in paragraph 2, line 4, is closest in meaning to",
+          "choices": [
+            "profitable",
+            "satisfying",
+            "expensive",
+            "temporary"
+          ],
+          "answer": 1,
+          "explanation": "Le public trouvera le cadre « rewarding » grâce à l'excellente acoustique : l'expérience sera gratifiante, satisfaisante.",
+          "trap": "« Reward » évoque une récompense, souvent financière, mais ici il s'agit du plaisir du public, pas d'un profit."
+        },
+        {
+          "id": "p7-ex01-008-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about Dr. Brandt?",
+          "choices": [
+            "She recently joined the society's board.",
+            "She has performed at St. Ambrose Hall.",
+            "She has supported the society in the past.",
+            "She teaches in a local school district."
+          ],
+          "answer": 2,
+          "explanation": "Elle est remerciée pour son soutien, comptée parmi les « patrons » et invitée à renouveler son abonnement : c'est une donatrice fidèle.",
+          "trap": "La lettre est écrite « on behalf of the board » par le directeur, ce qui ne fait pas d'elle un membre du conseil ; les districts scolaires concernent le programme éducatif."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-009",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["finance", "office"],
+      "passages": [
+        {
+          "type": "invoice",
+          "heading": "BRIGHTWATER OFFICE SOLUTIONS\n740 Industrial Parkway, Dayton, OH 45402\nINVOICE #BW-20417\nBill to: Kessler & Nkemelu Law Offices, 15 Court Street, Suite 300, Dayton, OH 45402\nInvoice date: April 3 | Payment due: May 3",
+          "text": "Item 1 — Ergonomic task chair, model Lumen 2 (gray) — Qty 6 — $245.00 each — $1,470.00\nItem 2 — Height-adjustable desk, 60 in. (oak finish) — Qty 4 — $410.00 each — $1,640.00\nItem 3 — Delivery and assembly, single visit — Qty 1 — $180.00\nItem 4 — Removal of old furniture — Qty 1 — $95.00\n\nSubtotal: $3,385.00\nLess 10% volume discount (orders over $3,000): -$338.50\nSales tax (7.5% on furniture only): $233.25\nTOTAL DUE: $3,279.75\n\nNotes: Items 1, 3, and 4 are scheduled for delivery on April 10. Item 2 is currently back-ordered; the desks are expected to ship on April 18, and their assembly will be scheduled at that time. Item 3 covers assembly of all pieces in a single visit; a charge of $60 applies to each additional visit. Payments received after the due date are subject to a 2% late fee. Please reference the invoice number on all correspondence. Questions: accounts@brightwateros.com"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-009-q1",
+          "qtype": "detail",
+          "stem": "What is true about the desks?",
+          "choices": [
+            "They were delivered on April 3.",
+            "They are not yet available.",
+            "They cost less than the chairs in total.",
+            "They do not require assembly."
+          ],
+          "answer": 1,
+          "explanation": "« Item 2 is currently back-ordered » : les bureaux sont en rupture de stock et ne seront expédiés que le 18 avril.",
+          "trap": "Le 3 avril est la date de la facture, pas d'une livraison ; le total des bureaux (1 640 $) dépasse celui des chaises (1 470 $)."
+        },
+        {
+          "id": "p7-ex01-009-q2",
+          "qtype": "detail",
+          "stem": "Why was a discount applied to the order?",
+          "choices": [
+            "The customer paid in advance.",
+            "The order exceeded a certain amount.",
+            "Some items were out of stock.",
+            "The customer is a repeat client."
+          ],
+          "answer": 1,
+          "explanation": "La remise de 10 % est un « volume discount (orders over $3,000) » : elle s'applique parce que le sous-total dépasse 3 000 $.",
+          "trap": "La rupture de stock des bureaux est mentionnée dans les notes mais n'a aucun lien avec la remise."
+        },
+        {
+          "id": "p7-ex01-009-q3",
+          "qtype": "inference",
+          "stem": "What is suggested about Kessler & Nkemelu Law Offices?",
+          "choices": [
+            "They will probably pay more than the total shown.",
+            "They ordered furniture for an upper floor.",
+            "They have purchased from Brightwater before.",
+            "They requested express shipping."
+          ],
+          "answer": 0,
+          "explanation": "Les chaises arrivent le 10 avril et les bureaux après le 18 ; l'assemblage se fera donc en deux visites, et chaque visite supplémentaire coûte 60 $.",
+          "trap": "« Suite 300 » dans l'adresse ne prouve pas un étage élevé et n'est pas lié à un surcoût ; rien n'indique de livraison express ni de commande antérieure."
+        },
+        {
+          "id": "p7-ex01-009-q4",
+          "qtype": "detail",
+          "stem": "What will happen if payment is received after May 3?",
+          "choices": [
+            "The discount will be canceled.",
+            "A penalty will be added.",
+            "The order will be returned.",
+            "Delivery will be delayed."
+          ],
+          "answer": 1,
+          "explanation": "« Payments received after the due date are subject to a 2% late fee » : un retard entraîne une pénalité de 2 %.",
+          "trap": "La remise de volume n'est pas conditionnée à la date de paiement ; la livraison est déjà planifiée avant l'échéance."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-010",
+      "part": 7,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["hr", "transport"],
+      "passages": [
+        {
+          "type": "job posting",
+          "heading": "Senior Logistics Analyst — Varenne Freight Group\nLocation: Savannah, GA (hybrid) | Posted: January 12 | Closing date: February 6",
+          "text": "Varenne Freight Group, a third-party logistics provider serving manufacturers across the southeastern United States, is seeking a Senior Logistics Analyst to join its network optimization team. The successful candidate will design routing models, evaluate carrier performance, and translate complex data into recommendations that our account managers can act on.\n\nResponsibilities include maintaining the monthly carrier scorecard, leading quarterly cost reviews with clients, and mentoring two junior analysts. The role reports to the Director of Network Planning and requires travel to client sites approximately one week per month.\n\nRequirements:\n• Bachelor's degree in supply chain management, industrial engineering, or a related field\n• At least five years of experience in freight or distribution analytics\n• Advanced proficiency in spreadsheet modeling and at least one data visualization tool\n• Demonstrated ability to present findings to non-technical audiences\n\nPreferred: experience with transportation management software and a professional certification in logistics.\n\nWe offer a competitive salary, performance-based bonuses, and the option to work remotely up to three days per week. Candidates should submit a résumé and a one-page summary of a project in which their analysis led to a measurable cost reduction. Applications that do not include this summary will not be considered. Interviews will be conducted during the last two weeks of February."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-010-q1",
+          "qtype": "inference",
+          "stem": "What is suggested about Varenne Freight Group?",
+          "choices": [
+            "It operates its own fleet of trucks.",
+            "It handles logistics on behalf of other companies.",
+            "It is headquartered in a manufacturing plant.",
+            "It recently expanded overseas."
+          ],
+          "answer": 1,
+          "explanation": "« A third-party logistics provider serving manufacturers » : l'entreprise gère la logistique pour le compte de fabricants clients.",
+          "trap": "« Carrier performance » laisse penser à des camions, mais l'entreprise évalue des transporteurs externes ; « manufacturers » désigne ses clients, pas son siège."
+        },
+        {
+          "id": "p7-ex01-010-q2",
+          "qtype": "not-mentioned",
+          "stem": "What is NOT a stated requirement for the position?",
+          "choices": [
+            "A university degree in a relevant field",
+            "Several years of experience in the industry",
+            "A professional certification",
+            "The ability to communicate with nonspecialists"
+          ],
+          "answer": 2,
+          "explanation": "La certification figure sous « Preferred », c'est-à-dire souhaitée mais non exigée ; les trois autres éléments sont dans la liste « Requirements ».",
+          "trap": "Le mot « certification » apparaît bien dans l'annonce, mais pas dans la liste des exigences obligatoires."
+        },
+        {
+          "id": "p7-ex01-010-q3",
+          "qtype": "detail",
+          "stem": "What must applicants include with their résumé?",
+          "choices": [
+            "A list of professional references",
+            "A description of a past achievement",
+            "A copy of their degree",
+            "A sample routing model"
+          ],
+          "answer": 1,
+          "explanation": "Il faut joindre « a one-page summary of a project in which their analysis led to a measurable cost reduction », donc le récit d'une réussite passée.",
+          "trap": "Les « routing models » font partie des missions du poste, pas des documents à fournir."
+        },
+        {
+          "id": "p7-ex01-010-q4",
+          "qtype": "detail",
+          "stem": "What is indicated about the position?",
+          "choices": [
+            "It can be performed entirely from home.",
+            "It includes guiding less experienced colleagues.",
+            "It is based in the company's manufacturing plant.",
+            "It involves interviews in January."
+          ],
+          "answer": 1,
+          "explanation": "« Mentoring two junior analysts » : le titulaire encadrera deux analystes débutants.",
+          "trap": "Le télétravail est limité à trois jours par semaine et un déplacement mensuel est exigé ; janvier est la date de publication, les entretiens ont lieu fin février."
+        }
+      ]
+    }
+  ]
+}

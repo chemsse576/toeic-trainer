@@ -1,0 +1,688 @@
+{
+  "items": [
+    {
+      "id": "p6-prac-001",
+      "part": 6,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["retail"],
+      "passages": [
+        {
+          "type": "e-mail",
+          "heading": "To: Dana Whitcomb\nFrom: Greenway Home Store\nSubject: Your order #44821",
+          "text": "Dear Ms. Whitcomb,\n\nThank you for your order. Your new bookshelf [1] shipped yesterday, April 3, and it should arrive within five business days. [2]\n\nIf you are not home when the driver arrives, he or she will leave a card with a phone number. Please call this number [3] 48 hours to arrange a new delivery time.\n\nWe hope you [4] your purchase. If you have any questions, simply reply to this e-mail or call us at 555-0142.\n\nSincerely,\n\nGreenway Home Store Customer Team"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-001-q1",
+          "tags": ["passive"],
+          "stem": "Blank [1]",
+          "choices": ["were", "was", "will be", "has"],
+          "answer": 1,
+          "explanation": "« Yesterday, April 3 » indique un passé révolu et « bookshelf » est singulier : il faut « was » pour former le passif « was shipped ».",
+          "trap": "« will be » est tentant à cause de « should arrive », mais l'expédition a déjà eu lieu (« yesterday »)."
+        },
+        {
+          "id": "p6-prac-001-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [2]",
+          "choices": [
+            "The store will close early on Monday for inventory.",
+            "Bookshelves are on sale this week only.",
+            "You can track the package on our website using your order number.",
+            "Please bring your receipt to the store for a full refund."
+          ],
+          "answer": 2,
+          "explanation": "La phrase précédente parle de l'expédition et du délai de livraison ; proposer le suivi du colis prolonge logiquement cette idée.",
+          "trap": "Les autres phrases parlent du magasin, d'une promotion ou d'un remboursement, sujets absents de cet e-mail de confirmation de livraison."
+        },
+        {
+          "id": "p6-prac-001-q3",
+          "tags": ["prepositions"],
+          "stem": "Blank [3]",
+          "choices": ["within", "until", "since", "during"],
+          "answer": 0,
+          "explanation": "« within 48 hours » signifie « dans un délai de 48 heures » : c'est la préposition qui exprime une limite de temps pour agir.",
+          "trap": "« during » s'emploie avec une période nommée (during the week), pas avec une durée chiffrée."
+        },
+        {
+          "id": "p6-prac-001-q4",
+          "tags": ["vocabulary"],
+          "stem": "Blank [4]",
+          "choices": ["return", "spend", "finish", "enjoy"],
+          "answer": 3,
+          "explanation": "Un vendeur souhaite que le client profite de son achat : « We hope you enjoy your purchase » est la formule attendue.",
+          "trap": "« return » (renvoyer) appartient au vocabulaire des commandes mais contredit le ton positif de la phrase."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-002",
+      "part": 6,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["office"],
+      "passages": [
+        {
+          "type": "memo",
+          "heading": "To: All Staff\nFrom: Peter Annesly, Office Manager\nDate: June 12\nSubject: New printer",
+          "text": "A new color printer has been installed in the second-floor copy room. It replaces the old machine, [1] often jammed and printed very slowly.\n\nTo use the new printer, you must enter your four-digit employee code on the touch screen. [2] If you have forgotten your code, please contact the IT help desk at extension 230.\n\nPlease print only what you need. Color printing is [3] expensive than black-and-white printing, so select the black-and-white setting for drafts and internal documents.\n\nThank you for your [4]."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-002-q1",
+          "tags": ["relative-clauses"],
+          "stem": "Blank [1]",
+          "choices": ["who", "what", "which", "where"],
+          "answer": 2,
+          "explanation": "L'antécédent « the old machine » est une chose et le pronom est sujet de « jammed » : il faut « which ».",
+          "trap": "« who » ne s'emploie que pour des personnes, et « what » ne peut pas suivre directement un antécédent."
+        },
+        {
+          "id": "p6-prac-002-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [2]",
+          "choices": [
+            "This is the same code you use to open the front door.",
+            "The old machine will be sold to a recycling company.",
+            "Our office hours will change at the beginning of July.",
+            "Paper can be ordered from the supply room on the first floor."
+          ],
+          "answer": 0,
+          "explanation": "La phrase précédente introduit le code à quatre chiffres et la suivante parle du code oublié : la phrase insérée doit donc préciser ce code.",
+          "trap": "La phrase sur l'ancienne machine reprend un mot du texte, mais elle couperait le fil logique entre le code et le service informatique."
+        },
+        {
+          "id": "p6-prac-002-q3",
+          "tags": ["comparatives"],
+          "stem": "Blank [3]",
+          "choices": ["most", "more", "much", "many"],
+          "answer": 1,
+          "explanation": "Le « than » qui suit impose un comparatif : « more expensive than ».",
+          "trap": "« most » forme un superlatif et ne peut pas être suivi de « than »."
+        },
+        {
+          "id": "p6-prac-002-q4",
+          "tags": ["word-form"],
+          "stem": "Blank [4]",
+          "choices": ["cooperate", "cooperative", "cooperatively", "cooperation"],
+          "answer": 3,
+          "explanation": "Après l'adjectif possessif « your », il faut un nom : « cooperation ».",
+          "trap": "« cooperative » est un adjectif ; il manquerait un nom après lui."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-003",
+      "part": 6,
+      "level": 400,
+      "pool": "practice",
+      "tags": ["community"],
+      "passages": [
+        {
+          "type": "notice",
+          "heading": "Notice to Residents of Maple Court Apartments",
+          "text": "The parking lot will be repaved on Saturday, August 9, from 7:00 A.M. to 6:00 P.M. [1] this time, no cars may be parked in the lot.\n\nPlease move your car to the street or to the public garage on Elm Street before 7:00 A.M. [2] Cars that remain in the lot will be towed at the owner's expense.\n\nThe work should be finished by Saturday evening. If rain [3] expected, the work will be moved to Sunday, August 10, and a sign will be posted at the front entrance.\n\nWe [4] for the inconvenience and thank you for your patience.\n\nBuilding Management"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-003-q1",
+          "tags": ["prepositions"],
+          "stem": "Blank [1]",
+          "choices": ["While", "During", "Since", "Among"],
+          "answer": 1,
+          "explanation": "« this time » est un groupe nominal : il faut la préposition « During » (pendant).",
+          "trap": "« While » a le même sens mais c'est une conjonction, qui doit être suivie d'une proposition avec un verbe."
+        },
+        {
+          "id": "p6-prac-003-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [2]",
+          "choices": [
+            "The lot has forty spaces for residents and ten for visitors.",
+            "New mailboxes will be installed in the lobby in September.",
+            "Please keep all pets on a leash in the courtyard.",
+            "Residents may use the garage free of charge on that day."
+          ],
+          "answer": 3,
+          "explanation": "La phrase précédente propose le parking public d'Elm Street ; préciser qu'il est gratuit ce jour-là complète naturellement ce conseil.",
+          "trap": "La phrase sur le nombre de places parle du parking, mais elle n'a aucun lien avec le déplacement des voitures demandé juste avant."
+        },
+        {
+          "id": "p6-prac-003-q3",
+          "tags": ["verb-tense"],
+          "stem": "Blank [3]",
+          "choices": ["is", "was", "will be", "has"],
+          "answer": 0,
+          "explanation": "Dans une condition en « if » dont le résultat est au futur (« will be moved »), le verbe de la condition se met au présent : « If rain is expected ».",
+          "trap": "« will be » est tentant à cause du futur dans la suite, mais on n'emploie pas « will » dans la proposition en « if »."
+        },
+        {
+          "id": "p6-prac-003-q4",
+          "tags": ["vocabulary"],
+          "stem": "Blank [4]",
+          "choices": ["agree", "allow", "apologize", "announce"],
+          "answer": 2,
+          "explanation": "« apologize for the inconvenience » est la formule classique pour s'excuser d'un désagrément.",
+          "trap": "« announce » correspond au ton d'un avis, mais on n'annonce pas « for » quelque chose."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-004",
+      "part": 6,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["finance"],
+      "passages": [
+        {
+          "type": "letter",
+          "heading": "Harbor Point Credit Union\n410 Shoreline Avenue\nPortsmouth, NH 03801\n\nMarch 2\n\nMr. Felix Benavidez\n27 Orchard Lane\nDover, NH 03820",
+          "text": "Dear Mr. Benavidez,\n\nThank you for being a Harbor Point member for more than ten years. We are writing to inform you of a change to your savings account.\n\n[1] April 1, the monthly maintenance fee on standard savings accounts will increase from $3 to $5. However, members [2] keep a minimum balance of $500 will not be charged this fee. Your account currently qualifies for this exemption.\n\n[3] We encourage you to review these options on our website or to speak with a representative at any branch.\n\nIf you have questions, our member services team is [4] at 555-0199, Monday through Friday, from 8:00 A.M. to 6:00 P.M.\n\nSincerely,\n\nRosa Ghorbani\nMember Services Director"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-004-q1",
+          "tags": ["prepositions"],
+          "stem": "Blank [1]",
+          "choices": ["Until", "Since", "Through", "As of"],
+          "answer": 3,
+          "explanation": "« As of April 1 » signifie « à partir du 1er avril » et introduit la date d'entrée en vigueur d'un changement futur.",
+          "trap": "« Since » exprime aussi un point de départ, mais il s'emploie avec un passé ou un present perfect, pas avec « will increase »."
+        },
+        {
+          "id": "p6-prac-004-q2",
+          "tags": ["relative-clauses"],
+          "stem": "Blank [2]",
+          "choices": ["who", "which", "whose", "whom"],
+          "answer": 0,
+          "explanation": "L'antécédent « members » désigne des personnes et le pronom est sujet du verbe « keep » : « who ».",
+          "trap": "« whom » est un pronom complément ; ici le pronom est sujet de « keep »."
+        },
+        {
+          "id": "p6-prac-004-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "Your most recent loan payment was received on February 25.",
+            "We also offer several account types with no monthly fee at all.",
+            "Our Dover branch will be closed for renovations during May.",
+            "Please sign and return the enclosed form by the end of the month."
+          ],
+          "answer": 1,
+          "explanation": "La phrase suivante parle de « these options » ; il faut donc une phrase qui introduit des options, ici d'autres types de comptes sans frais.",
+          "trap": "La phrase sur le formulaire à renvoyer ressemble à une lettre bancaire, mais aucun formulaire n'est mentionné et elle ne crée pas d'« options » à examiner."
+        },
+        {
+          "id": "p6-prac-004-q4",
+          "tags": ["word-form"],
+          "stem": "Blank [4]",
+          "choices": ["availability", "availably", "available", "avail"],
+          "answer": 2,
+          "explanation": "Après le verbe « is », on attend un adjectif attribut : « available ».",
+          "trap": "« availability » est un nom ; « the team is availability » n'a pas de sens."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-005",
+      "part": 6,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["technology"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Local Startup Expands into Europe",
+          "text": "BRISTOL, Vt. — Kestrel Analytics, a software company based in Bristol, announced on Tuesday that it will open its first overseas [1] in Dublin, Ireland, this fall. The company, which produces inventory-tracking software for small retailers, has grown from 12 employees to 85 in just three years.\n\nChief executive Mina Otani said the move was driven by growing demand from European customers. \"Nearly a third of our new clients last year [2] located outside North America,\" she said. [3]\n\nThe Dublin office will initially employ 20 people, most of them in customer support and sales. Kestrel also plans [4] 15 additional engineers at its Bristol headquarters by the end of the year."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-005-q1",
+          "tags": ["vocabulary"],
+          "stem": "Blank [1]",
+          "choices": ["employee", "product", "location", "schedule"],
+          "answer": 2,
+          "explanation": "La suite du texte parle de « the Dublin office » : l'entreprise ouvre un nouveau site, donc une « location ».",
+          "trap": "« product » est plausible pour une entreprise de logiciels, mais on n'ouvre pas un produit « in Dublin »."
+        },
+        {
+          "id": "p6-prac-005-q2",
+          "tags": ["subject-verb-agreement"],
+          "stem": "Blank [2]",
+          "choices": ["was", "are", "has been", "were"],
+          "answer": 3,
+          "explanation": "Le sujet « Nearly a third of our new clients » s'accorde avec « clients » (pluriel) et « last year » impose le passé : « were ».",
+          "trap": "« was » est tentant à cause de « a third » au singulier, mais c'est le nom qui suit « of » qui commande l'accord."
+        },
+        {
+          "id": "p6-prac-005-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "The company's first product was released in the spring of 2019.",
+            "\"Having a team in the same time zone will allow us to serve them much better,\" she added.",
+            "Ms. Otani joined Kestrel as a regional sales manager.",
+            "Rents for office space in Bristol have risen sharply in recent years."
+          ],
+          "answer": 1,
+          "explanation": "La citation précédente explique que les clients sont en Europe ; la phrase insérée doit poursuivre ce raisonnement en justifiant l'ouverture à Dublin.",
+          "trap": "La phrase sur les loyers à Bristol pourrait expliquer un déménagement, mais le texte parle d'une expansion motivée par la demande, pas par les coûts."
+        },
+        {
+          "id": "p6-prac-005-q4",
+          "tags": ["gerund-infinitive"],
+          "stem": "Blank [4]",
+          "choices": ["to hire", "hiring", "hire", "hired"],
+          "answer": 0,
+          "explanation": "Le verbe « plan » est suivi de l'infinitif complet : « plans to hire ».",
+          "trap": "« hiring » suit des verbes comme « consider » ou « suggest », pas « plan »."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-006",
+      "part": 6,
+      "level": 600,
+      "pool": "practice",
+      "tags": ["restaurant"],
+      "passages": [
+        {
+          "type": "advertisement",
+          "heading": "Tidewater Grill — Now Taking Holiday Party Reservations",
+          "text": "Looking for the perfect place for your company's holiday celebration? Tidewater Grill offers private dining rooms for groups of 10 to 60 guests, all with a view of the harbor. Each room is equipped with a sound system and a large screen for presentations or slideshows.\n\nOur event team will work closely with [1] to create a menu that fits your budget. Choose from three set menus starting at $35 per person. [2], ask our chef to design something special for your group. [3]\n\nReserve before November 15 and receive a complimentary dessert platter for your party. Dates in December fill up [4], so don't wait!\n\nCall 555-0177 or visit www.tidewatergrill-events.com to book your room today."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-006-q1",
+          "tags": ["pronouns"],
+          "stem": "Blank [1]",
+          "choices": ["you", "your", "yours", "yourself"],
+          "answer": 0,
+          "explanation": "Après la préposition « with », il faut un pronom complément : « work with you ».",
+          "trap": "« yourself » ne s'emploie que si le sujet et le complément sont la même personne, ce qui n'est pas le cas ici (« Our event team »)."
+        },
+        {
+          "id": "p6-prac-006-q2",
+          "tags": ["connectors"],
+          "stem": "Blank [2]",
+          "choices": ["However", "Therefore", "Alternatively", "For example"],
+          "answer": 2,
+          "explanation": "Le texte propose deux solutions au choix (menus fixes ou menu sur mesure) : « Alternatively » introduit cette autre possibilité.",
+          "trap": "« However » marque une opposition, or un menu spécial ne contredit pas les menus fixes, il s'y ajoute comme option."
+        },
+        {
+          "id": "p6-prac-006-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "The harbor is busiest during the summer months.",
+            "Our restaurant first opened its doors in 1998.",
+            "Gift cards can be purchased at the front desk.",
+            "Vegetarian and gluten-free dishes are available on request."
+          ],
+          "answer": 3,
+          "explanation": "Le paragraphe porte sur le menu ; préciser que des plats végétariens et sans gluten sont possibles reste dans ce sujet.",
+          "trap": "Les autres phrases parlent du port, de l'histoire du restaurant ou des cartes-cadeaux, sans rapport avec la composition du menu."
+        },
+        {
+          "id": "p6-prac-006-q4",
+          "tags": ["adverbs"],
+          "stem": "Blank [4]",
+          "choices": ["quick", "quickly", "quickness", "quicker"],
+          "answer": 1,
+          "explanation": "Pour modifier le verbe « fill up », il faut un adverbe : « quickly ».",
+          "trap": "« quick » est un adjectif ; à l'écrit, il ne modifie pas un verbe."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-007",
+      "part": 6,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["hr"],
+      "passages": [
+        {
+          "type": "e-mail",
+          "heading": "To: All Department Heads\nFrom: Lucia Comeau, Director of Human Resources\nDate: September 8\nSubject: Revised performance review process",
+          "text": "Dear colleagues,\n\nAs discussed at last month's leadership meeting, we are moving from annual performance reviews to a quarterly check-in model beginning October 1. The change is intended to give employees more frequent feedback and to make goal setting a [1] process rather than a once-a-year event.\n\nEach check-in should last roughly 30 minutes and must be documented in the new Talent Hub platform. [2] Training sessions on the platform will be held on September 17 and 19; please ensure that every manager on your team attends one of them.\n\nPlease note that compensation decisions will still be made annually in December. [3], the quarterly notes will serve as the primary input for those decisions, so it is essential that they be [4] and specific.\n\nThank you for your support during this transition.\n\nLucia"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-007-q1",
+          "tags": ["vocabulary"],
+          "stem": "Blank [1]",
+          "choices": ["previous", "continuous", "temporary", "separate"],
+          "answer": 1,
+          "explanation": "L'opposition « rather than a once-a-year event » appelle un adjectif signifiant « permanent, continu » : « continuous ».",
+          "trap": "« temporary » (temporaire) est lié au temps mais exprime le contraire de l'idée recherchée."
+        },
+        {
+          "id": "p6-prac-007-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [2]",
+          "choices": [
+            "The leadership meeting has been moved to next Tuesday.",
+            "Several departments have already exceeded their hiring targets.",
+            "Employees may request a copy of their most recent annual review.",
+            "Written summaries sent by e-mail will no longer be accepted."
+          ],
+          "answer": 3,
+          "explanation": "La phrase précédente impose la plateforme Talent Hub pour la documentation ; indiquer que les résumés par e-mail ne sont plus acceptés en est la conséquence directe.",
+          "trap": "La phrase sur l'ancien bilan annuel reprend le vocabulaire du texte, mais elle n'a aucun lien avec l'obligation d'utiliser la plateforme ni avec les formations qui suivent."
+        },
+        {
+          "id": "p6-prac-007-q3",
+          "tags": ["connectors"],
+          "stem": "Blank [3]",
+          "choices": ["However", "Consequently", "For instance", "Likewise"],
+          "answer": 0,
+          "explanation": "Les décisions salariales restent annuelles, mais les notes trimestrielles les alimentent : « However » marque ce contraste.",
+          "trap": "« Consequently » suggère une conséquence, alors que la phrase nuance la précédente au lieu d'en découler."
+        },
+        {
+          "id": "p6-prac-007-q4",
+          "tags": ["word-form"],
+          "stem": "Blank [4]",
+          "choices": ["thoroughly", "thoroughness", "thorough", "more thoroughly"],
+          "answer": 2,
+          "explanation": "Le blanc est coordonné à l'adjectif « specific » après « they be » : il faut donc un adjectif, « thorough ».",
+          "trap": "« thoroughly » est un adverbe ; il ne peut pas être attribut du sujet « they »."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-008",
+      "part": 6,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["travel"],
+      "passages": [
+        {
+          "type": "web page",
+          "heading": "Northgate Regional Airport — Parking Information",
+          "text": "Northgate Regional Airport offers several parking options to suit every traveler and budget.\n\nThe Short-Term Garage, located directly across from the terminal, is ideal for pickups, drop-offs, and trips of one day or less. Rates are $4 per hour, [1] a daily maximum of $32.\n\nThe Economy Lot is a ten-minute shuttle ride from the terminal and costs $9 per day. Shuttles [2] every 15 minutes between 4:00 A.M. and midnight. [3]\n\nTravelers who park in the Economy Lot for seven or more consecutive days receive the eighth day free. Reservations are not required, [4] frequent flyers may wish to join our Preferred Parker program, which guarantees a space during peak travel periods.\n\nFor current availability, check the parking status board on our home page."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-008-q1",
+          "tags": ["prepositions"],
+          "stem": "Blank [1]",
+          "choices": ["by", "among", "with", "through"],
+          "answer": 2,
+          "explanation": "« with a daily maximum of $32 » ajoute une précision à la phrase principale : « with » introduit cette condition qui accompagne le tarif.",
+          "trap": "« by » exprime un moyen ou une échéance ; il ne sert pas à ajouter un plafond tarifaire."
+        },
+        {
+          "id": "p6-prac-008-q2",
+          "tags": ["verb-tense"],
+          "stem": "Blank [2]",
+          "choices": ["run", "are running", "ran", "have run"],
+          "answer": 0,
+          "explanation": "Un horaire régulier et permanent (« every 15 minutes ») s'exprime au présent simple : « Shuttles run ».",
+          "trap": "« are running » décrit une action en cours au moment présent, pas un service programmé de façon habituelle."
+        },
+        {
+          "id": "p6-prac-008-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "The terminal was expanded last year to include two new gates.",
+            "Passengers with flights outside these hours should allow extra time or use the garage.",
+            "Lost parking tickets are subject to a $20 replacement fee.",
+            "Taxis and rideshare vehicles use a separate lane on the lower level."
+          ],
+          "answer": 1,
+          "explanation": "La phrase précédente donne les horaires des navettes ; la phrase insérée en tire la conséquence pour les passagers qui voyagent en dehors de ces horaires (« these hours »).",
+          "trap": "La phrase sur les tickets perdus parle bien de parking, mais elle ne se rattache ni aux navettes ni aux horaires qui précèdent."
+        },
+        {
+          "id": "p6-prac-008-q4",
+          "tags": ["conjunctions"],
+          "stem": "Blank [4]",
+          "choices": ["so", "because", "unless", "but"],
+          "answer": 3,
+          "explanation": "Les réservations ne sont pas obligatoires, mais le programme est conseillé aux voyageurs fréquents : « but » marque ce contraste.",
+          "trap": "« so » introduirait une conséquence, or l'adhésion au programme n'est pas la conséquence de l'absence de réservation."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-009",
+      "part": 6,
+      "level": 800,
+      "pool": "practice",
+      "tags": ["manufacturing"],
+      "passages": [
+        {
+          "type": "memo",
+          "heading": "To: Production Line Supervisors\nFrom: Daniel Nawzad, Plant Manager\nDate: February 20\nSubject: Preventive maintenance schedule",
+          "text": "Over the past six months, unplanned stoppages on Lines 2 and 4 have cost us an estimated 140 hours of production. In most cases, the cause was a worn component that [1] during a routine inspection.\n\nTo address this, we are introducing a preventive maintenance program effective March 1. Each line will be shut down for two hours every other Wednesday so that technicians can replace parts [2] they fail rather than after. [3]\n\nI understand that scheduled downtime is inconvenient, particularly when we are working to meet quarterly targets. [4], two hours of planned maintenance is far less costly than a full day of unexpected repairs.\n\nPlease share this schedule with your teams and direct any questions to the maintenance office at extension 415."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-009-q1",
+          "tags": ["passive"],
+          "stem": "Blank [1]",
+          "choices": ["could have detected", "had been detecting", "has detected", "could have been detected"],
+          "answer": 3,
+          "explanation": "Le composant usé est ce qui est détecté, pas ce qui détecte : il faut un passif, et « could have been » exprime une possibilité manquée dans le passé.",
+          "trap": "« could have detected » est à la voix active ; un composant ne peut pas « détecter » quelque chose."
+        },
+        {
+          "id": "p6-prac-009-q2",
+          "tags": ["conjunctions"],
+          "stem": "Blank [2]",
+          "choices": ["until", "before", "once", "while"],
+          "answer": 1,
+          "explanation": "« rather than after » (plutôt qu'après) impose son contraire : remplacer les pièces « before » qu'elles ne tombent en panne.",
+          "trap": "« once » (une fois que) signifierait après la panne, ce qui contredit l'objectif de la maintenance préventive."
+        },
+        {
+          "id": "p6-prac-009-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "Line 3 was fitted with new sensors at the end of last year.",
+            "Safety glasses must be worn at all times in the production area.",
+            "The maintenance team will post the exact dates for each line on the shop-floor notice board.",
+            "Our quarterly targets were raised by 8 percent in January."
+          ],
+          "answer": 2,
+          "explanation": "Après l'annonce du principe (deux heures un mercredi sur deux), il est logique de préciser où trouver le calendrier détaillé de chaque ligne.",
+          "trap": "La phrase sur les objectifs trimestriels reprend une expression du paragraphe suivant, mais elle n'apporte rien sur l'organisation des arrêts de maintenance."
+        },
+        {
+          "id": "p6-prac-009-q4",
+          "tags": ["connectors"],
+          "stem": "Blank [4]",
+          "choices": ["Nevertheless", "Similarly", "In addition", "As a result"],
+          "answer": 0,
+          "explanation": "L'auteur reconnaît l'inconvénient, puis affirme que la maintenance est malgré tout préférable : « Nevertheless » (néanmoins) introduit cette concession.",
+          "trap": "« As a result » présenterait l'avantage comme la conséquence de l'inconvénient, ce qui n'a pas de sens logique."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-010",
+      "part": 6,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["real-estate"],
+      "passages": [
+        {
+          "type": "letter",
+          "heading": "Rivera & Shaw Property Management\n88 Union Street, Suite 300\nAlbany, NY 12207\n\nNovember 3\n\nMs. Hana Pak\nPak Design Studio\nSuite 410, Linden Office Park",
+          "text": "Dear Ms. Pak,\n\nThis letter confirms the terms we discussed regarding the renewal of your lease, which is [1] to expire on January 31.\n\nAs you know, operating costs for the Linden Office Park have risen considerably over the past two years, [2] in the areas of heating and security. We have nonetheless kept the increase in your base rent to 2.5 percent, well below the market average for comparable space. [3]\n\nIn recognition of your long tenancy, we are also prepared to waive the standard $1,200 renewal fee, provided that the enclosed agreement [4] by November 30. Should you require more time, please let me know and I will do my best to accommodate you.\n\nSincerely,\n\nThomas Rivera\nSenior Leasing Manager"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-010-q1",
+          "tags": ["vocabulary"],
+          "stem": "Blank [1]",
+          "choices": ["due", "eligible", "subject", "entitled"],
+          "answer": 0,
+          "explanation": "« be due to + verbe » signifie « devoir, être prévu pour » : le bail est prévu pour expirer le 31 janvier.",
+          "trap": "« subject » se construit avec « to + nom » (subject to approval), pas avec un verbe à l'infinitif."
+        },
+        {
+          "id": "p6-prac-010-q2",
+          "tags": ["adverbs"],
+          "stem": "Blank [2]",
+          "choices": ["previously", "accordingly", "particularly", "barely"],
+          "answer": 2,
+          "explanation": "Après une affirmation générale sur la hausse des coûts, « particularly » introduit les domaines où elle est la plus marquée.",
+          "trap": "« previously » (auparavant) est un adverbe de temps qui n'a aucun sens devant « in the areas of heating and security »."
+        },
+        {
+          "id": "p6-prac-010-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "The heating system in Building C was replaced last spring.",
+            "Several other tenants have expressed interest in your suite.",
+            "Parking permits for the new lot are issued at the front desk.",
+            "All other terms of your current lease will remain unchanged."
+          ],
+          "answer": 3,
+          "explanation": "Le paragraphe détaille la seule modification (hausse du loyer de 2,5 %) ; préciser que le reste du bail est inchangé clôt logiquement ce point.",
+          "trap": "La phrase sur le chauffage réutilise le mot « heating », mais elle décrit des travaux passés sans rapport avec les conditions du renouvellement."
+        },
+        {
+          "id": "p6-prac-010-q4",
+          "tags": ["passive"],
+          "stem": "Blank [4]",
+          "choices": ["returns", "is returned", "will return", "has returned"],
+          "answer": 1,
+          "explanation": "C'est le contrat qui est renvoyé par la locataire : il faut un passif, au présent après « provided that » (valeur de condition).",
+          "trap": "« returns » à la voix active ferait du contrat le sujet qui agit, ce qui est illogique."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-011",
+      "part": 6,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["marketing"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Why Small Brands Are Rethinking Loyalty Programs",
+          "text": "For decades, loyalty programs followed a simple formula: spend more, earn points, redeem them for discounts. [1], a growing number of small and midsize brands are abandoning that model in favor of what consultants call \"experiential loyalty.\"\n\nRather than offering a tenth coffee free, for example, a café chain in Portland now invites its most frequent customers to quarterly tasting events with its roasters. The company reports that attendance at these events is a far [2] predictor of future spending than points balances ever were. [3]\n\nCritics note that such programs are harder to scale and that their benefits are difficult to measure. [4] the skepticism, however, the trend shows no sign of slowing: a survey released last month found that 41 percent of retailers with fewer than 50 stores plan to introduce one within two years."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-011-q1",
+          "tags": ["connectors"],
+          "stem": "Blank [1]",
+          "choices": ["Similarly", "These days", "Consequently", "In short"],
+          "answer": 1,
+          "explanation": "« For decades » décrit le passé ; « These days » introduit le contraste avec la situation actuelle (« are abandoning »).",
+          "trap": "« Consequently » ferait de l'abandon du modèle une conséquence de la formule classique, alors que le texte oppose deux époques."
+        },
+        {
+          "id": "p6-prac-011-q2",
+          "tags": ["comparatives"],
+          "stem": "Blank [2]",
+          "choices": ["better", "best", "good", "well"],
+          "answer": 0,
+          "explanation": "Le « than » plus loin dans la phrase exige un comparatif, et « far » renforce ce comparatif : « a far better predictor ».",
+          "trap": "« best » est un superlatif et ne peut pas être suivi de « than »."
+        },
+        {
+          "id": "p6-prac-011-q3",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [3]",
+          "choices": [
+            "The chain opened its first location in Portland in 2012.",
+            "Points balances can be checked through the company's mobile app.",
+            "Customers who attended at least two events spent, on average, 30 percent more the following year.",
+            "Coffee prices have risen sharply this year because of poor harvests."
+          ],
+          "answer": 2,
+          "explanation": "La phrase précédente affirme que la participation prédit les dépenses futures ; un chiffre concret vient appuyer cette affirmation.",
+          "trap": "La phrase sur les soldes de points reprend « points balances », mais elle décrit une fonctionnalité sans lien avec la démonstration en cours."
+        },
+        {
+          "id": "p6-prac-011-q4",
+          "tags": ["prepositions"],
+          "stem": "Blank [4]",
+          "choices": ["Although", "Even", "Whereas", "Despite"],
+          "answer": 3,
+          "explanation": "« the skepticism » est un groupe nominal : il faut la préposition « Despite » (malgré).",
+          "trap": "« Although » a le même sens mais c'est une conjonction qui doit introduire une proposition avec sujet et verbe."
+        }
+      ]
+    },
+    {
+      "id": "p6-prac-012",
+      "part": 6,
+      "level": 900,
+      "pool": "practice",
+      "tags": ["health"],
+      "passages": [
+        {
+          "type": "notice",
+          "heading": "Westfield Family Clinic — Important Notice to Patients",
+          "text": "Beginning January 5, Westfield Family Clinic will transition to a new electronic records system. The upgrade will allow you to view test results, request prescription refills, and message your care team through a single online portal.\n\nFor the first two weeks, appointment times may run slightly longer than usual as our staff become [1] with the new software. We ask for your patience during this period. [2]\n\nExisting patients will receive an e-mail with instructions for activating their portal account. [3] who do not have an e-mail address on file may request a printed activation code at the front desk.\n\nYour medical information will be transferred securely, and no data will be lost. [4] the system is fully in place, we expect wait times to return to normal and the experience to be far more convenient.\n\nDr. Amira Phan, Medical Director"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-prac-012-q1",
+          "tags": ["word-form"],
+          "stem": "Blank [1]",
+          "choices": ["familiarity", "familiarize", "familiar", "familiarly"],
+          "answer": 2,
+          "explanation": "Après « become » (verbe d'état), on attend un adjectif attribut : « become familiar with ».",
+          "trap": "« familiarize » est un verbe ; on dirait « familiarize themselves with », pas « become familiarize »."
+        },
+        {
+          "id": "p6-prac-012-q2",
+          "tags": ["sentence-insertion"],
+          "stem": "Blank [2]",
+          "choices": [
+            "The clinic will be closed on December 25 and January 1.",
+            "If possible, please arrive ten minutes early for appointments scheduled in early January.",
+            "Our pharmacy now stocks a wider range of over-the-counter products.",
+            "Test results are typically available within three business days."
+          ],
+          "answer": 1,
+          "explanation": "Le paragraphe prévient que les rendez-vous seront plus longs début janvier ; demander d'arriver un peu en avance pour ces rendez-vous en est la suite logique.",
+          "trap": "La phrase sur les résultats d'analyses reprend « test results », mais elle n'a aucun rapport avec les retards liés à la transition."
+        },
+        {
+          "id": "p6-prac-012-q3",
+          "tags": ["pronouns"],
+          "stem": "Blank [3]",
+          "choices": ["Those", "They", "These", "Them"],
+          "answer": 0,
+          "explanation": "« Those who » (ceux qui) est le pronom démonstratif qui introduit une relative désignant un groupe de personnes.",
+          "trap": "« They » renverrait aux patients déjà cités, alors qu'on parle d'un sous-groupe différent ; « They who » n'est pas naturel en anglais moderne."
+        },
+        {
+          "id": "p6-prac-012-q4",
+          "tags": ["conjunctions"],
+          "stem": "Blank [4]",
+          "choices": ["Until", "Unless", "Even if", "Once"],
+          "answer": 3,
+          "explanation": "« Once » (une fois que) marque le moment à partir duquel les délais redeviendront normaux : quand le système sera en place.",
+          "trap": "« Until » inverserait la logique : les délais ne redeviendraient normaux que jusqu'à la mise en place du système."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "items": [
+    {
+      "id": "p7-ex01-011",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["events"],
+      "passages": [
+        {
+          "type": "advertisement",
+          "heading": "Cedar Ridge Conference Center — Spring Meeting Packages",
+          "text": "Planning an off-site meeting this spring? Cedar Ridge Conference Center, just 25 minutes from downtown Portland, offers three all-inclusive packages for groups of 10 to 80.\n\nEssentials Package — $55 per person: meeting room with projector and whiteboard, unlimited coffee and tea, boxed lunch.\nExecutive Package — $85 per person: everything in Essentials, plus a hot buffet lunch, an afternoon snack, and a dedicated event coordinator.\nRetreat Package — $140 per person: everything in Executive, plus overnight accommodation, breakfast, and access to our hiking trails and fitness center.\n\nBook any package for a date in April and receive a complimentary one-hour team-building activity led by our staff. Groups of 40 or more receive a 10% discount on the total. All bookings require a 25% deposit; the balance is due 14 days before the event. Cancellations made less than 7 days before the event forfeit the deposit.\n\nContact Jolene Ashworth at events@cedarridgecc.com."
+        },
+        {
+          "type": "e-mail",
+          "heading": "To: Jolene Ashworth <events@cedarridgecc.com>\nFrom: Devon Ikande <d.ikande@pelicanbooks.com>\nDate: March 18\nSubject: Booking for Pelican Books planning session",
+          "text": "Dear Ms. Ashworth,\n\nThank you for the tour of your facility last week. My team has decided to hold our annual editorial planning session at Cedar Ridge on Thursday, April 23. We will be a group of 32, and we would like the package that includes the buffet lunch but not overnight stays, since most of us live nearby.\n\nI noticed in your brochure that groups booking in April receive a team-building activity at no extra charge. Could you tell me what activities are available so that I can choose one before the date?\n\nAlso, our finance department requires an itemized quote before issuing the deposit. Could you send one by March 25? Please note that we may add up to six attendees from our Seattle office once their travel budget is confirmed.\n\nBest regards,\nDevon Ikande\nManaging Editor, Pelican Books"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-011-q1",
+          "qtype": "detail",
+          "stem": "According to the advertisement, what is included in all three packages?",
+          "choices": [
+            "A hot lunch",
+            "Hot beverages",
+            "An event coordinator",
+            "Breakfast"
+          ],
+          "answer": 1,
+          "explanation": "« Unlimited coffee and tea » fait partie du forfait Essentials, et les deux autres forfaits incluent tout ce qu'il contient.",
+          "trap": "Le buffet chaud et le coordinateur n'apparaissent qu'à partir du forfait Executive ; le petit-déjeuner est réservé au forfait Retreat."
+        },
+        {
+          "id": "p7-ex01-011-q2",
+          "qtype": "cross-reference",
+          "stem": "Which package does Mr. Ikande most likely want to book?",
+          "choices": [
+            "The Essentials Package",
+            "The Executive Package",
+            "The Retreat Package",
+            "A customized package"
+          ],
+          "answer": 1,
+          "explanation": "Il veut « the package that includes the buffet lunch but not overnight stays » : d'après l'annonce, seul le forfait Executive correspond.",
+          "trap": "Le forfait Retreat comprend aussi le buffet, mais il inclut l'hébergement que M. Ikande refuse explicitement."
+        },
+        {
+          "id": "p7-ex01-011-q3",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Pelican Books' booking?",
+          "choices": [
+            "It qualifies for a free activity.",
+            "It qualifies for a 10% discount.",
+            "It must be paid in full by March 25.",
+            "It will include use of the fitness center."
+          ],
+          "answer": 0,
+          "explanation": "La réunion a lieu le 23 avril, et l'annonce offre une activité de cohésion gratuite pour toute réservation en avril.",
+          "trap": "Même avec six participants supplémentaires, le groupe atteindrait 38 personnes, en dessous du seuil de 40 requis pour la remise."
+        },
+        {
+          "id": "p7-ex01-011-q4",
+          "qtype": "detail",
+          "stem": "What does Mr. Ikande ask Ms. Ashworth to send?",
+          "choices": [
+            "A list of nearby hotels",
+            "A detailed price estimate",
+            "A revised brochure",
+            "Directions from Seattle"
+          ],
+          "answer": 1,
+          "explanation": "Il demande « an itemized quote », c'est-à-dire un devis détaillé exigé par son service financier.",
+          "trap": "Seattle est mentionnée pour les collègues qui pourraient se joindre au groupe, pas pour un itinéraire ; la brochure a déjà été consultée."
+        },
+        {
+          "id": "p7-ex01-011-q5",
+          "qtype": "cross-reference",
+          "stem": "By what date must Pelican Books pay the remaining balance?",
+          "choices": [
+            "March 25",
+            "April 9",
+            "April 16",
+            "April 23"
+          ],
+          "answer": 1,
+          "explanation": "L'annonce exige le solde « 14 days before the event » ; la réunion étant le 23 avril, la date limite est le 9 avril.",
+          "trap": "Le 25 mars est la date demandée pour le devis, et le 16 avril correspond au délai de 7 jours lié aux annulations, pas au paiement."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-012",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["hr", "retail"],
+      "passages": [
+        {
+          "type": "job posting",
+          "heading": "Assistant Store Manager — Verdant Home & Garden, Tucson",
+          "text": "Verdant Home & Garden, a family-owned retailer with six locations in Arizona, is hiring an Assistant Store Manager for its Tucson flagship store. Reporting to the Store Manager, you will supervise a team of 15 to 20 associates, oversee daily opening and closing procedures, manage inventory counts, and resolve customer concerns.\n\nRequirements:\n- Minimum three years of retail experience, including at least one year in a supervisory role\n- Availability to work weekends and some holidays\n- Ability to lift 40 pounds and stand for extended periods\n- Basic knowledge of plant care is strongly preferred\n\nWe offer a starting salary of $48,000, health insurance after 90 days of employment, and a 30% employee discount. To apply, send a cover letter and résumé to Marisol Quintero, Regional Manager, at careers@verdanthg.com by August 15. Interviews will be held during the week of August 24."
+        },
+        {
+          "type": "letter",
+          "heading": "August 9\n\nMs. Marisol Quintero\nRegional Manager\nVerdant Home & Garden",
+          "text": "Dear Ms. Quintero,\n\nI am writing to apply for the Assistant Store Manager position at your Tucson store, which I saw advertised on the Southwest Retail Jobs Web site.\n\nFor the past four years I have worked at Desert Bloom Nursery in Phoenix, first as a sales associate and, for the last two years, as a shift supervisor responsible for a team of twelve. In that role I introduced a weekly inventory check that reduced out-of-stock items by about a quarter, and I regularly handle customer complaints and returns. Before joining Desert Bloom, I spent two summers with a landscaping company, where I developed a solid understanding of native and drought-tolerant plants.\n\nI am relocating to Tucson in September to be closer to family, and I am fully available on weekends and holidays. I would welcome the chance to discuss how my experience could contribute to your flagship store. My résumé is attached.\n\nSincerely,\n\nCaleb Ostrowski"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-012-q1",
+          "qtype": "detail",
+          "stem": "What is indicated about Verdant Home & Garden?",
+          "choices": [
+            "It has stores in several states.",
+            "It is owned by a family.",
+            "It is opening a new location in Tucson.",
+            "It provides health insurance immediately."
+          ],
+          "answer": 1,
+          "explanation": "L'annonce décrit l'entreprise comme « a family-owned retailer with six locations in Arizona ».",
+          "trap": "Les six magasins sont tous en Arizona ; le poste concerne le magasin principal existant, et l'assurance santé n'est accordée qu'après 90 jours."
+        },
+        {
+          "id": "p7-ex01-012-q2",
+          "qtype": "cross-reference",
+          "stem": "How does Mr. Ostrowski meet one of the stated requirements?",
+          "choices": [
+            "He has managed a flagship store.",
+            "He has supervised staff for more than a year.",
+            "He has worked for Verdant before.",
+            "He holds a certificate in plant care."
+          ],
+          "answer": 1,
+          "explanation": "L'annonce exige « at least one year in a supervisory role » ; sa lettre indique deux ans comme « shift supervisor » d'une équipe de douze.",
+          "trap": "Sa connaissance des plantes vient de deux étés dans le paysagisme, pas d'un certificat, et il n'a jamais dirigé un « flagship store »."
+        },
+        {
+          "id": "p7-ex01-012-q3",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Mr. Ostrowski?",
+          "choices": [
+            "He would be interviewed before moving to Tucson.",
+            "He currently lives in Tucson.",
+            "He is not available on weekends.",
+            "He lacks the required years of retail experience."
+          ],
+          "answer": 0,
+          "explanation": "Les entretiens ont lieu la semaine du 24 août (annonce) alors qu'il déménage à Tucson en septembre (lettre).",
+          "trap": "Il travaille actuellement à Phoenix et se dit disponible les week-ends ; ses quatre ans d'expérience dépassent les trois ans exigés."
+        },
+        {
+          "id": "p7-ex01-012-q4",
+          "qtype": "detail",
+          "stem": "What accomplishment does Mr. Ostrowski mention in his letter?",
+          "choices": [
+            "Increasing sales at a landscaping company",
+            "Opening a new nursery in Phoenix",
+            "Reducing shortages of merchandise",
+            "Training twelve new employees"
+          ],
+          "answer": 2,
+          "explanation": "Son contrôle hebdomadaire des stocks a « reduced out-of-stock items by about a quarter », soit moins de ruptures de stock.",
+          "trap": "Il est responsable d'une équipe de douze personnes, mais rien ne dit qu'il les a formées ; le paysagisme est cité pour ses connaissances en plantes."
+        },
+        {
+          "id": "p7-ex01-012-q5",
+          "qtype": "vocabulary-in-context",
+          "stem": "In the letter, the word \"solid\" in paragraph 2, line 5, is closest in meaning to",
+          "choices": [
+            "hard",
+            "thorough",
+            "heavy",
+            "stable"
+          ],
+          "answer": 1,
+          "explanation": "« A solid understanding » désigne une connaissance approfondie, sérieuse : « thorough ».",
+          "trap": "« Hard » et « heavy » reprennent le sens physique de « solid », et « stable » son sens figuré de stabilité, mais aucun ne qualifie une connaissance."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-013",
+      "part": 7,
+      "level": 800,
+      "pool": "exam-01",
+      "tags": ["hr", "office"],
+      "passages": [
+        {
+          "type": "schedule",
+          "heading": "Halvorsen Insurance — New Employee Orientation\nTuesday, September 9 | Training Center, Room B",
+          "text": "8:30–9:00 Check-in and welcome coffee\n9:00–9:45 Company history and values — Greta Lindqvist, Chief Executive Officer\n9:45–10:45 Benefits enrollment — Human Resources team\n10:45–11:00 Break\n11:00–12:00 Information security essentials — Tomasz Wierzbicki, IT Security\n12:00–1:00 Lunch (provided)\n1:00–2:30 Claims processing systems, hands-on session — Nadia Ferhat, Operations\n2:30–3:30 Department tours\n3:30–4:00 Questions and closing remarks\n\nAttendance at all sessions is mandatory. Laptops will be distributed at check-in; please bring a photo ID. Employees unable to attend any session must notify their manager and Human Resources in advance."
+        },
+        {
+          "type": "e-mail",
+          "heading": "To: hr@halvorsenins.com\nFrom: Tomasz Wierzbicki\nDate: September 4\nSubject: Orientation session on September 9",
+          "text": "Hello,\n\nI have just been asked to attend an audit meeting with our external security consultants on the morning of September 9, and it cannot be moved. I will not be available until after lunch. Would it be possible to move my session to the afternoon? I could present at 1:00 or at 2:30, whichever is easier for you to rearrange.\n\nIf neither option works, my colleague Ingrid Solberg has agreed to present the session in my place at the original time, although she would need the slides by tomorrow to prepare.\n\nI apologize for the short notice.\n\nTomasz"
+        },
+        {
+          "type": "memo",
+          "heading": "MEMO\nTo: September 9 orientation participants\nFrom: Human Resources\nDate: September 5\nRe: Updated schedule",
+          "text": "Please note two changes to Tuesday's orientation schedule.\n\nFirst, the information security session will now take place from 2:30 to 3:30, and the department tours will move to the 11:00 slot. The presenter remains the same. Second, because the training center's kitchen is being repaired, lunch will be served in the cafeteria on the ground floor rather than in Room B. Everything else, including the start time, is unchanged.\n\nParticipants who have already told their manager they will miss a session should confirm with us whether the change affects their plans. As a reminder, laptops cannot be issued without a photo ID, so please do not forget yours.\n\nThank you,\nHuman Resources"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-013-q1",
+          "qtype": "detail",
+          "stem": "According to the schedule, what must participants bring on September 9?",
+          "choices": [
+            "A laptop computer",
+            "Identification with a photo",
+            "A completed benefits form",
+            "Their own lunch"
+          ],
+          "answer": 1,
+          "explanation": "« Please bring a photo ID » : une pièce d'identité avec photo est nécessaire pour recevoir l'ordinateur portable.",
+          "trap": "Les ordinateurs sont distribués sur place, pas à apporter, et le déjeuner est fourni (« provided »)."
+        },
+        {
+          "id": "p7-ex01-013-q2",
+          "qtype": "main-idea",
+          "stem": "Why did Mr. Wierzbicki write the e-mail?",
+          "choices": [
+            "To request a change to the program",
+            "To cancel his presentation",
+            "To ask for a copy of the slides",
+            "To report a security problem"
+          ],
+          "answer": 0,
+          "explanation": "Il demande « Would it be possible to move my session to the afternoon? », soit un changement d'horaire.",
+          "trap": "Il n'annule pas : il propose un autre créneau ou une remplaçante ; les « security consultants » concernent son audit, pas un incident."
+        },
+        {
+          "id": "p7-ex01-013-q3",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Ms. Solberg?",
+          "choices": [
+            "She will present the security session.",
+            "She will not be needed on September 9.",
+            "She works for the external consultants.",
+            "She will lead the department tours."
+          ],
+          "answer": 1,
+          "explanation": "Elle ne devait remplacer M. Wierzbicki que si le créneau ne pouvait pas changer ; or le mémo déplace la session et précise « The presenter remains the same ».",
+          "trap": "Le courriel propose bien Mme Solberg comme remplaçante, mais le mémo montre que cette solution de secours n'a pas été retenue."
+        },
+        {
+          "id": "p7-ex01-013-q4",
+          "qtype": "cross-reference",
+          "stem": "At what time will Mr. Wierzbicki most likely begin his presentation?",
+          "choices": [
+            "At 11:00",
+            "At 1:00",
+            "At 2:30",
+            "At 3:30"
+          ],
+          "answer": 2,
+          "explanation": "Le programme identifie M. Wierzbicki comme présentateur de la sécurité informatique, et le mémo place cette session de 2:30 à 3:30 avec le même intervenant.",
+          "trap": "11:00 est l'horaire initial, et 1:00 n'était qu'une des deux propositions de M. Wierzbicki ; c'est la seconde qui a été retenue."
+        },
+        {
+          "id": "p7-ex01-013-q5",
+          "qtype": "cross-reference",
+          "stem": "What will participants do at 11:00 on September 9?",
+          "choices": [
+            "Take a short break",
+            "Visit different departments",
+            "Practice using claims software",
+            "Pick up their laptops"
+          ],
+          "answer": 1,
+          "explanation": "Le mémo indique que « the department tours will move to the 11:00 slot », à la place de la session de sécurité prévue dans le programme initial.",
+          "trap": "La session pratique de Mme Ferhat reste à 1:00, la pause à 10:45 et la distribution des ordinateurs à l'arrivée."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-014",
+      "part": 7,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["retail", "marketing"],
+      "passages": [
+        {
+          "type": "advertisement",
+          "heading": "Lantern & Quill — Custom Corporate Gifts\nwww.lanternandquill.com",
+          "text": "Make a lasting impression on clients and employees with personalized gifts from Lantern & Quill. Choose from leather notebooks, insulated travel mugs, bamboo desk organizers, and more, each engraved or printed with your company logo.\n\nPricing is tiered by quantity: orders of 25–49 items receive 10% off list price, orders of 50–99 receive 15% off, and orders of 100 or more receive 20% off. Engraving is included for all items; full-color printing adds $1.50 per item. Standard production takes 10 business days from approval of the artwork proof. Rush production (5 business days) is available for a 25% surcharge.\n\nShipping within the continental United States is free on orders over $750. Please note that personalized items cannot be returned unless they are defective or differ from the approved proof. Use code FALL5 at checkout before November 15 to save an additional 5% on any order."
+        },
+        {
+          "type": "form",
+          "heading": "Lantern & Quill — Order Confirmation\nOrder number: LQ-88214 | Date: November 12\nCustomer: Oriana Castellanos, Meridian Tax Advisors\nShip to: 1200 Beacon Street, Suite 4, Boston, MA 02116",
+          "text": "Item: Insulated travel mug, 16 oz., matte black\nPersonalization: Full-color print of company logo (artwork file: meridian_logo.png)\nQuantity: 60\nList price: $22.00 each\nQuantity discount: 15%\nPrinting: $1.50 x 60\nPromotional code: FALL5 — applied\nProduction: Rush (5 business days)\nShipping: Free\nOrder total: $1,439.25\n\nPlease review the artwork proof sent to your e-mail address within 48 hours. Production begins only after you approve the proof. Any changes requested after approval will restart the production schedule."
+        },
+        {
+          "type": "e-mail",
+          "heading": "To: support@lanternandquill.com\nFrom: Oriana Castellanos <ocastellanos@meridiantax.com>\nDate: November 21\nSubject: Order LQ-88214",
+          "text": "Hello,\n\nOur order of travel mugs arrived this morning, and I'm afraid there is a problem. The logo on every mug is printed in dark blue and gray, whereas the proof I approved on November 13 shows our standard colors, teal and white. I have attached photos of a mug next to the proof for comparison.\n\nWe ordered these as gifts for a client appreciation event on December 4, which is why we paid for faster production. I would like replacement mugs with the correct colors delivered before that date. If this is not possible, please let me know what alternatives you can offer, including a refund of the rush surcharge, since the error was not on our side.\n\nI also want to make sure that the replacements will not be charged again. Please confirm how you intend to proceed by the end of the week.\n\nRegards,\nOriana Castellanos\nOffice Manager, Meridian Tax Advisors"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-014-q1",
+          "qtype": "detail",
+          "stem": "According to the advertisement, what is true about personalized items?",
+          "choices": [
+            "They can be returned within 30 days.",
+            "They can be returned only in specific cases.",
+            "They are always shipped free of charge.",
+            "They are sold only in sets of 25."
+          ],
+          "answer": 1,
+          "explanation": "Les articles personnalisés « cannot be returned unless they are defective or differ from the approved proof » : le retour n'est possible que dans ces deux cas.",
+          "trap": "La livraison n'est gratuite qu'au-dessus de 750 $, et 25 est le seuil de la première remise, pas une quantité minimale."
+        },
+        {
+          "id": "p7-ex01-014-q2",
+          "qtype": "cross-reference",
+          "stem": "Why did Ms. Castellanos receive a 15% discount?",
+          "choices": [
+            "She used a promotional code.",
+            "She ordered between 50 and 99 items.",
+            "She approved the proof within 48 hours.",
+            "She chose rush production."
+          ],
+          "answer": 1,
+          "explanation": "Le bon de commande indique 60 articles, et l'annonce accorde 15 % aux commandes de 50 à 99 articles.",
+          "trap": "Le code FALL5 donne 5 % supplémentaires, pas 15 % ; la production accélérée est un surcoût, pas une remise."
+        },
+        {
+          "id": "p7-ex01-014-q3",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Ms. Castellanos's order?",
+          "choices": [
+            "It did not qualify for free shipping.",
+            "It was placed too late to use the promotional code.",
+            "It is eligible for a return under the company's policy.",
+            "It was delivered later than promised."
+          ],
+          "answer": 2,
+          "explanation": "Les mugs « differ from the approved proof » (couleurs différentes), ce qui est l'une des deux exceptions prévues par la politique de retour de l'annonce.",
+          "trap": "Le total dépasse 750 $ et la commande du 12 novembre précède la date limite du 15 novembre ; rien n'indique un retard de livraison."
+        },
+        {
+          "id": "p7-ex01-014-q4",
+          "qtype": "detail",
+          "stem": "What does Ms. Castellanos request in her e-mail?",
+          "choices": [
+            "A full refund of the order",
+            "A new set of mugs by a specific date",
+            "A different artwork proof",
+            "A later date for her event"
+          ],
+          "answer": 1,
+          "explanation": "Elle veut « replacement mugs with the correct colors delivered before that date », c'est-à-dire avant le 4 décembre.",
+          "trap": "Le remboursement évoqué ne porte que sur le surcoût d'urgence, et seulement si le remplacement est impossible."
+        },
+        {
+          "id": "p7-ex01-014-q5",
+          "qtype": "inference",
+          "stem": "What does Ms. Castellanos imply about the rush surcharge?",
+          "choices": [
+            "It was not mentioned in the advertisement.",
+            "It should be reimbursed if the deadline cannot be met.",
+            "It was higher than she expected.",
+            "It was canceled by the promotional code."
+          ],
+          "answer": 1,
+          "explanation": "Elle demande « a refund of the rush surcharge » parmi les alternatives si les mugs ne peuvent pas arriver avant le 4 décembre, « since the error was not on our side ».",
+          "trap": "Le surcoût de 25 % figure bien dans l'annonce, et elle ne se plaint pas de son montant mais de l'erreur commise."
+        }
+      ]
+    },
+    {
+      "id": "p7-ex01-015",
+      "part": 7,
+      "level": 900,
+      "pool": "exam-01",
+      "tags": ["community", "transport"],
+      "passages": [
+        {
+          "type": "article",
+          "heading": "Council Approves Pilot Pedestrian Zone on Market Street\nThe Carrowfield Gazette — June 3",
+          "text": "CARROWFIELD—By a vote of 6 to 3, the City Council on Monday approved a six-month trial that will close the four blocks of Market Street between Elm and Pine Avenues to motor vehicles. Beginning July 1, the street will be open only to pedestrians and cyclists from 10:00 A.M. to 10:00 P.M., with deliveries permitted before 10:00 A.M.\n\nSupporters, including the Downtown Merchants Alliance, argued that similar projects elsewhere have increased foot traffic and restaurant sales. Opponents raised concerns about parking and about access for older residents and people with disabilities.\n\nCouncil member Rosalind Achebe, who sponsored the measure, said the trial would be evaluated on sales tax receipts, pedestrian counts, and a resident survey. \"If the numbers don't support it, we won't make it permanent,\" she said. A final decision is expected in January. The city will add 60 temporary parking spaces on Pine Avenue and run a free shuttle from the Riverside garage every fifteen minutes."
+        },
+        {
+          "type": "letter",
+          "heading": "Letters to the Editor — The Carrowfield Gazette, June 10",
+          "text": "To the Editor:\n\nAs the owner of a hardware store on Market Street for twenty-two years, I read your June 3 article with mixed feelings. I do not doubt that cafés and boutiques will benefit from more people strolling past their windows. But my customers do not stroll; they come to buy a ladder or forty pounds of fertilizer, and they need to park near the door.\n\nThe delivery window before 10:00 A.M. is also unrealistic for a business that receives shipments throughout the day. I would ask the council to add a second window in the early evening and to reserve some of the new Pine Avenue spaces for short-term loading. I will take part in the survey, and I hope the council will look beyond restaurant receipts when it measures success.\n\nHarlan Dubrovnik\nDubrovnik Hardware, Market Street"
+        },
+        {
+          "type": "web page",
+          "heading": "www.carrowfield.gov/marketstreet\nMarket Street Pilot — Updates (last updated August 20)",
+          "text": "Thank you to everyone who has shared feedback since the pilot began on July 1. In response to comments from businesses, the council has approved the following adjustments, effective September 1:\n\n• A second delivery window will be added from 6:00 P.M. to 7:00 P.M.\n• Ten of the temporary spaces on Pine Avenue will be designated as 20-minute loading zones.\n• The shuttle from the Riverside garage will run every ten minutes during weekday lunch hours.\n\nPedestrian counts for July were 38% higher than in July of last year. Sales tax data for the first quarter of the pilot will be published in October. The resident survey will open on November 1 and close on November 30; paper copies will be available at the public library for those without Internet access.\n\nQuestions? Contact the Office of Downtown Development at 555-0188."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-ex01-015-q1",
+          "qtype": "detail",
+          "stem": "According to the article, what will the council consider when evaluating the trial?",
+          "choices": [
+            "The number of delivery trucks",
+            "The responses to a questionnaire for residents",
+            "The cost of the shuttle service",
+            "The opinions of officials in other cities"
+          ],
+          "answer": 1,
+          "explanation": "Mme Achebe cite trois critères : les recettes fiscales, le comptage des piétons et « a resident survey », soit une enquête auprès des habitants.",
+          "trap": "Les projets d'autres villes sont cités par les partisans comme argument, pas comme critère d'évaluation ; la navette est une mesure d'accompagnement."
+        },
+        {
+          "id": "p7-ex01-015-q2",
+          "qtype": "inference",
+          "stem": "What does Mr. Dubrovnik imply about his business?",
+          "choices": [
+            "It relies on customers who make quick, heavy purchases.",
+            "It will relocate to Pine Avenue.",
+            "It has been losing money for years.",
+            "It mainly supplies local restaurants."
+          ],
+          "answer": 0,
+          "explanation": "Ses clients « do not stroll; they come to buy a ladder or forty pounds of fertilizer, and they need to park near the door » : des achats encombrants qui exigent un accès en voiture.",
+          "trap": "Pine Avenue est citée pour les places de stationnement, pas pour un déménagement ; les « restaurant receipts » sont mentionnés pour critiquer le critère d'évaluation."
+        },
+        {
+          "id": "p7-ex01-015-q3",
+          "qtype": "cross-reference",
+          "stem": "What is suggested about Mr. Dubrovnik's requests?",
+          "choices": [
+            "They were both acted upon by the council.",
+            "Only his parking request was granted.",
+            "They were rejected until the survey is complete.",
+            "They will be considered in January."
+          ],
+          "answer": 0,
+          "explanation": "Il demandait un deuxième créneau de livraison en début de soirée et des places de chargement sur Pine Avenue ; la page Web annonce exactement ces deux mesures dès le 1er septembre.",
+          "trap": "Janvier est la date de la décision finale sur la zone piétonne, pas celle de l'examen de ses suggestions, déjà adoptées en août."
+        },
+        {
+          "id": "p7-ex01-015-q4",
+          "qtype": "cross-reference",
+          "stem": "What change to the shuttle service is indicated on the Web page?",
+          "choices": [
+            "It will stop running on weekends.",
+            "It will operate more frequently at certain times.",
+            "It will begin charging a fare.",
+            "It will depart from Pine Avenue."
+          ],
+          "answer": 1,
+          "explanation": "L'article prévoyait une navette toutes les quinze minutes ; la page Web la fait passer à dix minutes « during weekday lunch hours ».",
+          "trap": "La navette reste gratuite et part toujours du parking Riverside ; rien n'est dit sur une suppression le week-end."
+        },
+        {
+          "id": "p7-ex01-015-q5",
+          "qtype": "cross-reference",
+          "stem": "What is most likely true about the final decision on the pedestrian zone?",
+          "choices": [
+            "It will be made before the survey closes.",
+            "It will be based partly on data not yet available in August.",
+            "It has been postponed until the following July.",
+            "It was announced on September 1."
+          ],
+          "answer": 1,
+          "explanation": "L'article fixe la décision en janvier sur la base des recettes fiscales et de l'enquête ; selon la page Web, ces données ne seront publiées qu'en octobre et novembre.",
+          "trap": "Le 1er septembre marque l'entrée en vigueur des ajustements, pas une décision définitive ; l'enquête se termine le 30 novembre, bien avant janvier."
+        }
+      ]
+    }
+  ]
+}

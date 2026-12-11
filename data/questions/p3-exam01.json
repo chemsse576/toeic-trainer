@@ -1,0 +1,688 @@
+{
+  "items": [
+    {
+      "id": "p3-ex01-001",
+      "part": 3,
+      "level": 600,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["office"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Hi, Marcus. I just noticed that the large conference room is booked for the whole afternoon on Tuesday. I had reserved it for the client presentation at two."},
+            {"speaker": "M1", "text": "Oh, that's my booking. The regional directors are visiting, and I need a room with video conferencing for their meeting."},
+            {"speaker": "W1", "text": "Hmm, the small room has a screen, but it only seats eight. We're expecting twelve people."},
+            {"speaker": "M1", "text": "What if I take the small room instead? There'll only be five of us, and we can connect a laptop to the screen."},
+            {"speaker": "W1", "text": "Are you sure? That would really help. I'll go ahead and switch the bookings in the system."},
+            {"speaker": "M1", "text": "No problem. Just let me know if the equipment in there needs setting up beforehand."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-001-q1",
+          "qtype": "main-idea",
+          "stem": "What is the conversation mainly about?",
+          "choices": ["A delayed client presentation", "A conflict over a meeting room", "The arrival of regional directors", "Broken video equipment"],
+          "answer": 1,
+          "explanation": "La femme constate que la grande salle est réservée alors qu'elle en avait besoin : les deux collègues règlent un conflit de réservation.",
+          "trap": "La présentation n'est pas retardée et l'équipement fonctionne ; la visite des directeurs n'est que le contexte."
+        },
+        {
+          "id": "p3-ex01-001-q2",
+          "qtype": "detail",
+          "stem": "Why does the woman need the large room?",
+          "choices": ["It has video conferencing", "It is close to her office", "It can seat more people", "It has better lighting"],
+          "answer": 2,
+          "explanation": "Elle explique que la petite salle « only seats eight » alors qu'elle attend douze personnes.",
+          "trap": "La visioconférence est le besoin de l'homme, pas celui de la femme."
+        },
+        {
+          "id": "p3-ex01-001-q3",
+          "qtype": "next-action",
+          "stem": "What will the woman most likely do next?",
+          "choices": ["Reschedule her presentation", "Change the room reservations", "Order new equipment", "Contact the regional directors"],
+          "answer": 1,
+          "explanation": "Elle conclut : « I'll go ahead and switch the bookings in the system ».",
+          "trap": "La présentation reste à deux heures mardi ; seule la salle change."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-002",
+      "part": 3,
+      "level": 600,
+      "pool": "exam-01",
+      "accent": "UK",
+      "tags": ["retail"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "M1", "text": "Good morning. I'd like to return this coffee maker. It was a gift, and I already have one."},
+            {"speaker": "W1", "text": "No problem. Do you have the receipt, by any chance?"},
+            {"speaker": "M1", "text": "I'm afraid not. My sister bought it, and she's away travelling at the moment."},
+            {"speaker": "W1", "text": "That's all right. Without a receipt, I can't give you a cash refund, but I can offer you store credit for the current price, which is forty-five pounds."},
+            {"speaker": "M1", "text": "That's fine. Actually, I was looking at the electric kettles over there. Could I use the credit towards one of those today?"},
+            {"speaker": "W1", "text": "Certainly. Pick the one you want and bring it to the till. I'll process everything together."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-002-q1",
+          "qtype": "main-idea",
+          "stem": "Why is the man at the store?",
+          "choices": ["To buy a gift for his sister", "To return an item", "To complain about a product", "To collect an online order"],
+          "answer": 1,
+          "explanation": "Il annonce d'emblée « I'd like to return this coffee maker ».",
+          "trap": "Le cadeau venait de sa sœur ; il n'en achète pas un pour elle."
+        },
+        {
+          "id": "p3-ex01-002-q2",
+          "qtype": "detail",
+          "stem": "What does the woman say about the refund?",
+          "choices": ["It will be sent by post", "It can only be given as store credit", "It requires the sister's signature", "It will take forty-five days"],
+          "answer": 1,
+          "explanation": "Sans ticket, « I can't give you a cash refund, but I can offer you store credit ».",
+          "trap": "Quarante-cinq est le montant en livres, pas un nombre de jours."
+        },
+        {
+          "id": "p3-ex01-002-q3",
+          "qtype": "next-action",
+          "stem": "What will the man most likely do next?",
+          "choices": ["Call his sister", "Choose a new appliance", "Look for his receipt", "Leave the store"],
+          "answer": 1,
+          "explanation": "Il veut utiliser le crédit pour une bouilloire et la vendeuse lui dit « Pick the one you want and bring it to the till ».",
+          "trap": "Sa sœur est en voyage et il n'a pas le ticket ; il ne cherche ni l'un ni l'autre."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-003",
+      "part": 3,
+      "level": 600,
+      "pool": "exam-01",
+      "accent": "CA",
+      "tags": ["restaurant", "events"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Hi, this is Jenna Pak from Northfield Insurance. We're planning a lunch for our staff on the twenty-sixth, about forty people."},
+            {"speaker": "M1", "text": "Thanks for calling. We have four office packages. Did you have a budget in mind?"},
+            {"speaker": "W1", "text": "Around a thousand dollars in total. We'd like a hot meal, but nothing too formal. People will be eating at their desks."},
+            {"speaker": "M1", "text": "In that case, I'd suggest the hot buffet package without dessert. That keeps you under your budget, and we can add a fruit platter for just a bit more."},
+            {"speaker": "W1", "text": "That sounds good. Could you e-mail me a quote with the fruit platter included?"},
+            {"speaker": "M1", "text": "Of course. I'll send it over within the hour."}
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Maple Leaf Catering - Office packages (per person)",
+        "columns": ["Package", "Includes", "Price"],
+        "rows": [
+          ["Bronze", "Sandwiches and salad", "$14"],
+          ["Silver", "Hot buffet, two sides", "$22"],
+          ["Gold", "Hot buffet, two sides, dessert", "$28"],
+          ["Platinum", "Three-course plated meal", "$40"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p3-ex01-003-q1",
+          "qtype": "main-idea",
+          "stem": "Why is the woman calling?",
+          "choices": ["To cancel a reservation", "To order food for a company event", "To apply for a job at the restaurant", "To ask about dessert options"],
+          "answer": 1,
+          "explanation": "Elle explique « We're planning a lunch for our staff... about forty people » : elle commande un repas pour son entreprise.",
+          "trap": "Le dessert est seulement un élément exclu du forfait ; ce n'est pas l'objet de l'appel."
+        },
+        {
+          "id": "p3-ex01-003-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Which package does the man recommend?",
+          "choices": ["Bronze", "Silver", "Gold", "Platinum"],
+          "answer": 1,
+          "explanation": "Il propose « the hot buffet package without dessert » : c'est Silver, à 22 dollars, soit 880 dollars pour quarante personnes, sous les mille dollars.",
+          "trap": "Gold est aussi un buffet chaud mais inclut le dessert et dépasserait le budget (1 120 dollars)."
+        },
+        {
+          "id": "p3-ex01-003-q3",
+          "qtype": "next-action",
+          "stem": "What will the man most likely do next?",
+          "choices": ["Prepare a fruit platter", "Send a price estimate", "Visit the woman's office", "Call the woman back on the twenty-sixth"],
+          "answer": 1,
+          "explanation": "La femme demande un devis par e-mail et il répond « I'll send it over within the hour ».",
+          "trap": "Le plateau de fruits sera préparé pour le vingt-six, pas tout de suite ; aucun rappel téléphonique n'est prévu."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-004",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["technology", "marketing"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "M1", "text": "Hi, Leila. I'm calling about the new website launch. The development team says the payment module failed two of the security tests yesterday."},
+            {"speaker": "W1", "text": "I was afraid of that. They flagged a possible issue last week, but I thought it had been resolved. How long will it take to fix?"},
+            {"speaker": "M1", "text": "At least five working days, including retesting. That pushes us past the launch date we announced to customers."},
+            {"speaker": "W1", "text": "We can't launch with a payment system that isn't secure. Let's move the date to the fifteenth and tell customers now rather than later."},
+            {"speaker": "M1", "text": "Agreed. I'll draft an announcement for the newsletter. Can you let the sales team know so they're not caught off guard?"},
+            {"speaker": "W1", "text": "I'll do that right after this call."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-004-q1",
+          "qtype": "main-idea",
+          "stem": "What is the conversation mainly about?",
+          "choices": ["A problem with a company's product launch", "A security breach at a bank", "Hiring a new development team", "A customer complaint about payments"],
+          "answer": 0,
+          "explanation": "L'homme appelle « about the new website launch » : un module a échoué aux tests et le lancement doit être repoussé.",
+          "trap": "Il s'agit de tests de sécurité échoués, pas d'une intrusion réelle ; aucun client ne s'est plaint."
+        },
+        {
+          "id": "p3-ex01-004-q2",
+          "qtype": "intent",
+          "stem": "Why does the woman say, \"I was afraid of that\"?",
+          "choices": ["She is frightened by the security report", "She suspected the problem had not been solved", "She does not trust the development team", "She thinks the launch date is too early"],
+          "answer": 1,
+          "explanation": "Elle enchaîne : « They flagged a possible issue last week, but I thought it had been resolved » ; la nouvelle confirme une crainte qu'elle avait déjà.",
+          "trap": "« Afraid » n'exprime pas la peur ici mais un pressentiment confirmé."
+        },
+        {
+          "id": "p3-ex01-004-q3",
+          "qtype": "detail",
+          "stem": "What does the man ask the woman to do?",
+          "choices": ["Rewrite the newsletter", "Inform the sales department", "Postpone the security tests", "Contact the customers directly"],
+          "answer": 1,
+          "explanation": "Il demande : « Can you let the sales team know so they're not caught off guard? ».",
+          "trap": "C'est lui qui rédige l'annonce de la newsletter destinée aux clients."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-005",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "AU",
+      "tags": ["travel", "transport"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Welcome to Coastline Car Hire. Do you have a reservation?"},
+            {"speaker": "M1", "text": "Yes, under Otani. I booked a compact for three days, but it turns out I'll have to drive to Newcastle as well. Could I upgrade to something larger?"},
+            {"speaker": "W1", "text": "Let me check. We've got a mid-size sedan for an extra twenty-five dollars a day, or a small SUV for forty more."},
+            {"speaker": "M1", "text": "The sedan will do. I'm carrying a couple of boxes of brochures, nothing bulky."},
+            {"speaker": "W1", "text": "Right. The sedan also has unlimited kilometres, which the compact doesn't, so that suits your longer trip."},
+            {"speaker": "M1", "text": "Even better. Can I return it at your airport branch instead?"},
+            {"speaker": "W1", "text": "It is possible, though there's a one-way fee of thirty dollars. I'll add that to your agreement."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-005-q1",
+          "qtype": "main-idea",
+          "stem": "Where does the conversation most likely take place?",
+          "choices": ["At an airport check-in counter", "At a vehicle rental agency", "At a hotel reception desk", "At a travel agency"],
+          "answer": 1,
+          "explanation": "« Car Hire », réservation d'une compacte, surclassement vers une berline : c'est une agence de location de voitures.",
+          "trap": "L'aéroport n'est que le lieu de restitution souhaité, pas le lieu de la conversation."
+        },
+        {
+          "id": "p3-ex01-005-q2",
+          "qtype": "detail",
+          "stem": "Why does the man want a different vehicle?",
+          "choices": ["He is traveling with more people", "He has to make a longer journey", "The compact car has a mechanical problem", "He prefers an SUV"],
+          "answer": 1,
+          "explanation": "Il explique « it turns out I'll have to drive to Newcastle as well », d'où la demande de surclassement.",
+          "trap": "Il refuse le SUV et ne transporte que des cartons de brochures, pas des passagers."
+        },
+        {
+          "id": "p3-ex01-005-q3",
+          "qtype": "inference",
+          "stem": "What does the woman imply about the compact car?",
+          "choices": ["It is not available today", "It has a limit on distance", "It costs more than the sedan", "It cannot be returned at the airport"],
+          "answer": 1,
+          "explanation": "Elle dit que la berline a « unlimited kilometres, which the compact doesn't » : la compacte a donc un kilométrage limité.",
+          "trap": "La compacte est moins chère que la berline, et la restitution à l'aéroport concerne tous les véhicules moyennant trente dollars."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-006",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["hr"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Thanks for coming, Dev, Carla. Let's talk about the summer internship. We've got budget for one position, and both your departments requested an intern."},
+            {"speaker": "M1", "text": "Marketing could really use the help. We've got the product launch in July, and the social media workload will double."},
+            {"speaker": "W1", "text": "And design, Carla?"},
+            {"speaker": "W2", "text": "Same story, honestly. We're redoing the entire packaging line. But I could manage with someone two days a week."},
+            {"speaker": "M1", "text": "Then why don't we share? Three days in marketing, two in design. The intern gets broader experience, and we both get support."},
+            {"speaker": "W1", "text": "I like that. It'd also look good in the job posting. Let's write up a combined description, and I'll post it by Friday."},
+            {"speaker": "W2", "text": "I'll send you the design tasks tonight."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-006-q1",
+          "qtype": "main-idea",
+          "stem": "What are the speakers mainly discussing?",
+          "choices": ["A product launch in July", "How to allocate an internship position", "A new packaging design", "Changes to the hiring budget"],
+          "answer": 1,
+          "explanation": "La première femme pose le problème : « budget for one position, and both your departments requested an intern ».",
+          "trap": "Le lancement et l'emballage justifient les besoins de chaque service, mais ne sont pas le sujet de la réunion."
+        },
+        {
+          "id": "p3-ex01-006-q2",
+          "qtype": "detail",
+          "stem": "Why does the man need extra help?",
+          "choices": ["His department is moving offices", "A product launch will increase his workload", "He is redesigning the company's packaging", "Two of his staff are on leave"],
+          "answer": 1,
+          "explanation": "Il explique : « We've got the product launch in July, and the social media workload will double ».",
+          "trap": "La refonte de l'emballage est le projet du service design, pas du sien."
+        },
+        {
+          "id": "p3-ex01-006-q3",
+          "qtype": "next-action",
+          "stem": "What will the first woman do by Friday?",
+          "choices": ["Interview candidates", "Publish a job advertisement", "Approve additional budget", "Finalize the packaging design"],
+          "answer": 1,
+          "explanation": "Elle conclut : « Let's write up a combined description, and I'll post it by Friday ».",
+          "trap": "Le budget ne change pas (un seul poste) ; les entretiens viendront après la publication."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-007",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "UK",
+      "tags": ["manufacturing"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "M1", "text": "Hannah, I've just had a call from Mr. Comeau. He's been asked to attend a training course next week and won't be able to do his inspections."},
+            {"speaker": "W1", "text": "Both of them? That's a problem. The assembly hall one is the day after tomorrow, and we've already stopped the line for it."},
+            {"speaker": "M1", "text": "He can still do the first one. It's the second one that clashes with his course."},
+            {"speaker": "W1", "text": "Right. Could Ms. Ghorbani cover it? She's done warehouse inspections before."},
+            {"speaker": "M1", "text": "She's free that day, but she'd need the updated checklist. The old one doesn't include the new racking system."},
+            {"speaker": "W1", "text": "I'll print the new version and leave it in her tray this afternoon. Can you let Mr. Comeau know we've sorted it?"},
+            {"speaker": "M1", "text": "Will do."}
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Annual safety inspections - Plant 2",
+        "columns": ["Area", "Inspector", "Date"],
+        "rows": [
+          ["Assembly hall", "R. Comeau", "4 March"],
+          ["Paint shop", "L. Ghorbani", "6 March"],
+          ["Warehouse", "R. Comeau", "11 March"],
+          ["Loading bay", "S. Phan", "13 March"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p3-ex01-007-q1",
+          "qtype": "main-idea",
+          "stem": "Where do the speakers most likely work?",
+          "choices": ["At a training centre", "At a manufacturing facility", "At an insurance company", "At a shipping port"],
+          "answer": 1,
+          "explanation": "Hall d'assemblage, ligne arrêtée, entrepôt, rayonnages : les locuteurs travaillent dans une usine.",
+          "trap": "La formation est celle que suit Mr. Comeau, pas le lieu de travail."
+        },
+        {
+          "id": "p3-ex01-007-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Which inspection will Ms. Ghorbani most likely take over?",
+          "choices": ["Assembly hall", "Paint shop", "Warehouse", "Loading bay"],
+          "answer": 2,
+          "explanation": "Mr. Comeau garde « the first one » et c'est « the second one » qui pose problème : sa deuxième inspection dans le tableau est l'entrepôt, le 11 mars.",
+          "trap": "Le hall d'assemblage est la première inspection de Comeau, qu'il assure encore ; l'atelier peinture est déjà celui de Ghorbani."
+        },
+        {
+          "id": "p3-ex01-007-q3",
+          "qtype": "next-action",
+          "stem": "What will the woman do this afternoon?",
+          "choices": ["Stop the assembly line", "Attend a training course", "Provide a revised document", "Call Mr. Comeau"],
+          "answer": 2,
+          "explanation": "Elle dit : « I'll print the new version and leave it in her tray this afternoon », à propos de la liste de contrôle mise à jour.",
+          "trap": "C'est l'homme qui doit prévenir Mr. Comeau, et la ligne est déjà arrêtée."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-008",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["health"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Hi, I'm here to pick up a prescription for Elena Benavidez."},
+            {"speaker": "M1", "text": "Let me check. Here it is. That'll be eighty-six dollars."},
+            {"speaker": "W1", "text": "Eighty-six? That doesn't add up. I've been getting this medication for two years, and it's always been a fifteen-dollar copay."},
+            {"speaker": "M1", "text": "Hmm, let me look again. It seems your insurance claim was rejected. Sometimes that happens when the policy number changes at the start of the year."},
+            {"speaker": "W1", "text": "Oh, that could be it. My employer switched providers in January, and I did get a new card."},
+            {"speaker": "M1", "text": "If you have it with you, I can update your file and resubmit the claim. It only takes a minute."},
+            {"speaker": "W1", "text": "Yes, it's right here in my wallet."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-008-q1",
+          "qtype": "main-idea",
+          "stem": "Where does the conversation most likely take place?",
+          "choices": ["At a doctor's office", "At a pharmacy", "At an insurance company", "At a bank"],
+          "answer": 1,
+          "explanation": "La femme vient « pick up a prescription » et paie un médicament : on est dans une pharmacie.",
+          "trap": "L'assurance est au cœur du problème, mais l'homme n'est pas assureur ; il resoumet la demande au nom de la cliente."
+        },
+        {
+          "id": "p3-ex01-008-q2",
+          "qtype": "intent",
+          "stem": "Why does the woman say, \"That doesn't add up\"?",
+          "choices": ["She cannot afford the medication", "She believes the amount is wrong", "She wants to pay in installments", "She thinks the man is being rude"],
+          "answer": 1,
+          "explanation": "Elle compare avec son habitude : « it's always been a fifteen-dollar copay ». Le montant lui paraît incohérent.",
+          "trap": "Elle ne parle pas de ses moyens financiers mais d'une incohérence par rapport au prix habituel."
+        },
+        {
+          "id": "p3-ex01-008-q3",
+          "qtype": "detail",
+          "stem": "According to the woman, what happened in January?",
+          "choices": ["She started a new medication", "Her company changed insurance providers", "She moved to a new address", "She lost her insurance card"],
+          "answer": 1,
+          "explanation": "Elle se souvient : « My employer switched providers in January, and I did get a new card ».",
+          "trap": "Elle a reçu une nouvelle carte, elle ne l'a pas perdue ; le médicament est le même depuis deux ans."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-009",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "CA",
+      "tags": ["real-estate", "office"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "M1", "text": "Ms. Pak, thanks for meeting me. Your lease on the fourth-floor suite expires in August, and the owner is prepared to renew for another five years."},
+            {"speaker": "W1", "text": "We'd like to stay, but five years is longer than we're comfortable with. Our headcount has grown thirty percent, and we may need more space before then."},
+            {"speaker": "M1", "text": "I understand. What about a three-year term with a first right of refusal on the adjacent suite if it becomes available?"},
+            {"speaker": "W1", "text": "That's more like it. Would the rent stay the same?"},
+            {"speaker": "M1", "text": "A modest increase, roughly two percent a year, in line with the other tenants."},
+            {"speaker": "W1", "text": "I'll need to run that by our finance director, but I think it's workable. Could you put the terms in writing?"}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-009-q1",
+          "qtype": "main-idea",
+          "stem": "Who most likely is the man?",
+          "choices": ["A finance director", "A property leasing agent", "A building inspector", "An office furniture supplier"],
+          "answer": 1,
+          "explanation": "Il parle au nom du propriétaire (« the owner is prepared to renew ») et négocie bail et loyer : c'est un agent immobilier.",
+          "trap": "Le directeur financier est la personne que la femme doit consulter, pas l'homme."
+        },
+        {
+          "id": "p3-ex01-009-q2",
+          "qtype": "detail",
+          "stem": "Why is the woman hesitant about the offer?",
+          "choices": ["The rent is too high", "Her company may outgrow the space", "The building needs repairs", "The lease ends too soon"],
+          "answer": 1,
+          "explanation": "Elle explique : « Our headcount has grown thirty percent, and we may need more space before then ».",
+          "trap": "Le loyer n'est discuté qu'ensuite, et la hausse de deux pour cent ne la fait pas reculer."
+        },
+        {
+          "id": "p3-ex01-009-q3",
+          "qtype": "next-action",
+          "stem": "What will the woman most likely do next?",
+          "choices": ["Sign the new lease", "Consult a colleague", "Look at the adjacent suite", "Negotiate a lower rent"],
+          "answer": 1,
+          "explanation": "Elle précise : « I'll need to run that by our finance director » avant de s'engager.",
+          "trap": "Elle demande les conditions par écrit, elle ne signe pas encore ; la suite voisine n'est pas disponible."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-010",
+      "part": 3,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["transport"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Dispatch, this is Rosa. The truck for the Denver route has a cracked windshield, and the mechanic says it can't go out until it's replaced tomorrow."},
+            {"speaker": "M1", "text": "Tomorrow's too late. Those pallets are refrigerated goods for a supermarket chain. If they're not on shelves by Thursday morning, we eat the cost."},
+            {"speaker": "W1", "text": "I know. There's a smaller truck free, but it only takes about two thirds of the load."},
+            {"speaker": "M1", "text": "Then let's send it with the perishable items first, and I'll see if Pueblo Freight can carry the rest. They owe us a favor."},
+            {"speaker": "W1", "text": "Okay. I'll start reloading now. Can you call the client and warn them part of the shipment may be a few hours late?"},
+            {"speaker": "M1", "text": "I'll do that right away."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-010-q1",
+          "qtype": "main-idea",
+          "stem": "Where do the speakers most likely work?",
+          "choices": ["At a supermarket", "At a trucking company", "At an auto repair shop", "At a food processing plant"],
+          "answer": 1,
+          "explanation": "Dispatch, camions, palettes, tournée vers Denver : les locuteurs travaillent dans une entreprise de transport routier.",
+          "trap": "Le supermarché est le client, et le mécanicien n'est qu'un intervenant mentionné."
+        },
+        {
+          "id": "p3-ex01-010-q2",
+          "qtype": "detail",
+          "stem": "What problem does the woman report?",
+          "choices": ["A truck has been damaged", "A driver is unavailable", "A shipment was refused by the client", "The refrigeration unit has failed"],
+          "answer": 0,
+          "explanation": "Elle signale que le camion « has a cracked windshield » et ne peut pas partir.",
+          "trap": "Les marchandises sont réfrigérées, mais c'est le pare-brise qui est en cause, pas le système de froid."
+        },
+        {
+          "id": "p3-ex01-010-q3",
+          "qtype": "next-action",
+          "stem": "What will the woman most likely do next?",
+          "choices": ["Drive to Denver", "Move cargo onto another truck", "Replace the windshield", "Phone the supermarket"],
+          "answer": 1,
+          "explanation": "Elle annonce « I'll start reloading now » pour transférer les produits périssables dans le petit camion.",
+          "trap": "C'est l'homme qui appelle le client, et le pare-brise sera remplacé par le mécanicien."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-011",
+      "part": 3,
+      "level": 900,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["finance"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "M1", "text": "Okay, the investor presentation is Thursday. Nadia, where are we on the revenue slides?"},
+            {"speaker": "W1", "text": "Nearly done. One thing worries me, though: the third-quarter margin dipped because of the warehouse relocation. Investors are going to zero in on that."},
+            {"speaker": "M2", "text": "We shouldn't bury it. If we flag it ourselves and show the fourth-quarter recovery, it looks like we're on top of things."},
+            {"speaker": "M1", "text": "I agree with Tomas. Put the dip and the explanation on the same slide, with the projected savings from the new site next to it."},
+            {"speaker": "W1", "text": "That's fair. I'll need the final savings figure from operations, though. They've been promising it for a week."},
+            {"speaker": "M2", "text": "Leave that with me. I'll walk over there this afternoon and not come back without it."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-011-q1",
+          "qtype": "main-idea",
+          "stem": "What are the speakers preparing for?",
+          "choices": ["A warehouse inspection", "A presentation to investors", "A quarterly staff meeting", "A product launch"],
+          "answer": 1,
+          "explanation": "Le premier homme ouvre avec « the investor presentation is Thursday » et la discussion porte sur les diapositives.",
+          "trap": "L'entrepôt n'est mentionné que comme cause de la baisse de marge."
+        },
+        {
+          "id": "p3-ex01-011-q2",
+          "qtype": "detail",
+          "stem": "What is the woman concerned about?",
+          "choices": ["A delay in the warehouse relocation", "A temporary decrease in profits", "Missing fourth-quarter data", "The length of the presentation"],
+          "answer": 1,
+          "explanation": "Elle s'inquiète que « the third-quarter margin dipped » et que les investisseurs s'y attardent.",
+          "trap": "Les données manquantes concernent les économies prévues, pas le quatrième trimestre, et c'est un point secondaire."
+        },
+        {
+          "id": "p3-ex01-011-q3",
+          "qtype": "next-action",
+          "stem": "What does one of the men offer to do?",
+          "choices": ["Redesign the slides", "Postpone the presentation", "Get information from another department", "Visit the new warehouse"],
+          "answer": 2,
+          "explanation": "Tomas dit « Leave that with me. I'll walk over there this afternoon » pour obtenir le chiffre auprès des opérations.",
+          "trap": "Il se rend au service des opérations, pas au nouvel entrepôt ; les diapositives restent à la charge de Nadia."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-012",
+      "part": 3,
+      "level": 900,
+      "pool": "exam-01",
+      "accent": "AU",
+      "tags": ["marketing", "travel"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "W1", "text": "Have you seen the focus group feedback on the new logo? Most found it modern, but nearly a third said it looked like a bank."},
+            {"speaker": "M1", "text": "A bank? We're a travel company. That's exactly the association we're trying to get away from."},
+            {"speaker": "W1", "text": "I know. The designers suggest keeping the shape but warming up the colours: more orange, less navy."},
+            {"speaker": "M1", "text": "Easier said than done. The navy is on every brochure, every uniform, every vehicle we own. Changing it would cost a fortune."},
+            {"speaker": "W1", "text": "Not all at once. We could roll it out in phases, starting with digital channels, and replace physical materials as they wear out."},
+            {"speaker": "M1", "text": "A phased approach could work. Draft a timeline, and we'll take it to the board next month."}
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-ex01-012-q1",
+          "qtype": "main-idea",
+          "stem": "What are the speakers mainly discussing?",
+          "choices": ["A merger with a bank", "Changes to a company's visual identity", "The results of a travel survey", "The cost of new uniforms"],
+          "answer": 1,
+          "explanation": "Logo, couleurs, brochures et uniformes : les locuteurs discutent de l'évolution de l'image de marque de leur entreprise.",
+          "trap": "La banque n'est qu'une impression des participants ; les uniformes ne sont qu'un exemple de support à changer."
+        },
+        {
+          "id": "p3-ex01-012-q2",
+          "qtype": "intent",
+          "stem": "Why does the man say, \"Easier said than done\"?",
+          "choices": ["He thinks the designers are not qualified", "He believes the change would be difficult to carry out", "He disagrees with the focus group results", "He wants the woman to explain more clearly"],
+          "answer": 1,
+          "explanation": "Il énumère aussitôt tous les supports concernés et conclut « Changing it would cost a fortune » : le changement est plus dur à faire qu'à dire.",
+          "trap": "Il ne critique ni les designers ni les résultats ; il souligne la difficulté pratique."
+        },
+        {
+          "id": "p3-ex01-012-q3",
+          "qtype": "detail",
+          "stem": "What does the woman propose?",
+          "choices": ["Hiring new designers", "Introducing the change gradually", "Keeping the current navy colour", "Conducting more focus groups"],
+          "answer": 1,
+          "explanation": "Elle suggère « roll it out in phases, starting with digital channels » : une mise en place progressive.",
+          "trap": "Le bleu marine est justement ce qu'il faut réduire ; il n'est pas question de le conserver."
+        }
+      ]
+    },
+    {
+      "id": "p3-ex01-013",
+      "part": 3,
+      "level": 900,
+      "pool": "exam-01",
+      "accent": "UK",
+      "tags": ["education", "hr"],
+      "passages": [
+        {
+          "type": "conversation",
+          "lines": [
+            {"speaker": "M1", "text": "Ms. Annesly, I've looked at the leadership day programme. I'd like to attend, but I've got a supplier meeting I can't move from noon until two."},
+            {"speaker": "W1", "text": "That's a shame, as the afternoon sessions are the ones you asked for. Which did you have in mind?"},
+            {"speaker": "M1", "text": "The one on negotiation, mainly. It's directly relevant to the contract talks we've got coming up in June."},
+            {"speaker": "W1", "text": "Well, that one starts at half past one, so you'd miss the first half hour, and the trainer won't admit latecomers."},
+            {"speaker": "M1", "text": "Then I suppose I'll have to settle for the last session of the day. Budgeting isn't my strongest area anyway."},
+            {"speaker": "W1", "text": "Actually, that one's nearly full. I'll put your name down now before the places go."}
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Leadership Development Day - 12 May",
+        "columns": ["Time", "Session", "Room"],
+        "rows": [
+          ["9:00 - 10:30", "Giving Effective Feedback", "Room A"],
+          ["10:45 - 12:15", "Managing Remote Teams", "Room B"],
+          ["13:30 - 15:00", "Negotiation Skills", "Room A"],
+          ["15:15 - 16:45", "Budget Planning for Managers", "Room C"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p3-ex01-013-q1",
+          "qtype": "main-idea",
+          "stem": "What is the conversation mainly about?",
+          "choices": ["Rescheduling a supplier meeting", "Choosing a training session to attend", "Hiring a new trainer", "Negotiating a contract"],
+          "answer": 1,
+          "explanation": "L'homme veut assister à la journée de formation malgré une réunion fixe ; les deux cherchent la session compatible avec son emploi du temps.",
+          "trap": "La réunion fournisseur ne peut pas être déplacée (« I can't move »), et la négociation est le thème d'une session, pas l'objet de l'échange."
+        },
+        {
+          "id": "p3-ex01-013-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Where will the man most likely go on the afternoon of 12 May?",
+          "choices": ["Room A", "Room B", "Room C", "The supplier's office"],
+          "answer": 2,
+          "explanation": "Il se rabat sur « the last session of the day », sur le budget : d'après le tableau, elle a lieu en Room C.",
+          "trap": "La session de négociation en Room A commence à 13 h 30, alors qu'il est en réunion jusqu'à 14 h et que le formateur refuse les retardataires."
+        },
+        {
+          "id": "p3-ex01-013-q3",
+          "qtype": "next-action",
+          "stem": "What will the woman most likely do next?",
+          "choices": ["Contact the trainer", "Register the man for a session", "Move the supplier meeting", "Print the programme"],
+          "answer": 1,
+          "explanation": "Elle conclut : « I'll put your name down now before the places go ».",
+          "trap": "Elle n'intervient pas auprès du formateur ni sur la réunion fournisseur ; elle inscrit simplement l'homme."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "questions": [
+    "data/questions/p1-exam01.json",
+    "data/questions/p1-prac.json",
+    "data/questions/p2-exam01.json",
+    "data/questions/p2-prac.json",
+    "data/questions/p3-exam01.json",
+    "data/questions/p3-prac.json",
+    "data/questions/p4-exam01.json",
+    "data/questions/p4-prac.json",
+    "data/questions/p5-exam01.json",
+    "data/questions/p5-prac-400.json",
+    "data/questions/p5-prac-600.json",
+    "data/questions/p5-prac-800.json",
+    "data/questions/p5-prac-900.json",
+    "data/questions/p6-exam01.json",
+    "data/questions/p6-prac.json",
+    "data/questions/p7-exam01-multi.json",
+    "data/questions/p7-exam01-single.json",
+    "data/questions/p7-prac-multi.json",
+    "data/questions/p7-prac-single.json"
+  ],
+  "vocab": [
+    "data/vocab/business.json",
+    "data/vocab/finance.json",
+    "data/vocab/hr.json",
+    "data/vocab/marketing.json",
+    "data/vocab/technology.json",
+    "data/vocab/travel.json"
+  ],
+  "sheets": [
+    "data/sheets/grammar-articles-quantifiers.json",
+    "data/sheets/grammar-comparatives.json",
+    "data/sheets/grammar-conjunctions.json",
+    "data/sheets/grammar-gerund-infinitive.json",
+    "data/sheets/grammar-modals.json",
+    "data/sheets/grammar-passive.json",
+    "data/sheets/grammar-prepositions.json",
+    "data/sheets/grammar-pronouns-relatives.json",
+    "data/sheets/grammar-verb-tense.json",
+    "data/sheets/grammar-word-form.json",
+    "data/sheets/method-part1.json",
+    "data/sheets/method-part2.json",
+    "data/sheets/method-part3.json",
+    "data/sheets/method-part4.json",
+    "data/sheets/method-part5.json",
+    "data/sheets/method-part6.json",
+    "data/sheets/method-part7.json",
+    "data/sheets/method-time.json"
+  ],
+  "exams": [
+    {
+      "id": "exam-01",
+      "title": "Examen blanc 1",
+      "pool": "exam-01"
+    }
+  ]
+}

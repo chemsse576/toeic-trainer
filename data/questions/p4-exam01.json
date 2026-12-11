@@ -1,0 +1,514 @@
+{
+  "items": [
+    {
+      "id": "p4-ex01-001",
+      "part": 4,
+      "level": 600,
+      "pool": "exam-01",
+      "accent": "UK",
+      "tags": ["transport"],
+      "talkType": "announcement",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Good evening, passengers. This is a platform announcement for the six fifty-two service to Castleford." },
+            { "speaker": "M1", "text": "Because of a signal failure near Hartley Junction, this train will depart approximately twenty minutes late. We expect it to leave from platform four, not platform two as shown on the departure boards." },
+            { "speaker": "M1", "text": "If you're traveling to Hartley or Westbrook, a replacement bus is now waiting outside the main entrance, and it'll get you there faster than waiting for this train." },
+            { "speaker": "M1", "text": "Customers holding advance tickets may use them on any later service tonight. Please speak to staff in the ticket hall if you need help. We're sorry for the disruption to your journey." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-001-q1",
+          "qtype": "main-idea",
+          "stem": "Where is the announcement being made?",
+          "choices": ["At an airport", "At a railway station", "At a bus depot", "On a ferry"],
+          "answer": 1,
+          "explanation": "« platform announcement », « this train », « departure boards » : on est dans une gare.",
+          "trap": "Le « replacement bus » est une solution de secours, pas le lieu de l'annonce."
+        },
+        {
+          "id": "p4-ex01-001-q2",
+          "qtype": "detail",
+          "stem": "What has changed about the six fifty-two service?",
+          "choices": ["Its destination", "Its departure platform", "Its ticket price", "Its number of stops"],
+          "answer": 1,
+          "explanation": "« leave from platform four, not platform two » : le quai de départ a changé, en plus du retard.",
+          "trap": "Castleford reste la destination ; « Hartley Junction » est seulement le lieu de la panne."
+        },
+        {
+          "id": "p4-ex01-001-q3",
+          "qtype": "next-action",
+          "stem": "What are passengers going to Hartley advised to do?",
+          "choices": ["Wait on platform two", "Take a bus instead", "Buy a new ticket", "Go to the ticket hall"],
+          "answer": 1,
+          "explanation": "« a replacement bus is now waiting outside the main entrance, and it'll get you there faster » : on leur conseille le bus.",
+          "trap": "Le « ticket hall » est pour ceux qui ont besoin d'aide, pas une consigne pour les voyageurs vers Hartley."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-002",
+      "part": 4,
+      "level": 600,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["retail"],
+      "talkType": "telephone message",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Hi, this message is for Jordan Lee. This is Amara from Brightwood Furniture calling about your order number seven three one nine." },
+            { "speaker": "W1", "text": "The oak bookshelf you ordered is ready, but the matching desk is on back order, and the supplier says it won't be here until the twenty-second. That's about ten days later than we promised." },
+            { "speaker": "W1", "text": "We can deliver the bookshelf this Saturday as planned and bring the desk later at no extra charge. Or, if you'd rather, we can hold everything and deliver both pieces together on the twenty-third." },
+            { "speaker": "W1", "text": "Please call us back at five five five, four four zero eight, and let us know which option you prefer. We need to hear from you by Thursday to keep the Saturday slot. Thanks so much." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-002-q1",
+          "qtype": "main-idea",
+          "stem": "What is the purpose of the message?",
+          "choices": ["To confirm a payment", "To report a delay with part of an order", "To offer a discount on furniture", "To schedule a store visit"],
+          "answer": 1,
+          "explanation": "« the matching desk is on back order ... ten days later than we promised » : une partie de la commande est retardée.",
+          "trap": "« no extra charge » n'est pas une remise, c'est l'absence de frais supplémentaires pour la seconde livraison."
+        },
+        {
+          "id": "p4-ex01-002-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker offer to do?",
+          "choices": ["Refund the cost of the desk", "Deliver the items separately at no additional cost", "Replace the desk with a different model", "Give a discount for the inconvenience"],
+          "answer": 1,
+          "explanation": "« deliver the bookshelf this Saturday ... and bring the desk later at no extra charge » : deux livraisons sans frais en plus.",
+          "trap": "Aucun remboursement ni changement de modèle n'est proposé, seulement deux options de livraison."
+        },
+        {
+          "id": "p4-ex01-002-q3",
+          "qtype": "next-action",
+          "stem": "Why should Jordan Lee call back by Thursday?",
+          "choices": ["To pay the remaining balance", "To keep a delivery appointment", "To cancel the order", "To choose a different bookshelf"],
+          "answer": 1,
+          "explanation": "« We need to hear from you by Thursday to keep the Saturday slot » : pour conserver le créneau de livraison du samedi.",
+          "trap": "Le « bookshelf » est prêt ; il n'est pas question d'en choisir un autre."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-003",
+      "part": 4,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["marketing"],
+      "talkType": "excerpt from a meeting",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Thanks for coming. I wanted to walk you through the early results of the Harbor Lights campaign before the client call on Thursday." },
+            { "speaker": "M1", "text": "The short version: online engagement is up thirty-two percent since launch, which is well above the twenty percent target we set in January. Click-throughs are strong too. Sales, though, have barely moved. They're up about two percent, and that's within normal seasonal variation. So, we're not there yet." },
+            { "speaker": "M1", "text": "My feeling is that the ads get attention but the landing page loses people. The form asks for nine pieces of information before anyone sees a price." },
+            { "speaker": "M1", "text": "Jun, could you draft a simplified version of that page by Wednesday? I'd like to show the client we've already identified the issue and have a fix underway." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-003-q1",
+          "qtype": "main-idea",
+          "stem": "What is the speaker mainly discussing?",
+          "choices": ["The budget for a new campaign", "The initial performance of an advertising campaign", "Plans for a client dinner", "Changes to the sales team"],
+          "answer": 1,
+          "explanation": "« the early results of the Harbor Lights campaign » : il fait le point sur les premiers résultats d'une campagne publicitaire.",
+          "trap": "« Sales » et « client » sont entendus, mais il ne parle ni d'équipe commerciale ni de dîner."
+        },
+        {
+          "id": "p4-ex01-003-q2",
+          "qtype": "intent",
+          "stem": "What does the speaker mean when he says, \"we're not there yet\"?",
+          "choices": ["The client has not arrived", "The campaign has not reached its sales goal", "The team has not finished the ads", "The meeting is not over"],
+          "answer": 1,
+          "explanation": "Juste avant, « Sales, though, have barely moved » : malgré l'engagement, l'objectif de ventes n'est pas atteint.",
+          "trap": "« there » ne désigne pas un lieu ; l'engagement en ligne dépasse déjà la cible, ce sont les ventes qui manquent."
+        },
+        {
+          "id": "p4-ex01-003-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker ask Jun to do?",
+          "choices": ["Contact the client", "Redesign a web page", "Increase the advertising budget", "Prepare a sales report"],
+          "answer": 1,
+          "explanation": "« could you draft a simplified version of that page by Wednesday? » : il lui demande de simplifier la page d'atterrissage.",
+          "trap": "C'est le speaker qui parlera au client jeudi, pas Jun."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-004",
+      "part": 4,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "CA",
+      "tags": ["travel"],
+      "talkType": "advertisement",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Tired of hotels that all look the same? At Maple Hollow Lodge, every one of our twenty-four cabins sits on the edge of Lake Serene, with its own deck and wood-burning stove." },
+            { "speaker": "W1", "text": "Spend your days hiking forest trails or paddling a canoe, included in your stay, and your evenings by the fire with a meal made from local ingredients. Our chef changes the menu weekly, so even returning guests find something new." },
+            { "speaker": "W1", "text": "We're just ninety minutes north of the city by car, and if you'd rather not drive, our shuttle meets the two o'clock train every Friday." },
+            { "speaker": "W1", "text": "Book any three-night stay before the end of September and we'll add a fourth night for free. Visit maplehollowlodge dot com, or call us. We'd love to show you around." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-004-q1",
+          "qtype": "main-idea",
+          "stem": "What is being advertised?",
+          "choices": ["A lakeside vacation property", "A hiking tour company", "A restaurant in the city", "A train service"],
+          "answer": 0,
+          "explanation": "« twenty-four cabins sits on the edge of Lake Serene », « Book any three-night stay » : un hébergement de vacances au bord d'un lac.",
+          "trap": "« hiking », « chef » et « train » sont des détails de l'offre, pas le produit principal."
+        },
+        {
+          "id": "p4-ex01-004-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say about the food?",
+          "choices": ["It is served on the cabin decks", "The menu changes regularly", "Breakfast is included in the price", "Guests can cook their own meals"],
+          "answer": 1,
+          "explanation": "« Our chef changes the menu weekly » : la carte change chaque semaine.",
+          "trap": "Ce qui est « included in your stay », c'est le canoë, pas un repas."
+        },
+        {
+          "id": "p4-ex01-004-q3",
+          "qtype": "next-action",
+          "stem": "What should listeners do to receive a free night?",
+          "choices": ["Arrive by train on a Friday", "Reserve at least three nights before a deadline", "Book through the website only", "Return for a second visit"],
+          "answer": 1,
+          "explanation": "« Book any three-night stay before the end of September and we'll add a fourth night for free » : réserver trois nuits avant fin septembre.",
+          "trap": "« returning guests » concerne le menu, et la réservation peut aussi se faire par téléphone."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-005",
+      "part": 4,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["community", "events"],
+      "talkType": "broadcast",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "And now for local news. Organizers of the Riverton Harvest Festival have confirmed that this year's event will go ahead despite the wet weather expected later this week." },
+            { "speaker": "W1", "text": "The festival was originally planned for Thursday evening, but with the forecast looking the way it does, it's been pushed back to the first completely dry day, when temperatures should reach the low seventies." },
+            { "speaker": "W1", "text": "The schedule itself hasn't changed: the farmers' market opens at ten, live music starts at noon on the main stage, and the pumpkin contest wraps things up at four." },
+            { "speaker": "W1", "text": "Parking at the fairgrounds is limited, so the city is running free shuttle buses from the library and the high school every twenty minutes. For the full program, visit the city's website. Now here's Dan with sports." }
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Four-Day Forecast - Riverton",
+        "columns": ["Day", "Weather", "High"],
+        "rows": [
+          ["Thursday", "Heavy rain", "61°F"],
+          ["Friday", "Showers", "64°F"],
+          ["Saturday", "Sunny", "72°F"],
+          ["Sunday", "Cloudy", "68°F"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p4-ex01-005-q1",
+          "qtype": "main-idea",
+          "stem": "What is the report mainly about?",
+          "choices": ["A weather warning", "A change to a community event", "The opening of a new library", "Road closures downtown"],
+          "answer": 1,
+          "explanation": "« The festival was originally planned for Thursday ... it's been pushed back » : le report d'un festival local.",
+          "trap": "La météo est la cause du report, pas le sujet du reportage ; la « library » n'est qu'un point de départ des navettes."
+        },
+        {
+          "id": "p4-ex01-005-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. When will the festival most likely take place?",
+          "choices": ["On Thursday", "On Friday", "On Saturday", "On Sunday"],
+          "answer": 2,
+          "explanation": "« the first completely dry day, when temperatures should reach the low seventies » : dans le tableau, c'est samedi (Sunny, 72°F).",
+          "trap": "Vendredi annonce encore des « Showers », donc ce n'est pas un jour entièrement sec."
+        },
+        {
+          "id": "p4-ex01-005-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker suggest listeners do?",
+          "choices": ["Arrive before ten o'clock", "Use a free shuttle service", "Buy tickets online", "Enter the pumpkin contest"],
+          "answer": 1,
+          "explanation": "« Parking ... is limited, so the city is running free shuttle buses » : elle incite à prendre les navettes gratuites.",
+          "trap": "Le site web sert à consulter le programme, pas à acheter des billets."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-006",
+      "part": 4,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "AU",
+      "tags": ["community", "travel"],
+      "talkType": "tour information",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Right, everyone, gather round. We're standing in what used to be the main hall of the Kestrel Street Post Office, which opened in eighteen ninety-one and handled every letter in the city for sixty years." },
+            { "speaker": "M1", "text": "Have a look up at the ceiling. Those painted panels were covered with plaster in the nineteen fifties and only rediscovered when the building was converted into a hotel. The restoration took two years and a team of eleven specialists." },
+            { "speaker": "M1", "text": "We'll head upstairs next to see the old sorting room, which is now the restaurant. The stairs are quite steep, so please hold the handrail, and if anyone prefers the lift, Ella will go up with you." },
+            { "speaker": "M1", "text": "Oh, and keep your tickets. They'll get you ten percent off in the gift shop at the end." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-006-q1",
+          "qtype": "main-idea",
+          "stem": "Where most likely is the talk taking place?",
+          "choices": ["In a post office", "In a hotel", "In an art gallery", "In a city hall"],
+          "answer": 1,
+          "explanation": "« what used to be the main hall of the ... Post Office » et « the building was converted into a hotel » : le bâtiment est aujourd'hui un hôtel.",
+          "trap": "« Post Office » décrit l'ancienne fonction du lieu, plus la fonction actuelle."
+        },
+        {
+          "id": "p4-ex01-006-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say about the ceiling panels?",
+          "choices": ["They were painted in the nineteen fifties", "They were hidden for many years", "They were moved from another building", "They were damaged during restoration"],
+          "answer": 1,
+          "explanation": "« covered with plaster in the nineteen fifties and only rediscovered when the building was converted » : ils sont restés cachés des décennies.",
+          "trap": "Dans les années cinquante, les panneaux ont été recouverts, pas peints."
+        },
+        {
+          "id": "p4-ex01-006-q3",
+          "qtype": "next-action",
+          "stem": "What will the listeners do next?",
+          "choices": ["Visit the gift shop", "Go to an upper floor", "Have lunch in the restaurant", "Buy tickets from Ella"],
+          "answer": 1,
+          "explanation": "« We'll head upstairs next to see the old sorting room » : le groupe monte à l'étage.",
+          "trap": "La salle de tri est devenue un « restaurant », mais on va la voir, pas y manger ; la boutique vient « at the end »."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-007",
+      "part": 4,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["events", "hr"],
+      "talkType": "talk",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Thank you for choosing this session. There are three other talks going on right now, so I appreciate you being here." },
+            { "speaker": "M1", "text": "I'm Daniel Benavidez, and for the last twelve years I've trained new managers at companies of all sizes. Today I want to talk about feedback, and specifically, why most of us are so bad at giving it." },
+            { "speaker": "M1", "text": "Let's be honest. When we say we're waiting for the right moment to raise a problem with a colleague, we're usually just hoping the problem goes away. It rarely does." },
+            { "speaker": "M1", "text": "Over the next forty minutes I'll share a simple three-step method for exactly that situation. Please hold your questions until the end, and if we run out of time, I'll be at the publisher's table in the lobby until five." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-007-q1",
+          "qtype": "main-idea",
+          "stem": "Where most likely is the talk taking place?",
+          "choices": ["At a job interview", "At a professional conference", "At a bookstore", "At a staff meeting"],
+          "answer": 1,
+          "explanation": "« There are three other talks going on right now », « the publisher's table in the lobby » : plusieurs sessions en parallèle, typique d'une conférence.",
+          "trap": "La « publisher's table » fait penser à une librairie, mais c'est un stand dans le hall de l'événement."
+        },
+        {
+          "id": "p4-ex01-007-q2",
+          "qtype": "intent",
+          "stem": "Why does the speaker say, \"Let's be honest\"?",
+          "choices": ["To admit that he is unprepared", "To introduce an uncomfortable truth about listeners' behavior", "To ask the audience to share their opinions", "To criticize a colleague"],
+          "answer": 1,
+          "explanation": "Il enchaîne sur « we're usually just hoping the problem goes away » : il pousse le public à reconnaître une vérité peu flatteuse.",
+          "trap": "« colleague » apparaît dans l'exemple, mais il ne critique personne en particulier."
+        },
+        {
+          "id": "p4-ex01-007-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker say he will do after the talk?",
+          "choices": ["Sign copies of his book", "Be available in another location", "Answer questions by e-mail", "Attend another session"],
+          "answer": 1,
+          "explanation": "« I'll be at the publisher's table in the lobby until five » : il restera disponible dans le hall.",
+          "trap": "Il parle d'un éditeur, mais ne dit jamais qu'il dédicacera un livre."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-008",
+      "part": 4,
+      "level": 800,
+      "pool": "exam-01",
+      "accent": "CA",
+      "tags": ["office", "technology"],
+      "talkType": "telephone message",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "M1", "text": "Hello, this is Kevin Marsh at Northgate Office Supply, calling for Ms. Otani about order four four seven one." },
+            { "speaker": "M1", "text": "I've got most of your items ready to ship, but there's one issue. The item you ordered three of has been discontinued by the manufacturer, and we won't be getting any more in. We do carry a similar model that's about ten dollars more per unit. I'd be happy to swap it in and waive the difference, since this was our mistake for leaving it on the website." },
+            { "speaker": "M1", "text": "Everything else is in stock and can go out today if I hear back from you before four." },
+            { "speaker": "M1", "text": "You can reach me directly at extension two one five. Thanks, and sorry again for the trouble." }
+          ]
+        }
+      ],
+      "graphic": {
+        "title": "Order 4471 - Summary",
+        "columns": ["Item", "Quantity", "Unit Price"],
+        "rows": [
+          ["Wireless keyboard", "6", "$45"],
+          ["Monitor stand", "3", "$60"],
+          ["Webcam", "6", "$80"],
+          ["Desk lamp", "2", "$35"]
+        ]
+      },
+      "questions": [
+        {
+          "id": "p4-ex01-008-q1",
+          "qtype": "main-idea",
+          "stem": "Why is the speaker calling?",
+          "choices": ["To confirm a delivery address", "To report a problem with an order", "To offer a new product line", "To request payment for an invoice"],
+          "answer": 1,
+          "explanation": "« there's one issue. The item you ordered three of has been discontinued » : un article de la commande n'est plus disponible.",
+          "trap": "Il propose un « similar model », mais ce n'est pas une démarche commerciale pour vendre une nouvelle gamme."
+        },
+        {
+          "id": "p4-ex01-008-q2",
+          "qtype": "graphic",
+          "stem": "Look at the graphic. Which item is no longer available?",
+          "choices": ["Wireless keyboard", "Monitor stand", "Webcam", "Desk lamp"],
+          "answer": 1,
+          "explanation": "« The item you ordered three of » : dans le tableau, seul le support d'écran a une quantité de trois.",
+          "trap": "Le clavier et la webcam sont commandés par six ; il faut lire la colonne Quantity, pas le prix."
+        },
+        {
+          "id": "p4-ex01-008-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker offer to do?",
+          "choices": ["Refund the entire order", "Provide a replacement at the original price", "Deliver the items in person", "Give a discount on future orders"],
+          "answer": 1,
+          "explanation": "« swap it in and waive the difference » : il fournit le modèle similaire sans facturer les dix dollars de plus.",
+          "trap": "« ten dollars more per unit » est le surcoût qu'il renonce à facturer, pas une remise générale."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-009",
+      "part": 4,
+      "level": 900,
+      "pool": "exam-01",
+      "accent": "UK",
+      "tags": ["finance"],
+      "talkType": "excerpt from a meeting",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Before we get into the detail of the quarterly figures, I want to address the question several of you raised about the Ashcombe acquisition." },
+            { "speaker": "W1", "text": "I'll be blunt. The deal is not dead, but it is on hold. Their auditors found inconsistencies in the inventory records, and until those are explained, our board isn't prepared to commit the funds. That decision was made on Tuesday, and I fully support it." },
+            { "speaker": "W1", "text": "Meanwhile, the cash we'd set aside, roughly eighteen million, stays in short-term deposits rather than going to other projects. I know that'll disappoint some product teams, but I'd rather keep our options open." },
+            { "speaker": "W1", "text": "Finance will circulate a revised forecast by the end of the week. Please route any questions through your department heads rather than contacting Ashcombe directly." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-009-q1",
+          "qtype": "main-idea",
+          "stem": "What is the speaker mainly discussing?",
+          "choices": ["The results of an audit of her own company", "The status of a planned purchase of another company", "A proposal to expand the product teams", "A change in the company's banking arrangements"],
+          "answer": 1,
+          "explanation": "« the Ashcombe acquisition ... The deal is not dead, but it is on hold » : elle fait le point sur un rachat suspendu.",
+          "trap": "Les « auditors » ont examiné les comptes d'Ashcombe, pas ceux de l'entreprise de la speaker."
+        },
+        {
+          "id": "p4-ex01-009-q2",
+          "qtype": "intent",
+          "stem": "Why does the speaker say, \"I'll be blunt\"?",
+          "choices": ["She is about to deliver unwelcome news directly", "She is angry with the auditors", "She disagrees with the board's decision", "She wants to end the meeting quickly"],
+          "answer": 0,
+          "explanation": "« blunt » signifie franc, sans détour : elle annonce aussitôt que l'opération est suspendue, une nouvelle décevante.",
+          "trap": "Elle dit « I fully support it » : elle ne s'oppose pas au conseil d'administration."
+        },
+        {
+          "id": "p4-ex01-009-q3",
+          "qtype": "next-action",
+          "stem": "What are listeners asked to do?",
+          "choices": ["Submit revised forecasts to Finance", "Direct questions to their managers", "Contact Ashcombe for clarification", "Move funds into short-term deposits"],
+          "answer": 1,
+          "explanation": "« Please route any questions through your department heads » : les questions passent par les responsables de service.",
+          "trap": "Elle demande justement de ne pas contacter Ashcombe (« rather than contacting Ashcombe directly »)."
+        }
+      ]
+    },
+    {
+      "id": "p4-ex01-010",
+      "part": 4,
+      "level": 900,
+      "pool": "exam-01",
+      "accent": "US",
+      "tags": ["hr"],
+      "talkType": "podcast introduction",
+      "passages": [
+        {
+          "type": "talk",
+          "lines": [
+            { "speaker": "W1", "text": "Welcome to The Hiring Table, where we pull back the curtain on how companies choose their people. I'm Naomi Castellano." },
+            { "speaker": "W1", "text": "Last week's episode on résumé screening generated more mail than anything we've done this year, and many of you wrote in to say the same thing: you'd been told you were a strong candidate, and then heard nothing. So today we're tackling that silence head-on." },
+            { "speaker": "W1", "text": "Joining me is Felix Durand, who ran recruitment for a large retailer for fifteen years before switching sides to coach job seekers. He's refreshingly frank, and he doesn't let employers off the hook." },
+            { "speaker": "W1", "text": "Later in the episode we'll answer three listener questions, so if you've got one, send it to the address in the show notes before Friday. Felix, thanks for being here." }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-ex01-010-q1",
+          "qtype": "main-idea",
+          "stem": "What is the episode mainly about?",
+          "choices": ["How to write an effective résumé", "Why employers stop communicating with applicants", "How to negotiate a higher salary", "Why retail jobs are hard to fill"],
+          "answer": 1,
+          "explanation": "« you'd been told you were a strong candidate, and then heard nothing. So today we're tackling that silence » : le silence des recruteurs.",
+          "trap": "Le « résumé screening » était le sujet de l'épisode précédent, et le « large retailer » n'est que l'ancien employeur de l'invité."
+        },
+        {
+          "id": "p4-ex01-010-q2",
+          "qtype": "detail",
+          "stem": "What does the speaker say about Felix Durand?",
+          "choices": ["He currently works for a large retailer", "He now helps people who are looking for work", "He was a guest on last week's episode", "He has written a book about hiring"],
+          "answer": 1,
+          "explanation": "« switching sides to coach job seekers » : il accompagne désormais les candidats.",
+          "trap": "Son poste chez le distributeur est au passé (« ran recruitment ... before switching sides »)."
+        },
+        {
+          "id": "p4-ex01-010-q3",
+          "qtype": "next-action",
+          "stem": "What does the speaker invite listeners to do?",
+          "choices": ["Submit a question by a certain date", "Send in their résumés for review", "Attend a recording on Friday", "Share the episode with employers"],
+          "answer": 0,
+          "explanation": "« if you've got one, send it to the address in the show notes before Friday » : envoyer une question avant vendredi.",
+          "trap": "« Friday » est la date limite d'envoi, pas celle d'un enregistrement public."
+        }
+      ]
+    }
+  ]
+}
